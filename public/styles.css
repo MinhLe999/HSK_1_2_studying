@@ -283,12 +283,17 @@ p {
 }
 
 .view-tabs {
+  /* Ghim thanh tab lại để chuyển phần mà không phải cuộn ngược lên đầu trang. */
+  position: sticky;
+  z-index: 20;
+  top: 0;
   display: flex;
   gap: 4px;
-  margin: 18px 0 24px;
-  padding-bottom: 8px;
+  margin: 18px calc(-1 * clamp(18px, 3vw, 42px)) 24px;
+  padding: 8px clamp(18px, 3vw, 42px);
   overflow-x: auto;
   border-bottom: 1px solid var(--line);
+  background: var(--bg);
 }
 
 .view-tabs button {
@@ -2327,7 +2332,8 @@ p {
   }
 
   .view-tabs {
-    margin-top: 12px;
+    margin: 12px -14px 24px;
+    padding: 8px 14px;
   }
 
   .lesson-intro {
