@@ -1607,6 +1607,8 @@ p {
   font-size: 18px;
   line-height: 2.2;
   overflow-wrap: anywhere;
+  /* Câu hỏi hội thoại nhúng ký tự xuống dòng thật để giữ nguyên từng lượt nói. */
+  white-space: pre-line;
 }
 
 .fill-inline {

@@ -73,7 +73,11 @@ test("mỗi ngày có bài đọc và đủ nhóm dữ liệu", () => {
     assert.ok(reading.dialogue.length >= 8, `${lesson.date} thiếu lượt hội thoại`);
     assert.equal(reading.questions.length, 5, `${lesson.date} thiếu câu đọc`);
     assert.ok(lesson.practice.cloze.length >= 2, `${lesson.date} thiếu câu điền từ`);
-    assert.ok(lesson.practice.orders.length >= 2, `${lesson.date} thiếu câu sắp xếp`);
+    const orderCount = lesson.practice.orders.reduce(
+      (total, entry) => total + (entry.items ? entry.items.length : 1),
+      0
+    );
+    assert.ok(orderCount >= 2, `${lesson.date} thiếu câu sắp xếp`);
   }
 });
 

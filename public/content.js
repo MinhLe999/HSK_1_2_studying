@@ -9670,96 +9670,9 @@ window.HSK_CONTENT = {
                 "Năm chỗ trống lấy nguyên văn từ lời thoại 课文1, đáp án đỏ trong PDF trang 9."
               ]
             ]
-          },
-          {
-            "title": "Luyện thêm · Hoàn thành câu so sánh",
-            "description": "Bài luyện thêm do ứng dụng soạn từ chính các câu mẫu của buổi, PDF trang 4 và trang 7 chỉ cho công thức.",
-            "items": [
-              [
-                "今天她____我早起一个小时。",
-                [
-                  "比"
-                ],
-                "Điều đem so là thời điểm của hành động, dùng A + 比 + B + 早 + V."
-              ],
-              [
-                "学校里边的房子____学校外边的那么安静。",
-                [
-                  "没有",
-                  "没"
-                ],
-                "Dạng phủ định dùng 没有 kèm 那么."
-              ],
-              [
-                "我每天学习____个小时的汉语。",
-                [
-                  "一两",
-                  "两三"
-                ],
-                "Hai số liền nhau ghép lại để chỉ số lượng áng chừng."
-              ],
-              [
-                "这个班有____个人。",
-                [
-                  "二三十",
-                  "三四十",
-                  "十几"
-                ],
-                "Dạng 几十 chỉ viết chữ 十 một lần."
-              ]
-            ]
           }
         ],
         "orders": [
-          {
-            "title": "Luyện thêm · Sắp xếp từ thành câu so sánh",
-            "description": "PDF ngày 21/10 không có bài sắp xếp từ; các câu dưới đây lấy từ chính phần ngữ pháp trang 4 và trang 7 để luyện trật tự của câu có 比.",
-            "items": [
-              [
-                [
-                  "比",
-                  "王方",
-                  "我",
-                  "大",
-                  "两岁"
-                ],
-                "王方比我大两岁。"
-              ],
-              [
-                [
-                  "这首歌",
-                  "他",
-                  "比",
-                  "我",
-                  "唱得",
-                  "好不少"
-                ],
-                "这首歌他比我唱得好不少。"
-              ],
-              [
-                [
-                  "我",
-                  "跑得",
-                  "没",
-                  "姐姐",
-                  "快"
-                ],
-                "我跑得没姐姐快。"
-              ],
-              [
-                [
-                  "今天",
-                  "她",
-                  "比",
-                  "我",
-                  "早",
-                  "起",
-                  "一个小时"
-                ],
-                "今天她比我早起一个小时。"
-              ]
-            ]
-          },
           [
             [
               "旧书",
@@ -10477,49 +10390,55 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Hoàn thành hội thoại bằng từ mới",
-            "description": "Bài luyện slide 31-34. Mỗi chỗ trống dùng cấu trúc 把 hoặc 左右 đã học hôm nay.",
+            "description": "Bài hoàn thành hội thoại ở slide 31-34. Mỗi bài là một hội thoại trọn vẹn; mỗi chỗ trống dùng cấu trúc 把 hoặc 左右 đã học hôm nay.",
             "items": [
               [
-                "A：音乐会就要开始了。先生，请您____。（把）",
+                "A：音乐会就要开始了。先生，请您____。（把）\nB：好的，我马上关。请问还有多长时间开始？\nA：还有五分钟____。\nB：谢谢。",
                 [
-                  "把手机关了"
+                  [
+                    "把手机关了"
+                  ],
+                  [
+                    "左右"
+                  ]
                 ],
-                "Câu đề nghị lịch sự dùng 请您 + 把 + O + V 了."
+                "请您把手机关了 — mời tắt điện thoại; 五分钟左右 — khoảng năm phút."
               ],
               [
-                "A：还有五分钟____。",
+                "A：您打算几点睡觉？\nB：十点半____。\nA：睡觉前别忘了____。（把）\nB：没问题。",
                 [
-                  "左右"
+                  [
+                    "左右"
+                  ],
+                  [
+                    "把牛奶喝了"
+                  ]
                 ],
-                "Nói thời gian áng chừng nên thêm 左右."
+                "十点半左右 — khoảng mười giờ rưỡi; 把牛奶喝了 — uống hết sữa."
               ],
               [
-                "B：十点半____。",
+                "A：昨天谁是最后一个离开办公室的？\nB：是我，我昨天是一点____离开的。\nA：你是不是忘了____？（把）\nB：对不起，我以后一定不会忘。",
                 [
-                  "左右"
+                  [
+                    "左右"
+                  ],
+                  [
+                    "把空调关了"
+                  ]
                 ],
-                "Trả lời giờ ngủ áng chừng bằng 左右."
+                "一点左右 — khoảng một giờ; 忘了把空调关了 — quên tắt điều hòa."
               ],
               [
-                "A：睡觉前别忘了____。（把）",
+                "A：你下午要去见小刚吗？\nB：对，我____去他那里。\nA：你可以帮我____？（把）\nB：没问题，我帮你还他。",
                 [
-                  "把牛奶喝了"
+                  [
+                    "下午三点左右"
+                  ],
+                  [
+                    "把钱还给他吗"
+                  ]
                 ],
-                "别忘了 + 把 + O + V 了."
-              ],
-              [
-                "A：你是不是忘了____？（把）",
-                [
-                  "把空调关了"
-                ],
-                "Hỏi xem người kia có quên tắt điều hòa không."
-              ],
-              [
-                "A：你可以帮我____？（把）",
-                [
-                  "把钱还给他吗"
-                ],
-                "Nhờ người khác trả tiền hộ nên dùng 把 + 钱 + 还给 + 他."
+                "下午三点左右 — khoảng ba giờ chiều; 帮我把钱还给他 — giúp tôi trả tiền lại cho anh ấy."
               ]
             ]
           },
@@ -10603,6 +10522,312 @@ window.HSK_CONTENT = {
                   "图书馆"
                 ],
                 "Mượn từ điển ở thư viện."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn ảnh nói việc đang làm",
+            "description": "Bài ghép ảnh với từ ở slide 8. Ngân hàng: 开空调、洗衣服、还书、开灯.",
+            "items": [
+              [
+                "他正在____。",
+                [
+                  "开空调"
+                ],
+                "Bật điều hòa — 开 + 空调.",
+                "images/l2310/kai-kong-tiao.png"
+              ],
+              [
+                "她正在____。",
+                [
+                  "洗衣服"
+                ],
+                "Giặt quần áo — 洗 + 衣服.",
+                "images/l2310/xi-yi-fu.png"
+              ],
+              [
+                "她正在____。",
+                [
+                  "还书"
+                ],
+                "Trả sách — 还 + 书.",
+                "images/l2310/huan-shu.png"
+              ],
+              [
+                "他正在____。",
+                [
+                  "开灯"
+                ],
+                "Bật đèn — 开 + 灯.",
+                "images/l2310/kai-deng.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh đặt câu chữ 把",
+            "description": "Bài nhìn tranh nói câu ở slide 16-18. Câu 5 và 6 có đáp án in sẵn trên slide, các câu còn lại là bài mở.",
+            "items": [
+              [
+                "她做了什么？____",
+                [
+                  "她把灯开了",
+                  "她把灯打开了"
+                ],
+                "把 + 灯 + 动词 + 了: nói rõ tác động lên cái đèn.",
+                "images/l2310/deng.png"
+              ],
+              [
+                "我们要告诉小朋友不要做什么？____",
+                [
+                  "不要把门打开",
+                  "别把门打开"
+                ],
+                "Dạng phủ định đặt 不要／别 trước 把.",
+                "images/l2310/kai-men.png"
+              ],
+              [
+                "她做了什么？____",
+                [
+                  "她把书放回书架上了",
+                  "她把书还回去了"
+                ],
+                "把 + 书 + 动词 + bổ ngữ xu hướng.",
+                "images/l2310/fang-shu.png"
+              ],
+              [
+                "她做了什么？____",
+                [
+                  "她把衣服洗了"
+                ],
+                "把 + 衣服 + 洗 + 了.",
+                "images/l2310/xi-yi-ji.png"
+              ],
+              [
+                "妈妈提醒孩子什么？____",
+                [
+                  "别把手机忘了",
+                  "不要把手机忘了"
+                ],
+                "Slide in sẵn 手机别忘了; viết thành câu chữ 把 là 别把手机忘了.",
+                [
+                  "images/l2310/ma-ma-hai-zi.png",
+                  "images/l2310/shou-ji.png"
+                ]
+              ],
+              [
+                "有点冷，____。",
+                [
+                  "把空调关了吧",
+                  "把空调关了"
+                ],
+                "Slide in sẵn 有点冷，关了吧; đủ câu là 把空调关了吧.",
+                "images/l2310/kong-tiao.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Trả lời bằng 左右",
+            "description": "Bài luyện slide 23. Slide không in đáp án; câu dưới đây là một cách trả lời hợp lệ, miễn là có 左右.",
+            "items": [
+              [
+                "A：你每天几点睡觉？ B：____。",
+                [
+                  "我每天十一点左右睡觉",
+                  "十一点左右"
+                ],
+                "左右 đứng sau mốc giờ.",
+                ""
+              ],
+              [
+                "A：你学了多长时间的汉语了？ B：____。",
+                [
+                  "我学了两年左右了",
+                  "两年左右"
+                ],
+                "左右 đứng sau khoảng thời gian.",
+                ""
+              ],
+              [
+                "A：从你家到学校坐多长时间的车？ B：____。",
+                [
+                  "坐二十分钟左右的车",
+                  "二十分钟左右"
+                ],
+                "左右 đứng sau số lượng thời gian.",
+                ""
+              ],
+              [
+                "A：你最喜欢的书要多少钱？ B：____。",
+                [
+                  "五十块钱左右",
+                  "要五十块钱左右"
+                ],
+                "左右 đứng sau số tiền.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh đặt câu với 借／还",
+            "description": "Bài nhìn tranh nói câu ở slide 27-28. Mũi tên chỉ chiều từ người cho mượn sang người mượn.",
+            "items": [
+              [
+                "马可和小美，谁把自行车借给谁？____",
+                [
+                  "马可把自行车借给小美了"
+                ],
+                "把 + 物 + 借给 + người: người cho mượn đứng đầu.",
+                [
+                  "images/l2310/ma-ke.png",
+                  "images/l2310/zi-xing-che.png",
+                  "images/l2310/xiao-mei.png"
+                ]
+              ],
+              [
+                "用“借”说小美这边的句子。____",
+                [
+                  "小美向马可借了一辆自行车",
+                  "小美跟马可借了一辆自行车"
+                ],
+                "Người mượn làm chủ ngữ thì dùng 向／跟 + người + 借.",
+                [
+                  "images/l2310/xiao-mei.png",
+                  "images/l2310/zi-xing-che.png",
+                  "images/l2310/ma-ke.png"
+                ]
+              ],
+              [
+                "自行车用完了，小美做什么？____",
+                [
+                  "小美把自行车还给马可了"
+                ],
+                "把 + 物 + 还给 + người.",
+                [
+                  "images/l2310/xiao-mei.png",
+                  "images/l2310/zi-xing-che.png",
+                  "images/l2310/ma-ke.png"
+                ]
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành câu theo gợi ý 借／还",
+            "description": "Bài luyện slide 29. Slide không in đáp án; câu dưới đây là một cách viết hợp lệ với từ gợi ý.",
+            "items": [
+              [
+                "____，准备在回家的路上读。（借　图书馆）",
+                [
+                  "我从图书馆借了一本书",
+                  "我在图书馆借了一本书"
+                ],
+                "借 + 物 từ nơi nào: 从／在 + nơi + 借.",
+                ""
+              ],
+              [
+                "这次的旅游我已经准备好了，我还____。（大卫　借　地图）",
+                [
+                  "向大卫借了一张地图",
+                  "跟大卫借了一张地图"
+                ],
+                "Mượn của người: 向／跟 + người + 借.",
+                ""
+              ],
+              [
+                "____，马可现在在用。（把　借　铅笔）",
+                [
+                  "我把铅笔借给马可了"
+                ],
+                "把 + 物 + 借给 + người.",
+                ""
+              ],
+              [
+                "我把词典借给小方了，____。（还）",
+                [
+                  "他明天还给我",
+                  "他下午就还给我"
+                ],
+                "还给 + người.",
+                ""
+              ],
+              [
+                "电脑给你，你用完了____。（还）",
+                [
+                  "还给我",
+                  "要还给我"
+                ],
+                "还给 + người.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn chữ Hán đúng",
+            "description": "Bài 辨认汉字 ở slide 30. Mỗi câu chọn trong cặp chữ gần giống ghi trong ngoặc.",
+            "items": [
+              [
+                "你____经不是小孩子了，要照顾好自____。（已、己）",
+                [
+                  [
+                    "已"
+                  ],
+                  [
+                    "己"
+                  ]
+                ],
+                "已经 — đã; 自己 — chính mình.",
+                ""
+              ],
+              [
+                "飞机就要____飞了，我们没有时间去____市了。（超、起）",
+                [
+                  [
+                    "起"
+                  ],
+                  [
+                    "超"
+                  ]
+                ],
+                "起飞 — cất cánh; 超市 — siêu thị.",
+                ""
+              ],
+              [
+                "以前我们是____学，现在他是我的____机。（司、同）",
+                [
+                  [
+                    "同"
+                  ],
+                  [
+                    "司"
+                  ]
+                ],
+                "同学 — bạn học; 司机 — tài xế.",
+                ""
+              ],
+              [
+                "真生____，我刚到车站，公共____车就离开了。（气、汽）",
+                [
+                  [
+                    "气"
+                  ],
+                  [
+                    "汽"
+                  ]
+                ],
+                "生气 — tức giận; 公共汽车 — xe buýt.",
+                ""
+              ],
+              [
+                "我发____你最近越来越爱看电____了。（视、现）",
+                [
+                  [
+                    "现"
+                  ],
+                  [
+                    "视"
+                  ]
+                ],
+                "发现 — phát hiện; 电视 — tivi.",
+                ""
               ]
             ]
           }
@@ -11325,16 +11550,24 @@ window.HSK_CONTENT = {
               [
                 "大卫走10分钟____到学校了，玛丽走30分钟____到学校。",
                 [
-                  "就",
-                  "才"
+                  [
+                    "就"
+                  ],
+                  [
+                    "才"
+                  ]
                 ],
                 "Vế đầu nhanh dùng 就, vế sau chậm dùng 才."
               ],
               [
                 "哥哥一天____把钱还给我了，妹妹三天____把钱还给我。",
                 [
-                  "就",
-                  "才"
+                  [
+                    "就"
+                  ],
+                  [
+                    "才"
+                  ]
                 ],
                 "Anh trả nhanh dùng 就, em trả chậm dùng 才."
               ]
@@ -11417,56 +11650,55 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Hoàn thành hội thoại",
-            "description": "Bài luyện slide 35-38. Mỗi chỗ trống dùng 才／就 hoặc một dạng của câu chữ 把.",
+            "description": "Bài hoàn thành hội thoại ở slide 35-38. Mỗi bài là một hội thoại trọn vẹn; mỗi chỗ trống dùng 才／就 hoặc một dạng của câu chữ 把.",
             "items": [
               [
-                "A：你怎么不上飞机？B：我____发现忘了带护照了。",
+                "A：你怎么不上飞机？\nB：我____发现忘了带护照了。\nA：那怎么办？\nB：我让妈妈把____。",
                 [
-                  "到了机场才"
+                  [
+                    "到了机场才"
+                  ],
+                  [
+                    "护照带给我了"
+                  ]
                 ],
-                "Tới sân bay rồi mới phát hiện, nên dùng 才."
+                "才 đặt sau mốc thời gian để nói việc xảy ra muộn; 把护照带给我 — mang hộ chiếu đến cho tôi."
               ],
               [
-                "B：我让妈妈把____。",
+                "A：9点半了，你怎么____来？\nB：起晚了，还等了半天公共汽车。\nA：你的车呢？\nB：我把____。",
                 [
-                  "护照带给我了"
+                  [
+                    "才"
+                  ],
+                  [
+                    "车放在家里了"
+                  ]
                 ],
-                "把 + 护照 + 带给 + 我: đổi người giữ hộ chiếu."
+                "怎么才来 — sao giờ mới tới; 把车放在家里 — để xe ở nhà."
               ],
               [
-                "A：9点半了，你怎么____来？",
+                "A：你带我们去游泳吧。\nB：行，你是刚学会游泳吗？\nA：不是，我两年前____。\nB：好，我一会儿就把____游泳馆。",
                 [
-                  "才"
+                  [
+                    "就学会游泳了"
+                  ],
+                  [
+                    "你们送到"
+                  ]
                 ],
-                "Người nói thấy muộn nên dùng 才."
+                "就 nói việc xảy ra sớm, ngược với 才; 把你们送到游泳馆 — đưa các bạn tới bể bơi."
               ],
               [
-                "B：我把____。",
+                "A：起床吧，已经8点了。\nB：再让我睡会儿吧，昨晚____。\nA：那我先起来了。我的眼镜呢？\nB：昨天晚上我把____。",
                 [
-                  "车放在家里了"
+                  [
+                    "我很晚才回来"
+                  ],
+                  [
+                    "它放在电脑上了"
+                  ]
                 ],
-                "把 + 车 + 放在 + 家里: đổi vị trí của xe."
-              ],
-              [
-                "A：你是刚学会游泳吗？B：不是，我两年前____。",
-                [
-                  "就学会游泳了"
-                ],
-                "Biết bơi từ sớm nên dùng 就 và thêm 了."
-              ],
-              [
-                "B：昨晚____。",
-                [
-                  "我很晚才回来"
-                ],
-                "Về muộn nên dùng 才."
-              ],
-              [
-                "B：昨天晚上我把____。",
-                [
-                  "它放在电脑上了"
-                ],
-                "把 + 它 + 放在 + 电脑上: đổi vị trí của cái kính."
+                "很晚才回来 — mãi muộn mới về; 把它放在电脑上 — để nó trên máy tính."
               ]
             ]
           },
@@ -11550,6 +11782,118 @@ window.HSK_CONTENT = {
                   "教"
                 ],
                 "教 + người + nội dung: dạy ai cái gì."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành hội thoại với 才 hoặc 就",
+            "description": "Bài luyện slide 18. Slide không in đáp án; câu dưới đây là một cách trả lời hợp lệ, chú ý 才 nói muộn, 就 nói sớm.",
+            "items": [
+              [
+                "A：你昨天几点回的家？\nB：____。",
+                [
+                  "我昨天十一点才回的家",
+                  "我昨天六点就回家了"
+                ],
+                "Về muộn dùng 才, về sớm dùng 就.",
+                ""
+              ],
+              [
+                "A：昨天的作业你多长时间写完的？\nB：____。",
+                [
+                  "我半个小时就写完了",
+                  "我写了三个小时才写完"
+                ],
+                "就 nói nhanh, 才 nói chậm.",
+                ""
+              ],
+              [
+                "A：你昨天睡了几个小时？\nB：____。",
+                [
+                  "我只睡了四个小时",
+                  "我睡了八个小时"
+                ],
+                "Trả lời bằng số giờ đã ngủ.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh đặt câu chữ 把",
+            "description": "Bài nhìn tranh nói câu ở slide 24-29. Slide 24-27 dùng 把 + O + V + 在／到 + nơi chốn, slide 28-29 dùng 把 + O + V + 给 + người.",
+            "items": [
+              [
+                "司机____。（送）",
+                [
+                  "司机把我们送到机场了",
+                  "司机把我们送到机场"
+                ],
+                "把 + 人 + 送到 + nơi chốn.",
+                [
+                  "images/l2810/chu-zu-che.png",
+                  "images/l2810/jian-tou.png",
+                  "images/l2810/ji-chang.png"
+                ]
+              ],
+              [
+                "____。（放）",
+                [
+                  "他把钱包放在桌子上了",
+                  "他把钱包放在桌子上"
+                ],
+                "把 + 物 + 放在 + nơi chốn.",
+                [
+                  "images/l2810/nan-hai.png",
+                  "images/l2810/qian-bao.png",
+                  "images/l2810/zhuo-zi.png"
+                ]
+              ],
+              [
+                "____。（带）",
+                [
+                  "她把小狗带到教室来了",
+                  "她把小狗带到教室了"
+                ],
+                "把 + 物 + 带到 + nơi chốn.",
+                [
+                  "images/l2810/nv-hai.png",
+                  "images/l2810/xiao-gou.png",
+                  "images/l2810/jiao-shi.png"
+                ]
+              ],
+              [
+                "我____。（没有）",
+                [
+                  "我没有把衣服放进行李箱里",
+                  "我没把衣服放进行李箱"
+                ],
+                "Phủ định đặt 没有 trước 把.",
+                [
+                  "images/l2810/nan-hai-2.png",
+                  "images/l2810/yi-fu.png",
+                  "images/l2810/xing-li-xiang.png",
+                  "images/l2810/cha.png"
+                ]
+              ],
+              [
+                "____。（送）",
+                [
+                  "她把花送给老师了"
+                ],
+                "把 + 物 + 送给 + người.",
+                "images/l2810/song-hua.png"
+              ],
+              [
+                "朋友____。（借）",
+                [
+                  "朋友把书借给我了"
+                ],
+                "把 + 物 + 借给 + người.",
+                [
+                  "images/l2810/nv-hai-2.png",
+                  "images/l2810/shu.png",
+                  "images/l2810/nan-hai-3.png"
+                ]
               ]
             ]
           }
@@ -11648,6 +11992,7 @@ window.HSK_CONTENT = {
                   "请",
                   "桌子",
                   "你",
+                  "把",
                   "放到",
                   "书",
                   "上面"
@@ -12483,6 +12828,205 @@ window.HSK_CONTENT = {
                 "Quà sinh nhật."
               ]
             ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh đặt câu có bổ ngữ xu hướng kép",
+            "description": "Bài nhìn tranh nói câu ở slide 17-22. Đáp án slide 19-22 đã in sẵn, hai câu đầu theo mẫu của slide 17-18.",
+            "items": [
+              [
+                "他从钱包里____一些钱。（拿）",
+                [
+                  "拿出来"
+                ],
+                "Lấy ra phía người nói: 拿出来.",
+                "images/l0211/qian-bao.png"
+              ],
+              [
+                "他____一把椅子。（搬）",
+                [
+                  "搬进去"
+                ],
+                "Chuyển vào trong, xa người nói: 搬进去.",
+                [
+                  "images/l0211/nan-hai.png",
+                  "images/l0211/yi-zi.png",
+                  "images/l0211/fang-zi.png"
+                ]
+              ],
+              [
+                "这座山很高，我们一起____。",
+                [
+                  "爬上去吧",
+                  "爬上去"
+                ],
+                "Lên cao và xa người nói: 爬上去.",
+                "images/l0211/pa-shan.png"
+              ],
+              [
+                "A：爷爷奶奶，你们是怎么过来的？\nB：____。",
+                [
+                  "我们是跑过来的"
+                ],
+                "是……的 nhấn mạnh cách thức; 过来 hướng về người nói.",
+                "images/l0211/ye-ye-nai-nai.png"
+              ],
+              [
+                "张老师拿着一本书____。",
+                [
+                  "走进教室来"
+                ],
+                "走 + 进 + 教室 + 来: tân ngữ nơi chốn nằm giữa.",
+                "images/l0211/fang-jian-men.png"
+              ],
+              [
+                "你坐太久了，可以____。",
+                [
+                  "站起来休息一下",
+                  "站起来"
+                ],
+                "起来 chỉ chuyển từ ngồi sang đứng.",
+                "images/l0211/zhan-qi-lai.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh đặt câu với 一边……一边……",
+            "description": "Bài nhìn tranh nói câu ở slide 29, đáp án đã in sẵn trên slide.",
+            "items": [
+              [
+                "____。",
+                [
+                  "他们一边吃东西一边看电影"
+                ],
+                "Hai việc xảy ra cùng lúc, mỗi 一边 đứng trước một động từ.",
+                "images/l0211/kan-dian-ying.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành câu với 一边……一边……",
+            "description": "Bài luyện slide 31. Slide không in đáp án; câu dưới đây là một cách viết hợp lệ.",
+            "items": [
+              [
+                "同学们一边____，一边玩游戏。",
+                [
+                  "聊天儿",
+                  "吃东西"
+                ],
+                "Vế trước và vế sau đều là động từ.",
+                ""
+              ],
+              [
+                "校长一边喝茶，一边____。",
+                [
+                  "看报纸",
+                  "跟老师聊天儿"
+                ],
+                "Hai việc cùng lúc.",
+                ""
+              ],
+              [
+                "我常常一边____。",
+                [
+                  "一边吃饭一边看电视",
+                  "听音乐一边做作业"
+                ],
+                "Câu để mở, chỉ cần đủ hai vế 一边.",
+                ""
+              ],
+              [
+                "上课的时候，____。",
+                [
+                  "我们一边听老师讲一边记笔记"
+                ],
+                "Hai việc cùng lúc trong lớp.",
+                ""
+              ],
+              [
+                "公园里，____。",
+                [
+                  "人们一边散步一边聊天儿"
+                ],
+                "Hai việc cùng lúc trong công viên.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành hội thoại bằng từ và cấu trúc mới",
+            "description": "Bài hoàn thành hội thoại ở slide 32-35. Mỗi bài là một hội thoại trọn vẹn; đáp án đã in sẵn trên slide.",
+            "items": [
+              [
+                "A：你去商店____点儿蛋糕和饮料____吧。\nB：一会儿有朋友过来吗？\nA：是的，一会儿我们____。（一边……一边……）\nB：好，我马上去买。",
+                [
+                  [
+                    "买"
+                  ],
+                  [
+                    "回来"
+                  ],
+                  [
+                    "一边吃东西一边聊天儿"
+                  ]
+                ],
+                "买……回来 — mua rồi mang về; 一边……一边…… nối hai việc cùng lúc.",
+                ""
+              ],
+              [
+                "A：饭做好了！\nB：累____了吧？\nA：跟你一起边____边____，一点儿也不累。\nB：我们给楼下的朋友____一些，怎么样？\nA：好，我跟你一起去。",
+                [
+                  [
+                    "坏"
+                  ],
+                  [
+                    "做饭"
+                  ],
+                  [
+                    "聊天儿"
+                  ],
+                  [
+                    "送下去"
+                  ]
+                ],
+                "累坏了 — mệt lử; 边……边…… là dạng rút gọn của 一边……一边……; 送下去 — mang xuống cho.",
+                ""
+              ],
+              [
+                "A：这么多礼物，都是你丈夫____的？\nB：对，他刚从国外回来。\nA：这是什么？\nB：是红酒，一会儿我们可以____。（一边……一边……）",
+                [
+                  [
+                    "买回来"
+                  ],
+                  [
+                    "边喝边聊天"
+                  ]
+                ],
+                "买回来 — mua mang về; 边喝边聊天 — vừa uống vừa trò chuyện.",
+                ""
+              ],
+              [
+                "A：太累了，我们别跑了，走____吧。\nB：好，我们可以边____边____。\nA：你____跑步吗？\nB：对，我____每天早上都出来跑一会儿。",
+                [
+                  [
+                    "过去"
+                  ],
+                  [
+                    "走"
+                  ],
+                  [
+                    "聊天儿"
+                  ],
+                  [
+                    "每天都"
+                  ],
+                  [
+                    "一般"
+                  ]
+                ],
+                "走过去 — đi bộ sang; 边走边聊天儿; 一般 — thường thì.",
+                ""
+              ]
+            ]
           }
         ],
         "orders": [
@@ -12521,51 +13065,6 @@ window.HSK_CONTENT = {
                   "进"
                 ],
                 "张老师走进图书馆来。"
-              ]
-            ]
-          },
-          {
-            "title": "Luyện thêm · Sắp xếp câu có 一边……一边…… và 坏了",
-            "description": "Slide 02/11 không có bài sắp xếp cho hai điểm này; các câu dưới đây lấy từ chính câu mẫu ở slide 24, 26 và 27 để luyện trật tự.",
-            "items": [
-              [
-                [
-                  "小王",
-                  "一边",
-                  "唱歌",
-                  "一边",
-                  "跑步"
-                ],
-                "小王一边唱歌一边跑步。"
-              ],
-              [
-                [
-                  "老师",
-                  "一边",
-                  "讲题",
-                  "我们",
-                  "一边",
-                  "记下来"
-                ],
-                "老师一边讲题，我们一边记下来。"
-              ],
-              [
-                [
-                  "他",
-                  "这几天",
-                  "坏了",
-                  "忙"
-                ],
-                "他这几天忙坏了。"
-              ],
-              [
-                [
-                  "我",
-                  "这件衣服",
-                  "把",
-                  "穿坏了"
-                ],
-                "我把这件衣服穿坏了。"
               ]
             ]
           }
@@ -13506,63 +14005,55 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Hoàn thành hội thoại bằng 先……，再／又……，然后……",
-            "description": "Bài luyện slide 36-39. Đáp án đã hiện sẵn trên slide.",
+            "description": "Bài hoàn thành hội thoại ở slide 36-39. Mỗi bài là một hội thoại trọn vẹn; đáp án đã hiện sẵn trên slide.",
             "items": [
               [
-                "A：今天下午你做什么？B：我先打扫房间，然后____。",
+                "A：今天下午你做什么？\nB：我先打扫房间，然后____。\nA：你帮我把这本书____吧。\nB：好的。",
                 [
-                  "去图书馆"
+                  [
+                    "去图书馆"
+                  ],
+                  [
+                    "还回去"
+                  ]
                 ],
-                "Slide 36."
+                "先……然后…… nối hai việc theo thứ tự; 把书还回去 — trả sách về chỗ cũ."
               ],
               [
-                "A：你帮我把这本书____吧。B：好的。",
+                "A：你要走了？你还没有把饭____呢。\nB：不吃了，我要迟到了。\nA：今天你下了课就回家吧。\nB：我先去____，然后回家。",
                 [
-                  "还回去"
+                  [
+                    "吃完"
+                  ],
+                  [
+                    "运动"
+                  ]
                 ],
-                "把 + V + bổ ngữ xu hướng 回去 (slide 36)."
+                "把饭吃完 — ăn hết cơm; 先去运动，然后回家 — vận động trước rồi mới về."
               ],
               [
-                "A：你要走了？你还没有把饭____呢。",
+                "A：今天是周末，你可以休息了吧？\nB：没有时间休息，我要把这些衣服____。\nA：别着急，我____，然后回来帮你。\nB：好的。",
                 [
-                  "吃完"
+                  [
+                    "洗完"
+                  ],
+                  [
+                    "先开会"
+                  ]
                 ],
-                "Bổ ngữ kết quả 完 (slide 37)."
+                "把衣服洗完 — giặt xong quần áo; 先开会，然后回来 — họp trước rồi quay lại."
               ],
               [
-                "A：今天你下了课就回家吧。B：我先去____，然后回家。",
+                "A：小刚，你现在去哪儿？\nB：我把公司的客人____。\nA：我明天要去上海，你帮我准备一下。\nB：好的。回来以后，我先帮你找宾馆，然后帮你____。",
                 [
-                  "运动"
+                  [
+                    "送回去"
+                  ],
+                  [
+                    "买飞机票"
+                  ]
                 ],
-                "Slide 37."
-              ],
-              [
-                "A：今天是周末，你可以休息了吧？B：没有时间休息，我要把这些衣服____。",
-                [
-                  "洗完"
-                ],
-                "Bổ ngữ kết quả 完 (slide 38)."
-              ],
-              [
-                "A：别着急，我____，然后回来帮你。",
-                [
-                  "先开会"
-                ],
-                "Slide 38."
-              ],
-              [
-                "A：小刚，你现在去哪儿？B：我把公司的客人____。",
-                [
-                  "送回去"
-                ],
-                "把 + V + bổ ngữ xu hướng 回去 (slide 39)."
-              ],
-              [
-                "B：回来以后，我先帮你找宾馆，然后帮你____。",
-                [
-                  "买飞机票"
-                ],
-                "Slide 39."
+                "把客人送回去 — đưa khách về; 先……然后…… nối hai việc giúp đỡ."
               ]
             ]
           },
@@ -13716,6 +14207,61 @@ window.HSK_CONTENT = {
                 "买单 nghĩa là thanh toán tiền ở quán ăn."
               ]
             ]
+          },
+          {
+            "title": "练一练 · Hoàn thành hội thoại với 先……，再／又……，然后……",
+            "description": "Bài luyện slide 29. Slide không in đáp án; câu dưới đây là một cách trả lời hợp lệ.",
+            "items": [
+              [
+                "A：下课以后，你做什么？\nB：____。",
+                [
+                  "我先去图书馆，然后回家吃饭"
+                ],
+                "Nêu việc theo thứ tự với 先……然后…….",
+                ""
+              ],
+              [
+                "A：你妈妈来了，你打算带她去哪儿玩儿？\nB：____。",
+                [
+                  "我先带她去公园，再带她去商店，然后一起吃饭"
+                ],
+                "Ba việc nối bằng 先……再……然后…….",
+                ""
+              ],
+              [
+                "A：考完试了，你有什么打算？\nB：____。",
+                [
+                  "我先好好睡一天，然后跟朋友去旅游"
+                ],
+                "Hai việc nối bằng 先……然后…….",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền vào đoạn văn với 像",
+            "description": "Bài luyện slide 34. Mỗi chỗ trống dùng đúng dạng của 像 ghi trong ngoặc.",
+            "items": [
+              [
+                "小明和小方是好朋友。____（A 和 B 长得很像／不像），都又高又瘦。小明是一个又聪明又努力的孩子。小方____（A + 像 + B + 一样／那样 + V/adj），但是他____（A + 不像 + B + 一样／那样 + V/adj）。每天下课后，小明总是去图书馆学习，但是小方像是没有作业一样经常去玩游戏。老师说，小方____的话，他的成绩会更好。",
+                [
+                  [
+                    "他们俩长得很像"
+                  ],
+                  [
+                    "小方像小明一样聪明"
+                  ],
+                  [
+                    "他不像小明那样努力"
+                  ],
+                  [
+                    "像小明一样努力"
+                  ]
+                ],
+                "Dạng 1: A 和 B 长得很像; dạng 2: A 像 B 一样 + tính từ; dạng 3: A 不像 B 那样 + tính từ.",
+                ""
+              ]
+            ]
           }
         ],
         "orders": [
@@ -13755,53 +14301,6 @@ window.HSK_CONTENT = {
                   "了"
                 ],
                 "叔叔把这个故事讲清楚了。"
-              ]
-            ]
-          },
-          {
-            "title": "Luyện thêm · Sắp xếp câu có 先……然后…… và 像",
-            "description": "Slide 04/11 không có bài sắp xếp cho hai điểm này; các câu dưới đây lấy từ chính câu mẫu ở slide 25 và 30.",
-            "items": [
-              [
-                [
-                  "回家以后",
-                  "我",
-                  "先",
-                  "做作业",
-                  "然后",
-                  "吃饭"
-                ],
-                "回家以后，我先做作业，然后吃饭。"
-              ],
-              [
-                [
-                  "你",
-                  "先",
-                  "把电视节目看完吧",
-                  "然后再",
-                  "给我回电话"
-                ],
-                "你先把电视节目看完吧，然后再给我回电话。"
-              ],
-              [
-                [
-                  "今晚的月亮",
-                  "像",
-                  "盘子",
-                  "一样",
-                  "圆"
-                ],
-                "今晚的月亮像盘子一样圆。"
-              ],
-              [
-                [
-                  "今晚的月亮",
-                  "和",
-                  "白色的盘子",
-                  "很",
-                  "像"
-                ],
-                "今晚的月亮和白色的盘子很像。"
               ]
             ]
           }
@@ -14689,69 +15188,73 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Hoàn thành hội thoại bằng từ và cấu trúc mới",
-            "description": "Bài luyện slide 32-35. Đáp án đã hiện sẵn trên slide.",
+            "description": "Bài hoàn thành hội thoại ở slide 32-35. Mỗi bài là một hội thoại trọn vẹn; đáp án đã hiện sẵn trên slide.",
             "items": [
               [
-                "A：我们去这家饭馆吧，这儿的服务好____。",
+                "A：我们去这家饭馆吧，这儿的服务好____。\nB：我也听说过，____服务好____，菜____很好。\nA：这儿有____好吃的菜？\nB：这儿的鱼做得最好。",
                 [
-                  "极了"
+                  [
+                    "极了"
+                  ],
+                  [
+                    "除了"
+                  ],
+                  [
+                    "以外"
+                  ],
+                  [
+                    "也"
+                  ],
+                  [
+                    "什么"
+                  ]
                 ],
-                "Slide 32."
+                "好极了 — tốt cực kỳ; 除了……以外，……也…… — ngoài A ra thì B cũng vậy; 有什么好吃的菜 — có món ngon nào."
               ],
               [
-                "B：我也听说过，____服务好____，菜____很好。",
+                "A：我想快点儿____汉语____，应该怎么做呢？\nB：你要多听、多说、多做____。\nA：还有____更容易的吗？\nB：没有了。",
                 [
-                  "除了",
-                  "以外",
-                  "也"
+                  [
+                    "提高"
+                  ],
+                  [
+                    "水平"
+                  ],
+                  [
+                    "练习"
+                  ],
+                  [
+                    "其他"
+                  ]
                 ],
-                "Hai chủ thể (服务 và 菜) nên vế sau dùng 也 (slide 32)."
+                "提高水平 — nâng cao trình độ; 做练习 — làm bài luyện; 其他 — cái khác."
               ],
               [
-                "A：这儿有____好吃的菜？",
+                "A：有____喝的吗？\nB：这儿有一些咖啡。\nA：____，还有其他的吗？\nB：那边还有牛奶和茶。",
                 [
-                  "什么"
+                  [
+                    "什么"
+                  ],
+                  [
+                    "除了咖啡"
+                  ]
                 ],
-                "什么 phiếm chỉ cho nhẹ giọng (slide 32)."
+                "有什么喝的 — có gì uống không; 除了咖啡（以外） — ngoài cà phê ra."
               ],
               [
-                "A：我想快点儿____汉语____，应该怎么做呢？",
+                "A：经理，今天的工作我们已经____了。\nB：好____！明天的工作大家有什么问题吗？\nA：没____问题。\nB：好的，大家一起努力。",
                 [
-                  "提高",
-                  "水平"
+                  [
+                    "完成"
+                  ],
+                  [
+                    "极了"
+                  ],
+                  [
+                    "什么"
+                  ]
                 ],
-                "提高汉语水平 (slide 33)."
-              ],
-              [
-                "B：你要多听、多说、多做____。",
-                [
-                  "练习"
-                ],
-                "做练习 là làm bài luyện (slide 33)."
-              ],
-              [
-                "A：还有____更容易的吗？",
-                [
-                  "其他"
-                ],
-                "其他 nghĩa là cách khác (slide 33)."
-              ],
-              [
-                "A：有____喝的吗？B：这儿有一些咖啡。A：____，还有其他的吗？",
-                [
-                  "什么",
-                  "除了咖啡"
-                ],
-                "Slide 34."
-              ],
-              [
-                "A：经理，今天的工作我们已经____了。B：好____！明天的工作大家有什么问题吗？A：没____问题。",
-                [
-                  "完成",
-                  "极了",
-                  "什么"
-                ],
-                "Slide 35."
+                "完成工作 — hoàn thành công việc; 好极了 — tuyệt quá; 没什么问题 — không có vấn đề gì."
               ]
             ]
           },
@@ -14899,62 +15402,6 @@ window.HSK_CONTENT = {
                   "极了"
                 ],
                 "那件黑色的裤子我喜欢极了。"
-              ]
-            ]
-          },
-          {
-            "title": "Luyện thêm · Sắp xếp câu có 除了 và 什么",
-            "description": "Slide 06/11 không có bài sắp xếp cho hai điểm này; các câu dưới đây lấy từ chính câu mẫu ở slide 14 và 26.",
-            "items": [
-              [
-                [
-                  "除了",
-                  "唱歌",
-                  "以外",
-                  "小丽",
-                  "还",
-                  "喜欢",
-                  "跳舞"
-                ],
-                "除了唱歌以外，小丽还喜欢跳舞。"
-              ],
-              [
-                [
-                  "除了",
-                  "大卫",
-                  "以外",
-                  "玛丽",
-                  "也",
-                  "没有",
-                  "去北京"
-                ],
-                "除了大卫以外，玛丽也没有去北京。"
-              ],
-              [
-                [
-                  "除了",
-                  "跑步",
-                  "以外",
-                  "其他",
-                  "运动",
-                  "我",
-                  "都",
-                  "喜欢"
-                ],
-                "除了跑步以外，其他运动我都喜欢。"
-              ],
-              [
-                [
-                  "以后",
-                  "有",
-                  "什么",
-                  "不明白的地方",
-                  "你",
-                  "可以",
-                  "给我",
-                  "打电话"
-                ],
-                "以后有什么不明白的地方，你可以给我打电话。"
               ]
             ]
           }
@@ -15485,48 +15932,72 @@ window.HSK_CONTENT = {
               [
                 "____明天要考试，____我今天要认真复习。",
                 [
-                  "因为",
-                  "所以"
+                  [
+                    "因为"
+                  ],
+                  [
+                    "所以"
+                  ]
                 ],
                 "Quan hệ nguyên nhân – kết quả nên dùng 因为……所以……"
               ],
               [
                 "____不舒服，你____去医院检查一下吧。",
                 [
-                  "如果",
-                  "就"
+                  [
+                    "如果"
+                  ],
+                  [
+                    "就"
+                  ]
                 ],
                 "Vế đầu là giả thiết chưa xảy ra nên dùng 如果……就……"
               ],
               [
                 "____我对音乐很感兴趣，____我不会唱歌。",
                 [
-                  "虽然",
-                  "但是"
+                  [
+                    "虽然"
+                  ],
+                  [
+                    "但是"
+                  ]
                 ],
                 "Hai vế trái ngược nhau nên dùng 虽然……但是……"
               ],
               [
                 "____他学习很努力，____汉语水平一直没提高。",
                 [
-                  "虽然",
-                  "但是"
+                  [
+                    "虽然"
+                  ],
+                  [
+                    "但是"
+                  ]
                 ],
                 "Chăm học mà không tiến bộ là ý trái ngược, dùng 虽然……但是……"
               ],
               [
                 "____你不努力学习，你的汉语水平____不会提高。",
                 [
-                  "如果",
-                  "就"
+                  [
+                    "如果"
+                  ],
+                  [
+                    "就"
+                  ]
                 ],
                 "Giả thiết chưa xảy ra, kết quả suy ra từ giả thiết đó."
               ],
               [
                 "____他的儿子感冒了，____他今天在家照顾儿子。",
                 [
-                  "因为",
-                  "所以"
+                  [
+                    "因为"
+                  ],
+                  [
+                    "所以"
+                  ]
                 ],
                 "Con ốm là nguyên nhân, ở nhà chăm con là kết quả."
               ]
@@ -15642,6 +16113,277 @@ window.HSK_CONTENT = {
                 "Đã cho người khác mượn."
               ]
             ]
+          },
+          {
+            "title": "练一练 · Hoàn thành câu với 如果……就……",
+            "description": "Bài luyện slide 18. Slide không in đáp án; câu dưới đây là một cách viết hợp lệ.",
+            "items": [
+              [
+                "如果明天下雨的话，____。",
+                [
+                  "我们就不去爬山了",
+                  "我就在家看书"
+                ],
+                "Vế sau mở đầu bằng 就.",
+                ""
+              ],
+              [
+                "如果考试考得很好的话，____。",
+                [
+                  "妈妈就带我去旅游",
+                  "我就买一个新手机"
+                ],
+                "Vế kết quả có 就.",
+                ""
+              ],
+              [
+                "____，我就跟朋友去踢足球。",
+                [
+                  "如果明天不下雨的话",
+                  "如果我有时间的话"
+                ],
+                "Vế điều kiện mở đầu bằng 如果.",
+                ""
+              ],
+              [
+                "如果有钱的话，____。",
+                [
+                  "我就买一个大房子",
+                  "我就去很多国家旅游"
+                ],
+                "Vế kết quả có 就.",
+                ""
+              ],
+              [
+                "____，我就买给你。",
+                [
+                  "如果你喜欢的话",
+                  "如果这件衣服不贵的话"
+                ],
+                "Vế điều kiện mở đầu bằng 如果.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành câu với V/adj + 得 + cụm động từ",
+            "description": "Bài luyện slide 29. Slide không in đáp án; câu dưới đây là một cách viết hợp lệ.",
+            "items": [
+              [
+                "我牙疼得____。",
+                [
+                  "吃不下饭",
+                  "睡不着觉"
+                ],
+                "得 nối sang mức độ, phía sau là cụm động từ.",
+                ""
+              ],
+              [
+                "大卫的汉语水平提高了，他高兴得____。",
+                [
+                  "跳了起来",
+                  "笑了起来"
+                ],
+                "高兴得 + cụm động từ chỉ mức độ vui.",
+                ""
+              ],
+              [
+                "这个星期她忙得____。",
+                [
+                  "没时间吃饭",
+                  "没时间休息"
+                ],
+                "忙得 + cụm động từ.",
+                ""
+              ],
+              [
+                "小刚又迟到了，周经理气得____。",
+                [
+                  "说不出话来",
+                  "不想再说他了"
+                ],
+                "气得 + cụm động từ.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành câu với AA 的",
+            "description": "Bài nhìn tranh nói câu ở slide 34-35, đáp án đã in sẵn trên slide.",
+            "items": [
+              [
+                "这些花____，草____。",
+                [
+                  [
+                    "红红的"
+                  ],
+                  [
+                    "绿绿的"
+                  ]
+                ],
+                "Tính từ một âm láy lại rồi thêm 的.",
+                "images/l0911/hua-cao.png"
+              ],
+              [
+                "要下雨了，外面的天空____。",
+                [
+                  "黑黑的"
+                ],
+                "黑 láy thành 黑黑的.",
+                "images/l0911/tian-kong.png"
+              ],
+              [
+                "这个女生脸____，头发____，眼睛____。",
+                [
+                  [
+                    "白白的"
+                  ],
+                  [
+                    "长长的"
+                  ],
+                  [
+                    "大大的"
+                  ]
+                ],
+                "Ba cụm AA 的 tả khuôn mặt, tóc và mắt.",
+                "images/l0911/nv-sheng.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn chữ Hán đúng",
+            "description": "Bài 辨认汉字 ở slide 38. Mỗi câu chọn trong cặp chữ gần giống ghi trong ngoặc.",
+            "items": [
+              [
+                "小丽每天早上先去公园跑两千____，再____公司上班。（米、来）",
+                [
+                  [
+                    "米"
+                  ],
+                  [
+                    "来"
+                  ]
+                ],
+                "两千米 — hai nghìn mét; 来公司 — đến công ty.",
+                ""
+              ],
+              [
+                "周秘书，____果白小____回来了，请你让她给我打个电话。（姐、如）",
+                [
+                  [
+                    "如"
+                  ],
+                  [
+                    "姐"
+                  ]
+                ],
+                "如果 — nếu; 小姐 — cô.",
+                ""
+              ],
+              [
+                "这儿附____有个超市，我们进去买几____水果吧。（斤、近）",
+                [
+                  [
+                    "近"
+                  ],
+                  [
+                    "斤"
+                  ]
+                ],
+                "附近 — gần đây; 几斤 — mấy cân.",
+                ""
+              ],
+              [
+                "医生检____完我的牙后，让我少吃些____蕉。（查、香）",
+                [
+                  [
+                    "查"
+                  ],
+                  [
+                    "香"
+                  ]
+                ],
+                "检查 — kiểm tra; 香蕉 — chuối.",
+                ""
+              ],
+              [
+                "天气越来越冷，我怕你感____，所以给你买了个____子。（帽、冒）",
+                [
+                  [
+                    "冒"
+                  ],
+                  [
+                    "帽"
+                  ]
+                ],
+                "感冒 — cảm; 帽子 — mũ.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành hội thoại bằng từ và cấu trúc mới",
+            "description": "Bài hoàn thành hội thoại ở slide 39-42. Mỗi bài là một hội thoại trọn vẹn; đáp án đã in sẵn trên slide.",
+            "items": [
+              [
+                "A：这条裙子____（AA 的），真好看。\nB：是啊。但是太贵了，____（如果），我就买。\nA：生日的时候，我送给你吧。\nB：真的吗？太好了。",
+                [
+                  [
+                    "红红的"
+                  ],
+                  [
+                    "如果便宜"
+                  ]
+                ],
+                "AA 的 tả màu váy; vế điều kiện mở đầu bằng 如果.",
+                ""
+              ],
+              [
+                "A：你怎么还不学习？\nB：我现在累得____。\nA：____你考试考得好，我就带你去玩儿。\nB：太好了，我现在就学习。",
+                [
+                  [
+                    "不想学习"
+                  ],
+                  [
+                    "如果"
+                  ]
+                ],
+                "累得 + cụm động từ; 如果……就…… nối điều kiện và kết quả.",
+                ""
+              ],
+              [
+                "A：____，就帮我做饭吧。\nB：今天我忙得____，让我休息一下吧。\nA：行，我自己去做饭。\nB：好。",
+                [
+                  [
+                    "如果你有时间的话"
+                  ],
+                  [
+                    "什么都不想做"
+                  ]
+                ],
+                "如果……的话 mở đầu vế điều kiện; 忙得什么都不想做.",
+                ""
+              ],
+              [
+                "A：你看，那个女孩个子____，头发____，眼睛____，真漂亮。\nB：你如果喜欢她的话，____。\nA：我现在已经有女朋友了。\nB：我还没有女朋友呢，那我去吧。",
+                [
+                  [
+                    "高高的"
+                  ],
+                  [
+                    "长长的"
+                  ],
+                  [
+                    "大大的"
+                  ],
+                  [
+                    "就让她做你的女朋友吧"
+                  ]
+                ],
+                "Ba cụm AA 的 tả người; vế sau 如果……的话 dùng 就.",
+                ""
+              ]
+            ]
           }
         ],
         "orders": [
@@ -15705,48 +16447,6 @@ window.HSK_CONTENT = {
                   "起来"
                 ],
                 "弟弟高兴得跳了起来。"
-              ]
-            ]
-          },
-          {
-            "title": "Luyện thêm · Sắp xếp câu có cặp từ nối và AA 的",
-            "description": "Slide 9/11 không có bài sắp xếp cho hai điểm này; các câu dưới đây lấy từ chính câu mẫu ở slide 17, 21 và 32 để luyện trật tự.",
-            "items": [
-              [
-                [
-                  "如果",
-                  "你太累了",
-                  "就",
-                  "休息一会儿"
-                ],
-                "如果你太累了，就休息一会儿。"
-              ],
-              [
-                [
-                  "因为",
-                  "他天天跑步",
-                  "所以",
-                  "身体很好"
-                ],
-                "因为他天天跑步，所以身体很好。"
-              ],
-              [
-                [
-                  "虽然",
-                  "外面很冷",
-                  "但是",
-                  "房间里很热"
-                ],
-                "虽然外面很冷，但是房间里很热。"
-              ],
-              [
-                [
-                  "你送的花",
-                  "红红的",
-                  "我",
-                  "很喜欢"
-                ],
-                "你送的花红红的，我很喜欢。"
               ]
             ]
           }
@@ -16717,64 +17417,55 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Hoàn thành hội thoại bằng từ và cấu trúc mới",
-            "description": "Bài slide 36-39. Chỗ ghi (ABAB) cần một động từ hai âm được láy.",
+            "description": "Bài hoàn thành hội thoại ở slide 36-39. Mỗi bài là một hội thoại trọn vẹn; chỗ ghi (ABAB) cần một động từ hai âm được láy.",
             "items": [
               [
-                "A：老师，您可以帮我____（ABAB）口语吗？",
+                "A：老师，您可以帮我____（ABAB）口语吗？\nB：当然可以。从什么时候开始？\nA：____时候开始都可以。\nB：那从这个星期开始吧。",
                 [
-                  "练习练习"
+                  [
+                    "练习练习"
+                  ],
+                  [
+                    "什么"
+                  ]
                 ],
-                "练习 láy thành 练习练习 (dạng ABAB đã học ngày 09/11)."
+                "练习 láy thành 练习练习 — luyện một chút; 什么时候都 — lúc nào cũng được."
               ],
               [
-                "A：____时候开始都可以。",
+                "A：快考试了，你____（ABAB）吧？\nB：老师，我应该复习什么啊？\nA：____。\nB：好吧，那我都复习吧。",
                 [
-                  "什么"
+                  [
+                    "复习复习"
+                  ],
+                  [
+                    "什么都要复习"
+                  ]
                 ],
-                "什么时候 + 都 nghĩa là lúc nào cũng được."
+                "复习复习 — ôn lại một chút; câu trả lời của thầy dùng 什么……都 nên B mới nói 那我都复习吧."
               ],
               [
-                "A：快考试了，你____（ABAB）吧？",
+                "A：今天天气不错，我们出去____（ABAB）吧。\nB：好，我去换衣服。\nA：我们去哪个公园呢？\nB：____公园都可以。",
                 [
-                  "复习复习"
+                  [
+                    "锻炼锻炼"
+                  ],
+                  [
+                    "哪个"
+                  ]
                 ],
-                "复习 → 复习复习."
+                "锻炼锻炼 — vận động một chút; 哪个……都 — công viên nào cũng được."
               ],
               [
-                "A：我应该复习什么啊？ B：____。",
+                "A：周末你打算做什么？\nB：我打算在家里____（ABAB）。\nA：你每个周末都打扫房间吗？\nB：不一定。____有时间就打扫一下。",
                 [
-                  "什么都要复习",
-                  "什么都复习"
+                  [
+                    "打扫打扫"
+                  ],
+                  [
+                    "哪个周末"
+                  ]
                 ],
-                "什么都 nghĩa là cái gì cũng."
-              ],
-              [
-                "A：今天天气不错，我们出去____（ABAB）吧。",
-                [
-                  "锻炼锻炼"
-                ],
-                "锻炼 → 锻炼锻炼."
-              ],
-              [
-                "B：____公园都可以。",
-                [
-                  "哪个"
-                ],
-                "Sau 哪 phải có lượng từ 个."
-              ],
-              [
-                "B：我打算在家里____（ABAB）。",
-                [
-                  "打扫打扫"
-                ],
-                "打扫 → 打扫打扫."
-              ],
-              [
-                "B：不一定。____有时间就打扫一下。",
-                [
-                  "哪个周末"
-                ],
-                "Dạng hô ứng: 哪个周末……就……"
+                "打扫打扫 — dọn dẹp một chút; 哪个周末……就 — cuối tuần nào rảnh thì dọn."
               ]
             ]
           },
@@ -16964,6 +17655,101 @@ window.HSK_CONTENT = {
                 "决定 — quyết định."
               ]
             ]
+          },
+          {
+            "title": "练一练 · Mở rộng câu với động từ láy ABAB",
+            "description": "Bài luyện slide 35. Mẫu: 休息 —— 休息休息 —— 太累了，我们休息休息吧。Slide không in đáp án câu đầy đủ.",
+            "items": [
+              [
+                "检查 —— ____ —— ____。",
+                [
+                  [
+                    "检查检查"
+                  ],
+                  [
+                    "医生给他检查检查身体吧"
+                  ]
+                ],
+                "Động từ hai âm láy theo kiểu ABAB.",
+                ""
+              ],
+              [
+                "介绍 —— ____ —— ____。",
+                [
+                  [
+                    "介绍介绍"
+                  ],
+                  [
+                    "你给大家介绍介绍你的家乡吧"
+                  ]
+                ],
+                "介绍介绍 — giới thiệu một chút.",
+                ""
+              ],
+              [
+                "打扫 —— ____ —— ____。",
+                [
+                  [
+                    "打扫打扫"
+                  ],
+                  [
+                    "房间太脏了，我们打扫打扫吧"
+                  ]
+                ],
+                "打扫打扫 — dọn dẹp một chút.",
+                ""
+              ],
+              [
+                "锻炼 —— ____ —— ____。",
+                [
+                  [
+                    "锻炼锻炼"
+                  ],
+                  [
+                    "天气不错，我们出去锻炼锻炼吧"
+                  ]
+                ],
+                "锻炼锻炼 — vận động một chút.",
+                ""
+              ],
+              [
+                "复习 —— ____ —— ____。",
+                [
+                  [
+                    "复习复习"
+                  ],
+                  [
+                    "快考试了，你快复习复习吧"
+                  ]
+                ],
+                "复习复习 — ôn lại một chút.",
+                ""
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh nói câu với 每……都……",
+            "description": "Bài nhìn tranh nói câu ở slide 62, mẫu câu đã in sẵn trên slide.",
+            "items": [
+              [
+                "____。（每道菜）",
+                [
+                  "我每道菜都想吃",
+                  "我每道菜都不想吃"
+                ],
+                "每 + lượng từ + danh từ + 都 + động từ.",
+                "images/l1311/mei-dao-cai.png"
+              ],
+              [
+                "____。（每个地方）",
+                [
+                  "我每个地方都想去",
+                  "我每个地方都不想去"
+                ],
+                "每个地方都……: chỗ nào cũng.",
+                "images/l1311/mei-ge-di-fang.png"
+              ]
+            ]
           }
         ],
         "orders": [
@@ -17000,52 +17786,6 @@ window.HSK_CONTENT = {
                   "谁"
                 ],
                 "谁都想去听音乐会。"
-              ]
-            ]
-          },
-          {
-            "title": "Luyện thêm · Sắp xếp câu có 为了, 从……起 và 后来",
-            "description": "Ghép thẻ thành câu dùng đúng cấu trúc mới của ngày hôm nay.",
-            "items": [
-              [
-                [
-                  "从明天起",
-                  "我",
-                  "每天",
-                  "决定",
-                  "去长跑"
-                ],
-                "从明天起，我决定每天去长跑。"
-              ],
-              [
-                [
-                  "为了",
-                  "健康",
-                  "我",
-                  "多锻炼锻炼了",
-                  "真应该"
-                ],
-                "为了健康，我真应该多锻炼锻炼了。"
-              ],
-              [
-                [
-                  "我们",
-                  "过去",
-                  "是邻居",
-                  "后来",
-                  "是大学同学"
-                ],
-                "我们过去是邻居，后来是大学同学。"
-              ],
-              [
-                [
-                  "这是",
-                  "我",
-                  "为你",
-                  "的鲜花",
-                  "买"
-                ],
-                "这是我为你买的鲜花。"
               ]
             ]
           }
@@ -17854,35 +18594,28 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Hoàn thành câu với 只要……就……",
-            "description": "Bài slide 13. Thêm vế còn thiếu cho đủ câu.",
+            "description": "Bài hoàn thành hội thoại ở slide 13. Đọc cả hai lượt nói rồi thêm vế còn thiếu.",
             "items": [
               [
-                "我觉得只要我对别人好，____。",
+                "A：你对大家都这么好啊？\nB：是啊！我觉得只要我对别人好，____。",
                 [
                   "别人就会对我好"
                 ],
-                "Hai chủ ngữ khác nhau nên vế sau giữ chủ ngữ 别人 rồi mới tới 就."
+                "A khen B tốt với mọi người nên vế sau nói về phản ứng của người khác; hai chủ ngữ khác nhau nên vế sau giữ chủ ngữ 别人 rồi mới tới 就."
               ],
               [
-                "你们玩儿吧，____，我就高兴。",
+                "A：妈妈，你来跟我们一起玩儿吧。\nB：你们玩儿吧，____，我就高兴。",
                 [
                   "只要你们玩儿得高兴"
                 ],
-                "Vế điều kiện mở đầu bằng 只要 + chủ ngữ 你们."
+                "Mẹ từ chối chơi cùng nhưng vẫn vui vì con vui; vế điều kiện mở đầu bằng 只要 + chủ ngữ 你们."
               ],
               [
-                "只要你努力学习，____。",
+                "A：只要你努力学习，____。\nB：老师，我一定会努力的。",
                 [
                   "就能考得好"
                 ],
-                "Cùng một chủ ngữ nên vế sau lược chủ ngữ."
-              ],
-              [
-                "____，我就跟你去。",
-                [
-                  "只要你想去"
-                ],
-                "Dạng hai chủ ngữ của 只要……就……"
+                "B trả lời là sẽ cố gắng nên vế thiếu là lời động viên của thầy cô; cùng một chủ ngữ nên vế sau lược chủ ngữ."
               ]
             ]
           },
@@ -17983,8 +18716,12 @@ window.HSK_CONTENT = {
               [
                 "她热情____回答了我____问题。",
                 [
-                  "地",
-                  "的"
+                  [
+                    "地"
+                  ],
+                  [
+                    "的"
+                  ]
                 ],
                 "热情 bổ nghĩa cho động từ 回答 nên dùng 地; 我 bổ nghĩa cho 问题 nên dùng 的."
               ],
@@ -18005,16 +18742,24 @@ window.HSK_CONTENT = {
               [
                 "你____汉字写____越来越漂亮了。",
                 [
-                  "的",
-                  "得"
+                  [
+                    "的"
+                  ],
+                  [
+                    "得"
+                  ]
                 ],
                 "你的汉字 là cụm danh từ; 写得…… là bổ ngữ trạng thái."
               ],
               [
                 "早上女儿着急____告诉我，昨天买____小狗不见了。",
                 [
-                  "地",
-                  "的"
+                  [
+                    "地"
+                  ],
+                  [
+                    "的"
+                  ]
                 ],
                 "着急 bổ nghĩa cho 告诉; 昨天买 bổ nghĩa cho 小狗."
               ]
@@ -18022,72 +18767,70 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Hoàn thành hội thoại bằng từ và cấu trúc mới",
-            "description": "Bài nhìn tranh hoàn thành hội thoại ở slide 31-34.",
+            "description": "Bài nhìn tranh hoàn thành hội thoại ở slide 31-34. Mỗi bài là một hội thoại trọn vẹn, điền đủ các chỗ trống.",
             "items": [
               [
-                "A：最近这____时间，你总是迟到。",
+                "A：最近这____时间，你总是迟到。\nB：我也不想迟到，但是家太远了。\nA：你只要早起一点儿，____。\nB：好，我____我会慢慢____习惯的。",
                 [
-                  "段"
+                  [
+                    "段"
+                  ],
+                  [
+                    "就不会迟到"
+                  ],
+                  [
+                    "相信"
+                  ],
+                  [
+                    "地"
+                  ]
                 ],
-                "段 là lượng từ cho khoảng thời gian.",
+                "段 là lượng từ cho khoảng thời gian; vế sau 只要 cùng chủ ngữ nên lược chủ ngữ; 相信 — tin; 慢慢地 là trạng ngữ nên dùng 地.",
                 "images/l1611/chi-dao.png"
               ],
               [
-                "A：你只要早起一点儿，____。",
+                "A：你喜欢看哪种电影？\nB：只要是____，我就喜欢。\nA：我家有很多____的电影光盘。\nB：太好了，那你借给我一些吧。",
                 [
-                  "就不会迟到"
+                  [
+                    "关于动物的"
+                  ],
+                  [
+                    "关于动物"
+                  ]
                 ],
-                "Cùng một chủ ngữ nên vế sau lược chủ ngữ.",
-                "images/l1611/chi-dao.png"
-              ],
-              [
-                "B：好，我____我会慢慢____习惯的。",
-                [
-                  "相信",
-                  "地"
-                ],
-                "相信 — tin; 慢慢地 là trạng ngữ nên dùng 地.",
-                "images/l1611/chi-dao.png"
-              ],
-              [
-                "A：你喜欢看哪种电影？ B：只要是____，我就喜欢。",
-                [
-                  "关于动物的"
-                ],
-                "Dạng 关于 + O + 的 làm định ngữ.",
+                "Chỗ thứ nhất là 关于 + O + 的 làm vị ngữ sau 是; chỗ thứ hai đã có 的 ở sau nên chỉ điền 关于动物.",
                 "images/l1611/kan-dian-ying.png"
               ],
               [
-                "B：____，我们就去爬山。",
+                "A：周末我们去哪儿玩儿？\nB：____，我们就去爬山。\nA：好啊，这____时间太忙了，忙得没有____锻炼。\nB：经常爬山对身体好。",
                 [
-                  "只要不下雨"
+                  [
+                    "只要不下雨"
+                  ],
+                  [
+                    "段"
+                  ],
+                  [
+                    "机会"
+                  ]
                 ],
-                "Vế điều kiện mở đầu bằng 只要.",
+                "Vế điều kiện mở đầu bằng 只要; 这段时间 — quãng thời gian này; 没有机会 — không có cơ hội.",
                 "images/l1611/pa-shan.png"
               ],
               [
-                "A：这____时间太忙了，忙得没有____锻炼。",
+                "A：你还没有吃饱啊？\nB：只要东西好吃，____。\nA：你吃得这么多，小心会____的。\nB：____这个问题，我一点儿也不担心。",
                 [
-                  "段",
-                  "机会"
+                  [
+                    "我就会一直吃"
+                  ],
+                  [
+                    "胖"
+                  ],
+                  [
+                    "关于"
+                  ]
                 ],
-                "段时间 — quãng thời gian; 机会 — cơ hội.",
-                "images/l1611/pa-shan.png"
-              ],
-              [
-                "B：只要东西好吃，____。",
-                [
-                  "我就会一直吃"
-                ],
-                "Dạng hai vế cùng chủ ngữ 我.",
-                "images/l1611/chi-dong-xi.png"
-              ],
-              [
-                "B：____这个问题，我一点儿也不担心。",
-                [
-                  "关于"
-                ],
-                "关于 đứng đầu câu nêu chủ đề.",
+                "Hai vế cùng chủ ngữ 我 nhưng ở đây vẫn nêu lại 我 cho rõ; 会……的 bọc lấy 胖; 关于 đứng đầu câu nêu chủ đề.",
                 "images/l1611/chi-dong-xi.png"
               ]
             ]
@@ -18106,17 +18849,27 @@ window.HSK_CONTENT = {
               [
                 "他还____5 万块，想____周明____。",
                 [
-                  "差",
-                  "向",
-                  "借钱"
+                  [
+                    "差"
+                  ],
+                  [
+                    "向"
+                  ],
+                  [
+                    "借钱"
+                  ]
                 ],
                 "课文1: 还差5万块钱，想向你借点钱."
               ],
               [
                 "周明____了，下午____给他。",
                 [
-                  "同意",
-                  "打"
+                  [
+                    "同意"
+                  ],
+                  [
+                    "打"
+                  ]
                 ],
                 "课文1: 钱下午打给你."
               ],
@@ -18130,32 +18883,48 @@ window.HSK_CONTENT = {
               [
                 "妈妈觉得____和小孩一样，需要人____。",
                 [
-                  "动物",
-                  "照顾"
+                  [
+                    "动物"
+                  ],
+                  [
+                    "照顾"
+                  ]
                 ],
                 "课文2: 动物和小孩一样，都需要人照顾."
               ],
               [
                 "小明说____妈妈买，他____会照顾好它。",
                 [
-                  "只要",
-                  "就"
+                  [
+                    "只要"
+                  ],
+                  [
+                    "就"
+                  ]
                 ],
                 "课文2: 只要你给我买，我就能照顾好它."
               ],
               [
                 "这家公司____很有名，____工作环境好。",
                 [
-                  "不但",
-                  "而且"
+                  [
+                    "不但"
+                  ],
+                  [
+                    "而且"
+                  ]
                 ],
                 "课文3 (slide 50)."
               ],
               [
                 "学生____家人会同意，经理给他一个____。",
                 [
-                  "相信",
-                  "机会"
+                  [
+                    "相信"
+                  ],
+                  [
+                    "机会"
+                  ]
                 ],
                 "课文3: 我相信他们就会同意的 / 谢谢您给我这个机会."
               ]
@@ -18289,35 +19058,42 @@ window.HSK_CONTENT = {
         "orders": [
           {
             "title": "练一练 · Sắp xếp câu có 只要……就……",
-            "description": "Bài 连词成句 ở slide 14.",
-            "items": [
+            "description": "Bài 连词成句 ở slide 14. Thẻ giữ nguyên từng từ rời như trên slide.",
+                        "items": [
               [
                 [
+                  "下雨",
                   "只要",
-                  "不下雨",
+                  "爬山",
+                  "不",
                   "我们",
                   "就",
-                  "去爬山"
+                  "去"
                 ],
                 "只要不下雨，我们就去爬山。"
               ],
               [
                 [
                   "只要",
+                  "病",
                   "吃药",
-                  "你的病",
-                  "就",
-                  "好了"
+                  "你的",
+                  "好了",
+                  "就"
                 ],
                 "只要吃药，你的病就好了。"
               ],
               [
                 [
+                  "学习",
+                  "努力",
                   "只要",
-                  "努力学习",
-                  "你的汉语水平",
-                  "就会",
-                  "提高"
+                  "提高",
+                  "就",
+                  "水平",
+                  "汉语",
+                  "会",
+                  "你的"
                 ],
                 "只要努力学习，你的汉语水平就会提高。"
               ]
@@ -18325,35 +19101,43 @@ window.HSK_CONTENT = {
           },
           {
             "title": "练一练 · Sắp xếp câu có 向",
-            "description": "Bài 连词成句 ở slide 25.",
-            "items": [
+            "description": "Bài 连词成句 ở slide 25. Thẻ giữ nguyên từng từ rời như trên slide (câu 2 bỏ thẻ 了 thừa của slide gốc).",
+                        "items": [
               [
                 [
-                  "我",
-                  "想",
-                  "向你",
+                  "向",
+                  "书",
                   "借",
-                  "本书"
+                  "想",
+                  "我",
+                  "你",
+                  "本"
                 ],
                 "我想向你借本书。"
               ],
               [
                 [
+                  "地铁",
                   "我",
-                  "想坐地铁",
+                  "坐",
+                  "想",
+                  "向",
                   "要",
-                  "向哪儿",
+                  "哪儿",
                   "走"
                 ],
                 "我想坐地铁，要向哪儿走？"
               ],
               [
                 [
-                  "是我的错",
-                  "我",
-                  "要",
-                  "向你",
-                  "说对不起"
+                  "是",
+                  "错",
+                  "我的",
+                  "对不起",
+                  "我要",
+                  "你",
+                  "说",
+                  "向"
                 ],
                 "是我的错，我要向你说对不起。"
               ]
