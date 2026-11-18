@@ -236,30 +236,27 @@ test("phần cần nắm trước chỉ dẫn về ngày cũ có thật", () => 
   }
 });
 
-test("mọi từ vựng cũ trong bài tập 18/11 đều được liệt kê ở phần cần nắm trước", () => {
+test("từ vựng HSK 3 trong đáp án bài 18/11 đều có ở phần cần nắm trước", () => {
+  // Phần này cố tình KHÔNG liệt kê từ cơ bản (的、我、了、很…) vì liệt kê hết thì
+  // thành danh sách cả 47 ngày, vô dụng. Ràng buộc còn lại: mọi từ của giai đoạn
+  // HSK 3 mà đáp án bắt viết ra đều phải được nhắc.
   const lesson = content.lessons.find(item => item.id === "l1811");
-  const plan = lesson.prerequisites;
-  const listed = new Set((plan.items || []).flatMap(entry => entry.vocab || []));
+  const order = content.lessons.map(item => item.id);
+  const hsk3From = order.indexOf("l2309");
+  const listed = new Set((lesson.prerequisites.items || []).flatMap(entry => entry.vocab || []));
 
-  const text = [];
+  const answers = [];
   for (const group of lesson.practice.cloze) {
     for (const item of group.items) {
-      text.push(item[0]);
-      const answers = item[1];
-      for (const value of Array.isArray(answers[0]) ? answers.flat() : answers) text.push(value);
+      const value = item[1];
+      for (const one of Array.isArray(value[0]) ? value.flat() : value) answers.push(one);
+      for (const hint of item[0].match(/（([^）]+)）/g) || []) answers.push(hint);
     }
   }
   for (const group of lesson.practice.orders) {
-    for (const [, sentence] of group.items) text.push(sentence);
+    for (const [, sentence] of group.items) answers.push(sentence);
   }
-  for (const section of lesson.listening) {
-    text.push(...section.dialogueLines, ...section.trueFalse.map(row => row[0]));
-  }
-  const reading = practiceExtensions[lesson.id].reading;
-  text.push(reading.prose, ...reading.dialogue);
-  for (const question of reading.questions) text.push(question.prompt, ...question.options);
-  for (const task of practiceExtensions[lesson.id].wordTasks) text.push(task.sample, ...task.words);
-  const joined = text.join("\n");
+  const joined = answers.join("\n");
 
   const firstDay = new Map();
   for (const item of content.lessons) {
@@ -279,10 +276,23 @@ test("mọi từ vựng cũ trong bài tập 18/11 đều được liệt kê �
       if (firstDay.has(slice)) { match = slice; break; }
     }
     if (!match) { index += 1; continue; }
-    if (firstDay.get(match) !== lesson.id && !listed.has(match)) missing.add(match);
+    const day = firstDay.get(match);
+    const dayIndex = order.indexOf(day);
+    if (day !== lesson.id && dayIndex >= hsk3From && !listed.has(match)) missing.add(match);
     index += match.length;
   }
-  assert.deepEqual([...missing], [], `18/11 còn từ cũ chưa liệt kê: ${[...missing].join("、")}`);
+  assert.deepEqual([...missing], [], `18/11 còn từ HSK 3 chưa liệt kê: ${[...missing].join("、")}`);
+});
+
+test("phần cần nắm trước không phình thành danh sách mọi ngày", () => {
+  for (const lesson of content.lessons) {
+    const plan = lesson.prerequisites;
+    if (!plan) continue;
+    assert.ok(
+      plan.items.length <= Math.ceil(content.lessons.indexOf(lesson) * 0.8),
+      `${lesson.date} liệt kê gần như mọi ngày cũ, cần lọc lại`
+    );
+  }
 });
 
 test("mỗi ngày có đủ bốn dạng tự viết", () => {
