@@ -1225,6 +1225,21 @@
     `;
   }
 
+  function prerequisiteWordCard(word, source) {
+    // Thẻ từ nhỏ: chữ Hán, phiên âm và nghĩa lấy thẳng từ bảng từ vựng của ngày đó.
+    const entry = source.vocab.find(one => one[0] === word)
+      || source.vocab.find(one => one[0].includes(word));
+    const pinyin = entry ? entry[1] : "";
+    const meaning = entry ? entry[2].replace(/\s*\(Hán-Việt:[^)]*\)/, "").trim() : "";
+    return `
+      <span class="prereq-word">
+        <span class="prereq-word-hanzi" lang="zh-Hans">${escapeHtml(word)}</span>
+        ${pinyin ? `<span class="prereq-word-pinyin">${escapeHtml(pinyin)}</span>` : ""}
+        ${meaning ? `<span class="prereq-word-meaning">${escapeHtml(meaning)}</span>` : ""}
+      </span>
+    `;
+  }
+
   function renderPrerequisites(item) {
     // Danh sách ngày cũ chứa từ vựng và cấu trúc mà bài tập hôm nay dùng lại,
     // chia theo cấp giáo trình giống thanh bên để thấy ngay phần nào là nền HSK 1/2/3.
@@ -1257,8 +1272,8 @@
             <td>${entry.structures?.length
               ? `<ul>${entry.structures.map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul>`
               : "<span class=\"prereq-empty\">—</span>"}</td>
-            <td lang="zh-Hans">${entry.vocab?.length
-              ? entry.vocab.map(word => escapeHtml(word)).join("、")
+            <td>${entry.vocab?.length
+              ? `<div class="prereq-words">${entry.vocab.map(word => prerequisiteWordCard(word, source)).join("")}</div>`
               : "<span class=\"prereq-empty\">—</span>"}</td>
           </tr>
         `;
