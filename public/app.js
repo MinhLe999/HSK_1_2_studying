@@ -1226,32 +1226,61 @@
   }
 
   function renderPrerequisites(item) {
-    // Danh sách ngày cũ chứa từ vựng và cấu trúc mà bài tập hôm nay dùng lại.
+    // Danh sách ngày cũ chứa từ vựng và cấu trúc mà bài tập hôm nay dùng lại,
+    // chia theo cấp giáo trình giống thanh bên để thấy ngay phần nào là nền HSK 1/2/3.
     const plan = item.prerequisites;
     if (!plan || !plan.items?.length) return "";
-    const rows = plan.items.map(entry => {
+
+    const groups = [];
+    for (const entry of plan.items) {
       const source = lessons.find(one => one.id === entry.lessonId);
-      if (!source) return "";
-      const order = lessons.indexOf(source) + 1;
+      if (!source) continue;
+      const level = hskLevel(source.date);
+      if (!groups.length || groups.at(-1).level !== level) groups.push({ level, entries: [] });
+      groups.at(-1).entries.push({ entry, source });
+    }
+
+    const countOf = (entries, key) =>
+      entries.reduce((total, one) => total + (one.entry[key]?.length || 0), 0);
+
+    const body = groups.map(group => {
+      const rows = group.entries.map(({ entry, source }) => {
+        const order = lessons.indexOf(source) + 1;
+        return `
+          <tr>
+            <th scope="row">
+              <button class="prereq-jump" type="button" data-action="goToLesson"
+                data-lesson-id="${escapeHtml(source.id)}" data-target-view="lesson">
+                Bài ${order} · ${escapeHtml(source.date)}
+              </button>
+            </th>
+            <td>${entry.structures?.length
+              ? `<ul>${entry.structures.map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul>`
+              : "<span class=\"prereq-empty\">—</span>"}</td>
+            <td lang="zh-Hans">${entry.vocab?.length
+              ? entry.vocab.map(word => escapeHtml(word)).join("、")
+              : "<span class=\"prereq-empty\">—</span>"}</td>
+          </tr>
+        `;
+      }).join("");
       return `
-        <tr>
-          <th scope="row">
-            <button class="prereq-jump" type="button" data-action="goToLesson"
-              data-lesson-id="${escapeHtml(source.id)}" data-target-view="lesson">
-              Bài ${order} · ${escapeHtml(source.date)}
-            </button>
-          </th>
-          <td>${entry.structures?.length
-            ? `<ul>${entry.structures.map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul>`
-            : "<span class=\"prereq-empty\">—</span>"}</td>
-          <td lang="zh-Hans">${entry.vocab?.length
-            ? entry.vocab.map(word => escapeHtml(word)).join("、")
-            : "<span class=\"prereq-empty\">—</span>"}</td>
-        </tr>
+        <tbody class="prereq-level">
+          <tr class="prereq-level-row">
+            <th scope="colgroup" colspan="3">
+              ${escapeHtml(group.level)}
+              <span class="prereq-level-count">
+                ${group.entries.length} ngày · ${countOf(group.entries, "structures")} cấu trúc ·
+                ${countOf(group.entries, "vocab")} từ
+              </span>
+            </th>
+          </tr>
+          ${rows}
+        </tbody>
       `;
     }).join("");
-    const structureCount = plan.items.reduce((total, entry) => total + (entry.structures?.length || 0), 0);
-    const vocabCount = plan.items.reduce((total, entry) => total + (entry.vocab?.length || 0), 0);
+
+    const structureCount = countOf(groups.flatMap(group => group.entries), "structures");
+    const vocabCount = countOf(groups.flatMap(group => group.entries), "vocab");
     return `
       <section class="prereq-box">
         <h3>Cần nắm trước khi làm bài</h3>
@@ -1262,7 +1291,7 @@
             <thead>
               <tr><th scope="col">Ngày học</th><th scope="col">Cấu trúc dùng lại</th><th scope="col">Từ vựng dùng lại</th></tr>
             </thead>
-            <tbody>${rows}</tbody>
+            ${body}
           </table>
         </div>
       </section>
