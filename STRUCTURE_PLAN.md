@@ -542,6 +542,18 @@ Quy chuẩn cho mọi ngày:
 | l1611-s7 | 5.2 关于 + đối tượng + 的 + danh từ | … về …, … liên quan đến … (bổ nghĩa cho danh từ) | Dạng này cụm 关于 nằm TRONG câu và bổ nghĩa cho một danh từ, bắt buộc có 的；thường gặp với 书、电影、问题、方法、新闻. | 我最近看了一些关于中国文化的电影。；这是一些关于中国节日的书。；你去问问李老师吧，他能告诉你一些关于汉语学习的方法。 | Gần đây tôi xem mấy bộ phim về văn hóa Trung Quốc.；Đây là mấy quyển sách về ngày lễ Trung Quốc.；Bạn đi hỏi thầy Lý đi, thầy có thể chỉ cho bạn vài cách học tiếng Hán. | — |
 | l1611-s8 | 6. 的／地／得 | Ba trợ từ kết cấu đọc cùng là "de" | 的 nối định ngữ với DANH TỪ（tính từ + 的 + danh từ）；地 nối trạng ngữ với ĐỘNG TỪ（tính từ／phó từ + 地 + động từ）；得 nối ĐỘNG TỪ với bổ ngữ trạng thái（động từ + 得 + tính từ）；mẹo nhớ: 的 đứng trước danh từ, 地 đứng trước động từ, 得 đứng sau động từ. | 她热情地回答了我的问题。；我现在饿得能吃三碗米饭。；早上女儿着急地告诉我，昨天买的小狗不见了。 | Cô ấy nhiệt tình trả lời câu hỏi của tôi.；Giờ tôi đói đến mức ăn được ba bát cơm.；Sáng nay con gái sốt ruột bảo tôi rằng con chó mua hôm qua mất rồi. | Trợ từ｜Công thức｜Ví dụ；的｜tính từ + 的 + danh từ｜高兴的女孩儿；地｜tính từ／phó từ + 地 + động từ｜高兴地笑；得｜động từ + 得 + tính từ｜笑得很高兴 |
 
+## l1811 · 18/11/2026 · 出来, 下来, 起来 và 使／叫／让
+| Mã | Công thức | Ý nghĩa | Cách dùng | Ví dụ | Nghĩa |
+| --- | --- | --- | --- | --- | --- |
+| l1811-s1 | 1.1 V + 出来（+ O）／V + 出 + O + 来 | … ra (làm ra cái mới: từ không thành có) | Bổ ngữ xu hướng 出来 gắn sau động từ chỉ việc tạo ra thứ trước đó chưa có: 想出来、写出来、做出来；tân ngữ đặt được ở hai chỗ: 想出一个办法来 hoặc 想出来一个好办法；phủ định có hai dạng: ①没 + V + 出来（没想出来）② V + 不 + 出来（想不出来）；nghi vấn: V + 出来 + 了 + 吗／没有？（写出来了吗？） | 我想出来一个好办法。；他想出一个办法来。；过了一个小时，我还是没想出来这个汉字怎么写。 | Tôi nghĩ ra được một cách hay.；Anh ấy nghĩ ra được một cách.；Qua một tiếng rồi mà tôi vẫn không nghĩ ra chữ Hán này viết thế nào. |
+| l1811-s2 | 1.2 V + 出来 | … ra (nhận ra, phân biệt ra) | Dùng với các động từ tri giác 看、听、吃、闻 để nói NHẬN RA điều gì đó: 看出来、听出来；phủ định: ①没 + V + 出来（没看出来、没听出来）② V + 不 + 出来（看不出来、听不出来）；nghi vấn: V + 出来 + 了 + 吗／没有？（看出来了吗？）；khác dạng 1.1 ở chỗ vật đã có sẵn, chỉ là trước đó mình chưa nhận ra. | 你没看出来吗？他是小刚啊。；你能看出来谁是哥哥，谁是弟弟吗？；你听出来了吗？这是谁的声音？ | Bạn không nhận ra à? Anh ấy là Tiểu Cương mà.；Bạn có nhận ra ai là anh, ai là em không?；Bạn nghe ra chưa? Đây là giọng của ai? |
+| l1811-s3 | 2. adj／V + 下来 | … lại, … xuống (động → tĩnh, mạnh → yếu, nhanh → chậm; hoặc cố định lại) | 下来 nói một trạng thái chuyển sang yếu hơn, chậm hơn, yên hơn（安静下来、慢下来、小下来）hoặc nói hành động giữ lại cố định（写下来、记下来、画下来）；phủ định: ①没 + adj／V + 下来（没安静下来）② adj／V + 不 + 下来（写不下来）；nghi vấn: adj／V + 下来 + 了 + 吗／没有？ | 电影开始了，大家都安静下来了。；雨下了三个小时，现在终于小下来了。；刚才那个新朋友的电话号码我已经记下来了。 | Phim bắt đầu rồi, mọi người đều yên lặng lại.；Mưa suốt ba tiếng, giờ cuối cùng cũng nhỏ dần.；Số điện thoại của người bạn mới lúc nãy tôi đã ghi lại rồi. |
+| l1811-s4 | 3.1 V + 起来 | … ra (nhớ ra: việc nhớ đã có kết quả) | Chủ yếu đi với 想、记 để nói đã nhớ ra: 想起来、记起来；phủ định: ①没 + V + 起来（没想起来）② V + 不 + 起来（想不起来）；nghi vấn: V + 起来 + 了 + 吗／没有？（想起来了吗？）；so với 想出来 (nghĩ ra cái mới) thì 想起来 là nhớ lại cái đã biết. | 阿姨，我是大卫啊！您想起来了吗？；我也想起来了。；她的名字我一下子想不起来了。 | Cô ơi, cháu là Đại Vệ đây! Cô nhớ ra chưa ạ?；Tôi cũng nhớ ra rồi.；Tên cô ấy tự nhiên tôi không nhớ ra được. |
+| l1811-s5 | 3.2 V／adj + 起来 | bắt đầu … (hành động hoặc trạng thái bắt đầu và tiếp diễn) | Nói một hành động hoặc trạng thái BẮT ĐẦU rồi kéo dài: 热起来、笑起来、唱起来；phủ định: ①没 + V／adj + 起来 ② V／adj + 不 + 起来；nghi vấn: V／adj + 起来 + 了 + 吗／没有？；với từ ly hợp thì tân ngữ chen vào giữa 起 và 来: 下起雨来、跑起步来、游起泳来、生起气来. | 我们正在聊天儿，她突然生起气来。；刚到六月北京的天气就热起来了。；别的学生都在认真听课，她突然唱起歌来。 | Chúng tôi đang nói chuyện thì cô ấy bỗng nổi giận.；Vừa sang tháng sáu thời tiết Bắc Kinh đã nóng lên.；Các bạn khác đang chăm chú nghe giảng thì cô ấy bỗng hát lên. |
+| l1811-s6 | 3.3 看起来 ＝ 看上去 + nhận xét | trông có vẻ …, nhìn thì … | Dùng khi NHÌN rồi đưa ra đánh giá, ước đoán về ai／cái gì；看起来 và 看上去 thay nhau được；chủ ngữ là người hoặc vật được nhìn, phần sau là nhận xét（年轻、漂亮、不太高兴、像四十多岁）. | 穿了这条裙子，你看起来只有十八岁。；她一天没说话，看起来不太高兴。；他今天穿蓝西服，看上去像四十多岁。 | Mặc chiếc váy này trông bạn chỉ như mười tám tuổi.；Cô ấy cả ngày không nói gì, trông có vẻ không vui lắm.；Hôm nay anh ấy mặc vest xanh lam, trông như ngoài bốn mươi. |
+| l1811-s7 | 3.4 adj + 起来 ／ adj + 下来 | tính từ tăng lên dùng 起来, giảm xuống dùng 下来 | Tính từ chỉ mức độ TĂNG đi với 起来: 多、高、胖、好、长、热、快、贵、热情（không nói “下来”）；tính từ chỉ mức độ GIẢM đi với 下来: 少、矮、瘦、黑、冷、慢、便宜、安静；một vài tính từ của nhóm giảm vẫn ghép được với 起来 khi muốn nói “bắt đầu trở nên”. | 他胖起来了。；他瘦下来了。；天黑下来了。 | Anh ấy béo lên rồi.；Anh ấy gầy đi rồi.；Trời tối dần rồi. |
+| l1811-s8 | 4. S + 使／叫／让 + O + adj／V | khiến cho …, làm cho … | S là người hoặc sự việc gây ra cảm giác, O là người chịu tác động, phía sau là tính từ hoặc động từ nói cảm giác／thay đổi đó；使 thiên về văn viết, 叫 thiên về khẩu ngữ, 让 dùng được cả hai；đây chính là câu kiêm ngữ: O vừa là tân ngữ của 使／叫／让 vừa là chủ ngữ của phần sau. | 学习使我快乐。；穿黑色运动服让他看上去不年轻。；我想把照片发给朋友们，叫朋友们高兴高兴。 | Việc học khiến tôi vui vẻ.；Mặc đồ thể thao màu đen làm anh ấy trông không trẻ.；Tôi muốn gửi ảnh cho các bạn, để các bạn cũng vui. |
+
 ### l2705 · 27/05/2026
 
 #### Đoạn văn
@@ -2312,3 +2324,39 @@ Quy chuẩn cho mọi ngày:
 | l1611-w2 | hỏi vay tiền để mua nhà | 向 + người + động từ | 向；借 | Dùng đủ hai từ để nói bạn định mua nhà nên muốn vay bạn mình ít tiền. | 我打算买房子了，想向你借点钱。 |
 | l1611-w3 | kể loại phim mình hay xem | 关于 + đối tượng + 的 + danh từ | 关于；动物 | Dùng đủ hai từ để nói gần đây bạn xem mấy bộ phim về động vật. | 我最近看了一些关于动物的电影。 |
 
+
+### l1811 · 18/11/2026
+
+#### Đoạn văn
+
+> 秋天的时候，我和朋友们一起去黄河旅游，每个地方都让我非常难忘。一路上我们经过了很多小城市，坐在船上一边看一边照相，我照了很多张照片。河边有很多鸟，叫起来很好听。有个小孩子哭了起来，他爸爸学小鸟叫，他马上就安静下来了。回来以后我把照片洗出来，拿给同事看，他们都没看出来照片里穿蓝衣服的那位是我。那天我没穿西服，头发也短了一些，脸看上去比以前瘦。朋友说这次旅游使我更年轻了，我听了很高兴。
+
+#### Hội thoại
+
+> 小丽：这张照片上骑马的这位是谁，你看出来了吗？
+> 同事：我没看出来，他看上去很年轻。
+> 小丽：你没看出来吗？他就是小刚啊。
+> 同事：怎么跟平时不太一样？
+> 小丽：他上班穿西服、衬衫，比赛的时候穿运动服，所以看起来不一样。
+> 同事：对了，他家里是不是有一只鸟？
+> 小丽：是啊，他女儿去年秋天出生，哭的时候只要听见爸爸学鸟叫就安静下来。
+> 同事：这件事真让我高兴，我也想起来了，他以前跟我说过。
+> 小丽：等我把照片都洗出来，经过你办公室的时候给你送几张。
+> 同事：太好了，谢谢你。
+
+#### Câu hỏi đọc hiểu
+
+| Mã | Câu hỏi | Lựa chọn | Đáp án | Giải thích |
+| --- | --- | --- | --- | --- |
+| l1811-r1 | 他们是什么时候去黄河旅游的？ | 秋天；春天；夏天；冬天 | 秋天 | Câu đầu đoạn văn nói "秋天的时候，我和朋友们一起去黄河旅游"。 |
+| l1811-r2 | 小孩子哭的时候，他爸爸做了什么？ | 学小鸟叫；给他买礼物；带他坐船；给他照相 | 学小鸟叫 | Đoạn văn nói "他爸爸学小鸟叫，他马上就安静下来了"。 |
+| l1811-r3 | 同事为什么没看出来照片里的人是小刚？ | 他上班穿西服、衬衫，比赛的时候穿运动服；照片太小了；他戴了帽子；照片不清楚 | 他上班穿西服、衬衫，比赛的时候穿运动服 | Tiểu Lệ giải thích vì ngày thường anh ấy mặc vest, lúc thi đấu mặc đồ thể thao nên trông khác. |
+| l1811-r4 | 小刚的女儿是什么时候出生的？ | 去年秋天；今年秋天；去年冬天；今年春天 | 去年秋天 | Trong hội thoại, Tiểu Lệ nói "他女儿去年秋天出生"。 |
+| l1811-r5 | "这次旅游使我更年轻了" 里的 "使" 是什么意思？ | khiến cho, làm cho；đi ngang qua；nhận ra；ghi lại | khiến cho, làm cho | 使／叫／让 đều có nghĩa "khiến cho"; 使 thiên về văn viết, 叫 thiên về khẩu ngữ. |
+#### Đặt câu với từ cho sẵn
+
+| Mã | Chủ đề | Công thức | Từ bắt buộc | Yêu cầu | Câu mẫu |
+| --- | --- | --- | --- | --- | --- |
+| l1811-w1 | kể chuyện đem ảnh đi rửa sau chuyến đi | V + 出来 | 张；出来 | Dùng đủ hai từ để nói bạn đã chọn mấy tấm ảnh đem rửa ra rồi. | 我选了几张照片洗出来了。 |
+| l1811-w2 | dỗ em bé đang khóc | adj + 下来 | 哭；安静 | Dùng đủ hai từ để nói lúc bé khóc, nghe bố bắt chước tiếng chim là bé yên lặng lại ngay. | 她哭的时候，听见爸爸学鸟叫就安静下来了。 |
+| l1811-w3 | nói cảm nhận về chuyến đi | S + 让 + O + adj | 让；难忘 | Dùng đủ hai từ để nói chuyến du lịch này khiến bạn rất khó quên. | 这次旅游让我非常难忘。 |

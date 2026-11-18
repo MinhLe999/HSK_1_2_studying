@@ -872,5 +872,43 @@ window.HSK_EXAMPLE_SUPPLEMENTS = {
       "我最近看了一些关于中国文化的电影。",
       "她热情地回答了我的问题。"
     ]
+  },
+  "l1811": {
+    "additions": [
+      [
+        "这位老人的耳朵不太好，你说话要大声一点儿。",
+        "Tai của cụ không tốt lắm, bạn nói to lên một chút."
+      ],
+      [
+        "秋天的黄河边上有很多鸟，孩子们高兴得叫起来了。",
+        "Mùa thu bên bờ sông Hoàng Hà có rất nhiều chim, bọn trẻ vui đến mức reo lên."
+      ],
+      [
+        "这张照片上的马跑得真快，你看出来是谁骑的了吗？",
+        "Con ngựa trong tấm ảnh này chạy thật nhanh, bạn nhận ra ai cưỡi không?"
+      ],
+      [
+        "他的脸有点儿红，看起来是刚从船上下来的。",
+        "Mặt anh ấy hơi đỏ, trông như vừa từ trên thuyền xuống."
+      ],
+      [
+        "妹妹哭了一会儿就安静下来了，因为妈妈给她看蓝色的小鸟。",
+        "Em gái khóc một lúc là im ngay, vì mẹ cho em xem con chim nhỏ màu xanh lam."
+      ],
+      [
+        "他的头发短了以后，经过的同事都说他年轻了。",
+        "Sau khi anh ấy cắt tóc ngắn, đồng nghiệp đi ngang qua ai cũng bảo anh ấy trẻ ra."
+      ]
+    ],
+    "patternEvidence": [
+      "我想出来一个好办法。",
+      "你没看出来吗？他是小刚啊。",
+      "电影开始了，大家都安静下来了。",
+      "阿姨，我是大卫啊！您想起来了吗？",
+      "我们正在聊天儿，她突然生起气来。",
+      "穿了这条裙子，你看起来只有十八岁。",
+      "他瘦下来了。",
+      "学习使我快乐。"
+    ]
   }
 };

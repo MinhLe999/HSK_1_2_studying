@@ -19206,6 +19206,1456 @@ window.HSK_CONTENT = {
           ]
         ]
       }
+    },
+    {
+      "id": "l1811",
+      "date": "18/11/2026",
+      "shortDate": "18/11",
+      "title": "出来, 下来, 起来 và 使／叫／让",
+      "focus": "V + 出来 (nghĩ ra／nhận ra) / adj·V + 下来 / V·adj + 起来 và 看起来 ＝ 看上去 / S + 使／叫／让 + O + adj",
+      "pages": "slide 1-61",
+      "page": 1,
+      "listening": [
+        {
+          "title": "课文1 · 在家 — mái tóc của con gái",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20260723_172604_vcstlfin/data/sound6.mp3",
+          "note": "Slide 37-39. Hai câu trắc nghiệm ở slide 37, bốn câu đúng/sai ở slide 38. Slide không có bài sắp xếp; thứ tự dưới đây là thứ tự lượt nói trong bài.",
+          "dialogueLines": [
+            "爸爸：女儿最近喜欢把头发放在耳朵后面，你知道为什么吗？",
+            "妈妈：这样可以使她的脸看上去漂亮一些。",
+            "爸爸：我最近觉得她和以前不太一样了。",
+            "妈妈：女儿变化不小，她小时候喜欢短头发，像男孩子一样。",
+            "爸爸：我也想起来了。她现在慢慢地开始像个女孩子了。"
+          ],
+          "trueFalse": [
+            [
+              "女儿一直都有把头发放到耳朵后面的习惯。",
+              false,
+              "Bố nói “女儿最近喜欢把头发放在耳朵后面”, là thói quen MỚI gần đây."
+            ],
+            [
+              "男的觉得女儿最近有点儿变了。",
+              true,
+              "Bố nói “我最近觉得她和以前不太一样了”."
+            ],
+            [
+              "女儿小时候喜欢短头发。",
+              true,
+              "Mẹ nói “她小时候喜欢短头发，像男孩子一样”."
+            ],
+            [
+              "女儿现在还是和以前一样是短头发，像个男孩子。",
+              false,
+              "Bố nói ngược lại: “她现在慢慢地开始像个女孩子了”."
+            ],
+            [
+              "女儿把头发放在耳朵后面是因为这样看上去漂亮一些。",
+              true,
+              "Slide 37 câu 1: đáp án là 看上去漂亮."
+            ]
+          ]
+        },
+        {
+          "title": "课文2 · 在看照片 — ảnh cuộc thi cưỡi ngựa",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20260723_172604_vcstlfin/data/sound10.mp3",
+          "note": "Slide 42-44. Hai câu trắc nghiệm ở slide 42 (đáp án: 骑马 và 小刚), bốn câu đúng/sai ở slide 43.",
+          "dialogueLines": [
+            "小丽：上次我们参加骑马比赛的照片，我选了几张洗出来了。",
+            "同事：快给我看看。骑得最快的这位是谁？",
+            "小丽：你没看出来吗？他是小刚啊。",
+            "同事：怎么看上去跟现在不太一样？",
+            "小丽：他上班穿西服、衬衫，比赛的时候穿的是运动服。",
+            "同事：他今天穿蓝西服，看上去像40多岁，还是穿运动服让他更年轻。"
+          ],
+          "trueFalse": [
+            [
+              "女的和小刚都参加过骑马比赛。",
+              true,
+              "Tiểu Lệ nói “上次我们参加骑马比赛的照片”, trong ảnh có cả Tiểu Cương."
+            ],
+            [
+              "男的不认识小刚。",
+              false,
+              "Đồng nghiệp biết Tiểu Cương, chỉ là trong ảnh trông khác nên không nhận ra."
+            ],
+            [
+              "小刚上班总是穿蓝西服。",
+              false,
+              "Đi làm anh ấy mặc vest và sơ mi; HÔM NAY mới mặc vest xanh lam."
+            ],
+            [
+              "小刚已经40多岁了。",
+              false,
+              "Chỉ là TRÔNG như ngoài 40: “看上去像40多岁”."
+            ],
+            [
+              "照片里骑得最快的人是小刚。",
+              true,
+              "Slide 42 câu 2: đáp án là 小刚."
+            ]
+          ]
+        },
+        {
+          "title": "课文3 · 在小丽家 — em bé nín khóc khi nghe tiếng chim",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20260723_172604_vcstlfin/data/sound11.mp3",
+          "note": "Slide 47-49. Hai câu trắc nghiệm ở slide 47 (đáp án: 去年秋天 và 爸爸学鸟叫), ba câu đúng/sai ở slide 48.",
+          "dialogueLines": [
+            "朋友：我们一年没见面了吧？",
+            "小丽：听说你都有女儿了？她多大了？",
+            "朋友：她去年秋天出生的，刚过完一岁生日。",
+            "小丽：她喜欢什么？我送给她。",
+            "朋友：她就喜欢听她爸爸学鸟叫，哭的时候，只要她爸爸学小鸟叫，她马上就安静下来了。",
+            "小丽：啊？这个礼物我没办法送。"
+          ],
+          "trueFalse": [
+            [
+              "朋友的孩子马上要一岁了。",
+              false,
+              "Bé đã “刚过完一岁生日”, tức là vừa tròn một tuổi xong rồi."
+            ],
+            [
+              "朋友家有一只鸟。",
+              false,
+              "Không có con chim nào; là BỐ bắt chước tiếng chim."
+            ],
+            [
+              "朋友的女儿听到爸爸学小鸟叫，就会马上不哭。",
+              true,
+              "“只要她爸爸学小鸟叫，她马上就安静下来了”."
+            ],
+            [
+              "朋友的女儿是去年秋天出生的。",
+              true,
+              "Slide 47 câu 1: đáp án là 去年秋天."
+            ]
+          ]
+        },
+        {
+          "title": "课文4 · 这次旅游 — chuyến đi Hoàng Hà",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20260723_172604_vcstlfin/data/sound12.mp3",
+          "note": "Slide 52-54. Thứ tự đúng trên slide 52 là 3 1 5 4 2; dưới đây đã xếp theo thứ tự đó. Ba câu đúng/sai ở slide 53, hai câu hỏi ở slide 54.",
+          "dialogueLines": [
+            "这次旅游，我去了不少地方，每个地方都让我非常难忘。",
+            "我先去看了黄河，黄河是中国有名的大河，",
+            "我坐在船上，一边看一边照相。",
+            "一路上经过了很多地方，每个地方都不一样。",
+            "我想快点把照片发给大家，叫朋友们也高兴高兴。"
+          ],
+          "trueFalse": [
+            [
+              "我和朋友们去了不少地方旅游。",
+              false,
+              "Bài nói cuối là muốn GỬI ảnh cho mọi người, tức là bạn bè không đi cùng."
+            ],
+            [
+              "黄河是中国最长的河。",
+              false,
+              "Bài chỉ nói 黄河是中国有名的大河 — sông lớn NỔI TIẾNG, không nói dài nhất."
+            ],
+            [
+              "我去黄河的时候坐了船。",
+              true,
+              "Bài nói “我坐在船上，一边看一边照相”."
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Bài 24 trên lớp, tương ứng HSK 标准教程 3 第19课 《你没看出来吗？》. Nguồn là bộ slide 61 trang của lớp ChineseRd.",
+        "出来 có hai nghĩa khác hẳn nhau. Nghĩa một là LÀM RA cái trước đó chưa có: 想出来、写出来、画出来. Nghĩa hai là NHẬN RA bằng giác quan: 看出来、听出来. Câu tên bài 你没看出来吗？ thuộc nghĩa hai.",
+        "Với nghĩa “làm ra”, tân ngữ đặt được ở hai chỗ: 想出一个办法来 (chen vào giữa 出 và 来) hoặc 想出来一个好办法 (đặt sau cả cụm).",
+        "下来 nói sự chuyển từ mạnh sang yếu, từ động sang tĩnh, từ nhanh sang chậm (安静下来、慢下来、小下来) hoặc nói việc giữ lại cố định (记下来、写下来).",
+        "起来 có ba nghĩa trong bài: nhớ ra (想起来), bắt đầu và tiếp diễn (热起来、唱起来), và đánh giá sau khi nhìn (看起来 ＝ 看上去).",
+        "Phân biệt 想出来 với 想起来: 想出来 là nghĩ ra cái MỚI (một cách làm, một câu trả lời), 想起来 là nhớ lại cái mình đã biết.",
+        "Từ ly hợp đi với 起来 thì tân ngữ chen vào giữa: 下起雨来、跑起步来、游起泳来、生起气来.",
+        "Tính từ chỉ mức độ TĂNG đi với 起来 (多、高、胖、好、长、热、快、贵、热情), tính từ chỉ mức độ GIẢM đi với 下来 (少、矮、瘦、黑、冷、慢、便宜、安静). Nói 他胖起来了 và 他瘦下来了, không nói 胖下来.",
+        "使／叫／让 đều có nghĩa “khiến cho”. 使 thiên về văn viết, 叫 thiên về khẩu ngữ, 让 dùng được cả hai. Cấu trúc là S + 使／叫／让 + O + adj／V.",
+        "张 là lượng từ cho vật phẳng (一张照片、一张纸), 位 là lượng từ lịch sự cho người (一位医生、一位老人).",
+        "Phần 汉字 ghép chữ (slide 58): 以前＋年→前年 (năm kia), 走路＋经过→路过 (đi ngang qua), 运动＋衣服→运动服 (đồ thể thao)."
+      ],
+      "vocab": [
+        [
+          "耳朵",
+          "ěrduo",
+          "tai (Hán-Việt: Nhĩ Đóa)"
+        ],
+        [
+          "脸",
+          "liǎn",
+          "mặt (Hán-Việt: Kiểm)"
+        ],
+        [
+          "短",
+          "duǎn",
+          "ngắn (Hán-Việt: Đoản)"
+        ],
+        [
+          "马",
+          "mǎ",
+          "ngựa (Hán-Việt: Mã)"
+        ],
+        [
+          "张",
+          "zhāng",
+          "tấm, tờ (lượng từ cho vật phẳng) (Hán-Việt: Trương)"
+        ],
+        [
+          "位",
+          "wèi",
+          "vị (lượng từ lịch sự cho người) (Hán-Việt: Vị)"
+        ],
+        [
+          "蓝",
+          "lán",
+          "xanh lam (Hán-Việt: Lam)"
+        ],
+        [
+          "秋天",
+          "qiūtiān",
+          "mùa thu (Hán-Việt: Thu Thiên)"
+        ],
+        [
+          "过",
+          "guò",
+          "qua, trải qua (过生日、过完) (Hán-Việt: Quá)"
+        ],
+        [
+          "鸟",
+          "niǎo",
+          "chim (Hán-Việt: Điểu)"
+        ],
+        [
+          "哭",
+          "kū",
+          "khóc (Hán-Việt: Khốc)"
+        ],
+        [
+          "黄河",
+          "Huáng Hé",
+          "sông Hoàng Hà (Hán-Việt: Hoàng Hà)"
+        ],
+        [
+          "船",
+          "chuán",
+          "thuyền, tàu (Hán-Việt: Thuyền)"
+        ],
+        [
+          "经过",
+          "jīngguò",
+          "đi qua, đi ngang qua (Hán-Việt: Kinh Quá)"
+        ]
+      ],
+      "patterns": [
+        [
+          "1.1 V + 出来（+ O）／V + 出 + O + 来",
+          "… ra (làm ra cái mới: từ không thành có)\n想出来、写出来、做出来; tân ngữ đặt được ở hai chỗ: 想出一个办法来 hoặc 想出来一个好办法.\nPhủ định ①没 + V + 出来 ②V + 不 + 出来; nghi vấn V + 出来 + 了 + 吗／没有？"
+        ],
+        [
+          "1.2 V + 出来",
+          "… ra (nhận ra, phân biệt ra)\nĐi với động từ tri giác 看、听: 看出来、听出来. Vật đã có sẵn, chỉ là trước đó mình chưa nhận ra.\nPhủ định ①没看出来 ②看不出来; nghi vấn 看出来了吗／没有？"
+        ],
+        [
+          "2. adj／V + 下来",
+          "… lại, … xuống (động → tĩnh, mạnh → yếu, nhanh → chậm; hoặc giữ lại cố định)\n安静下来、慢下来、小下来; 记下来、写下来、画下来.\nPhủ định ①没安静下来 ②写不下来; nghi vấn 安静下来了吗／没有？"
+        ],
+        [
+          "3.1 V + 起来",
+          "… ra (nhớ ra: việc nhớ đã có kết quả)\n想起来、记起来. So với 想出来 (nghĩ ra cái mới) thì 想起来 là nhớ lại cái đã biết.\nPhủ định ①没想起来 ②想不起来; nghi vấn 想起来了吗／没有？"
+        ],
+        [
+          "3.2 V／adj + 起来",
+          "bắt đầu … (hành động hoặc trạng thái bắt đầu rồi kéo dài)\n热起来、笑起来、唱起来.\nTừ ly hợp thì tân ngữ chen vào giữa: 下起雨来、跑起步来、游起泳来、生起气来."
+        ],
+        [
+          "3.3 看起来 ＝ 看上去 + nhận xét",
+          "trông có vẻ …, nhìn thì …\nNhìn rồi đưa ra đánh giá, ước đoán; 看起来 và 看上去 thay nhau được.\nPhần sau là nhận xét: 年轻、漂亮、不太高兴、像四十多岁."
+        ],
+        [
+          "3.4 adj + 起来 ／ adj + 下来",
+          "tính từ tăng lên dùng 起来, giảm xuống dùng 下来\nTăng: 多、高、胖、好、长、热、快、贵、热情 (không nói 下来).\nGiảm: 少、矮、瘦、黑、冷、慢、便宜、安静."
+        ],
+        [
+          "4. S + 使／叫／让 + O + adj／V",
+          "khiến cho …, làm cho …\nS là người hoặc việc gây ra cảm giác, O là người chịu tác động, sau đó là tính từ hoặc động từ.\n使 thiên về văn viết, 叫 thiên về khẩu ngữ, 让 dùng được cả hai."
+        ]
+      ],
+      "examples": [
+        [
+          "我想出来一个好办法。",
+          "Tôi nghĩ ra được một cách hay."
+        ],
+        [
+          "他想出一个办法来。",
+          "Anh ấy nghĩ ra được một cách."
+        ],
+        [
+          "过了一个小时，我还是没想出来这个汉字怎么写。",
+          "Qua một tiếng rồi mà tôi vẫn không nghĩ ra chữ Hán này viết thế nào."
+        ],
+        [
+          "这个字你能写出来吗？",
+          "Chữ này bạn viết ra được không?"
+        ],
+        [
+          "你没看出来吗？他是小刚啊。",
+          "Bạn không nhận ra à? Anh ấy là Tiểu Cương mà."
+        ],
+        [
+          "你能看出来谁是哥哥，谁是弟弟吗？",
+          "Bạn có nhận ra ai là anh, ai là em không?"
+        ],
+        [
+          "你听出来了吗？这是谁的声音？",
+          "Bạn nghe ra chưa? Đây là giọng của ai?"
+        ],
+        [
+          "电影开始了，大家都安静下来了。",
+          "Phim bắt đầu rồi, mọi người đều yên lặng lại."
+        ],
+        [
+          "雨下了三个小时，现在终于小下来了。",
+          "Mưa suốt ba tiếng, giờ cuối cùng cũng nhỏ dần."
+        ],
+        [
+          "刚才那个新朋友的电话号码我已经记下来了。",
+          "Số điện thoại của người bạn mới lúc nãy tôi đã ghi lại rồi."
+        ],
+        [
+          "老师上课给的作业我都写下来了。",
+          "Bài tập cô giáo cho trên lớp tôi đã chép lại hết rồi."
+        ],
+        [
+          "阿姨，我是大卫啊！您想起来了吗？",
+          "Cô ơi, cháu là Đại Vệ đây! Cô nhớ ra chưa ạ?"
+        ],
+        [
+          "我也想起来了。",
+          "Tôi cũng nhớ ra rồi."
+        ],
+        [
+          "她的名字我一下子想不起来了。",
+          "Tên cô ấy tự nhiên tôi không nhớ ra được."
+        ],
+        [
+          "我们正在聊天儿，她突然生起气来。",
+          "Chúng tôi đang nói chuyện thì cô ấy bỗng nổi giận."
+        ],
+        [
+          "刚到六月北京的天气就热起来了。",
+          "Vừa sang tháng sáu thời tiết Bắc Kinh đã nóng lên."
+        ],
+        [
+          "别的学生都在认真听课，她突然唱起歌来。",
+          "Các bạn khác đang chăm chú nghe giảng thì cô ấy bỗng hát lên."
+        ],
+        [
+          "外边下起雨来了。",
+          "Bên ngoài bắt đầu mưa rồi."
+        ],
+        [
+          "穿了这条裙子，你看起来只有十八岁。",
+          "Mặc chiếc váy này trông bạn chỉ như mười tám tuổi."
+        ],
+        [
+          "她一天没说话，看起来不太高兴。",
+          "Cô ấy cả ngày không nói gì, trông có vẻ không vui lắm."
+        ],
+        [
+          "他今天穿蓝西服，看上去像四十多岁。",
+          "Hôm nay anh ấy mặc vest xanh lam, trông như ngoài bốn mươi."
+        ],
+        [
+          "他胖起来了。",
+          "Anh ấy béo lên rồi."
+        ],
+        [
+          "他瘦下来了。",
+          "Anh ấy gầy đi rồi."
+        ],
+        [
+          "天黑下来了。",
+          "Trời tối dần rồi."
+        ],
+        [
+          "学习使我快乐。",
+          "Việc học khiến tôi vui vẻ."
+        ],
+        [
+          "穿黑色运动服让他看上去不年轻。",
+          "Mặc đồ thể thao màu đen làm anh ấy trông không trẻ."
+        ],
+        [
+          "我想把照片发给朋友们，叫朋友们高兴高兴。",
+          "Tôi muốn gửi ảnh cho các bạn, để các bạn cũng vui."
+        ],
+        [
+          "去公园让我很高兴。",
+          "Đi công viên khiến tôi rất vui."
+        ],
+        [
+          "这样可以使她的脸看上去漂亮一些。",
+          "Như thế có thể làm gương mặt cô bé trông xinh hơn một chút."
+        ],
+        [
+          "女儿最近喜欢把头发放在耳朵后面。",
+          "Con gái dạo này thích vắt tóc ra sau tai."
+        ],
+        [
+          "她小时候喜欢短头发，像男孩子一样。",
+          "Hồi bé con bé thích tóc ngắn, giống hệt con trai."
+        ],
+        [
+          "上次我们参加骑马比赛的照片，我选了几张洗出来了。",
+          "Ảnh cuộc thi cưỡi ngựa lần trước, tôi đã chọn mấy tấm đem rửa ra rồi."
+        ],
+        [
+          "骑得最快的这位是谁？",
+          "Vị cưỡi nhanh nhất này là ai vậy?"
+        ],
+        [
+          "她去年秋天出生的，刚过完一岁生日。",
+          "Bé sinh vào mùa thu năm ngoái, vừa qua sinh nhật một tuổi."
+        ],
+        [
+          "她就喜欢听她爸爸学鸟叫。",
+          "Bé chỉ thích nghe bố bắt chước tiếng chim."
+        ],
+        [
+          "哭的时候，只要她爸爸学小鸟叫，她马上就安静下来了。",
+          "Lúc khóc, chỉ cần bố bắt chước tiếng chim là bé im ngay."
+        ],
+        [
+          "我先去看了黄河，黄河是中国有名的大河。",
+          "Tôi đi xem sông Hoàng Hà trước, Hoàng Hà là con sông lớn nổi tiếng của Trung Quốc."
+        ],
+        [
+          "我坐在船上，一边看一边照相。",
+          "Tôi ngồi trên thuyền, vừa ngắm vừa chụp ảnh."
+        ],
+        [
+          "一路上经过了很多地方，每个地方都不一样。",
+          "Dọc đường đi qua rất nhiều nơi, mỗi nơi một khác."
+        ]
+      ],
+      "drills": [
+        [
+          "Dùng V + 出来 nói bạn nghĩ ra được một cách hay.",
+          "我想出来一个好办法。"
+        ],
+        [
+          "Đặt tân ngữ vào giữa 出 và 来 cho câu “nghĩ ra một cách”.",
+          "他想出一个办法来。"
+        ],
+        [
+          "Dùng 没 + V + 出来 nói qua một tiếng mà vẫn không nghĩ ra chữ này viết thế nào.",
+          "过了一个小时，我还是没想出来这个汉字怎么写。"
+        ],
+        [
+          "Dùng V + 出来 (nhận ra) hỏi bạn có nhận ra ai là anh, ai là em không.",
+          "你能看出来谁是哥哥，谁是弟弟吗？"
+        ],
+        [
+          "Dùng adj + 下来 nói phim bắt đầu rồi, mọi người đều yên lặng lại.",
+          "电影开始了，大家都安静下来了。"
+        ],
+        [
+          "Dùng V + 下来 nói bạn đã ghi lại số điện thoại của người bạn mới.",
+          "刚才那个新朋友的电话号码我已经记下来了。"
+        ],
+        [
+          "Dùng V + 起来 (nhớ ra) hỏi cô ấy đã nhớ ra bạn chưa.",
+          "阿姨，我是大卫啊！您想起来了吗？"
+        ],
+        [
+          "Dùng từ ly hợp + 起来 nói đang nói chuyện thì cô ấy bỗng nổi giận.",
+          "我们正在聊天儿，她突然生起气来。"
+        ],
+        [
+          "Dùng adj + 起来 nói vừa sang tháng sáu thời tiết Bắc Kinh đã nóng lên.",
+          "刚到六月北京的天气就热起来了。"
+        ],
+        [
+          "Dùng 看起来 nói cô ấy cả ngày không nói gì, trông có vẻ không vui.",
+          "她一天没说话，看起来不太高兴。"
+        ],
+        [
+          "Dùng 看上去 nói hôm nay anh ấy mặc vest xanh lam, trông như ngoài bốn mươi.",
+          "他今天穿蓝西服，看上去像四十多岁。"
+        ],
+        [
+          "Nói “béo lên” và “gầy đi” cho đúng cặp 起来／下来.",
+          "他胖起来了。"
+        ],
+        [
+          "Dùng 使 nói việc học khiến bạn vui vẻ.",
+          "学习使我快乐。"
+        ],
+        [
+          "Dùng 让 nói mặc đồ thể thao màu đen làm anh ấy trông không trẻ.",
+          "穿黑色运动服让他看上去不年轻。"
+        ],
+        [
+          "Dùng 叫 nói bạn muốn gửi ảnh cho bạn bè để họ cũng vui.",
+          "我想把照片发给朋友们，叫朋友们高兴高兴。"
+        ]
+      ],
+      "quiz": [
+        [
+          "“想出来” và “想起来” khác nhau thế nào?",
+          [
+            "想出来 là nghĩ ra cái mới, 想起来 là nhớ lại cái đã biết",
+            "Hai từ hoàn toàn giống nhau",
+            "想出来 là nhớ lại, 想起来 là nghĩ ra cái mới",
+            "想起来 chỉ dùng cho đồ vật"
+          ],
+          0,
+          "Slide 14 và 16: 出来 là từ không thành có, 起来 (với 想) là việc nhớ đã có kết quả."
+        ],
+        [
+          "Dạng phủ định nào ĐÚNG của 看出来?",
+          [
+            "没看出来",
+            "不看出来",
+            "看出来不",
+            "没有看出不来"
+          ],
+          0,
+          "Slide 14: phủ định là ①没 + V + 出来 ②V + 不 + 出来 (看不出来)."
+        ],
+        [
+          "Câu nào ĐÚNG khi tân ngữ chen vào giữa?",
+          [
+            "他想出一个办法来。",
+            "他想一个办法出来。",
+            "他出想一个办法来。",
+            "他想出来来一个办法。"
+          ],
+          0,
+          "Slide 14 dạng ②: V + 出 + O + 来."
+        ],
+        [
+          "Tính từ nào đi với 下来 chứ không đi với 起来?",
+          [
+            "瘦",
+            "胖",
+            "热",
+            "贵"
+          ],
+          0,
+          "Slide 17: nhóm giảm (少、矮、瘦、黑、冷、慢、便宜、安静) đi với 下来."
+        ],
+        [
+          "Câu nào dùng ĐÚNG từ ly hợp với 起来?",
+          [
+            "外边下起雨来了。",
+            "外边下雨起来了。",
+            "外边起下雨来了。",
+            "外边下起来雨了。"
+          ],
+          0,
+          "Slide 16: từ ly hợp thì tân ngữ chen vào giữa 起 và 来."
+        ],
+        [
+          "“看起来” có thể thay bằng từ nào?",
+          [
+            "看上去",
+            "看出来",
+            "看下来",
+            "看见"
+          ],
+          0,
+          "Slide 16: 看起来 ＝ 看上去."
+        ],
+        [
+          "Trong “S + 使／叫／让 + O + adj”, từ nào thiên về văn viết?",
+          [
+            "使",
+            "叫",
+            "让",
+            "被"
+          ],
+          0,
+          "Slide 27 Tips: 使 thường dùng trong văn viết, 叫 thường dùng trong khẩu ngữ."
+        ]
+      ],
+      "practice": {
+        "cloze": [
+          {
+            "title": "练一练 · Ghép ảnh với từ mới",
+            "description": "Bài ghép ảnh với từ ở slide 6. Nhìn ảnh rồi viết từ bằng chữ Hán.",
+            "items": [
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "哭"
+                ],
+                "哭 kū — khóc.",
+                "images/l1811/ku.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "耳朵"
+                ],
+                "耳朵 ěrduo — tai.",
+                "images/l1811/er-duo.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "黄河"
+                ],
+                "黄河 Huáng Hé — sông Hoàng Hà.",
+                "images/l1811/huang-he.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "短"
+                ],
+                "短 duǎn — ngắn (so sánh mấy cây bút chì dài ngắn khác nhau).",
+                "images/l1811/duan.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "秋天"
+                ],
+                "秋天 qiūtiān — mùa thu.",
+                "images/l1811/qiu-tian.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "脸"
+                ],
+                "脸 liǎn — mặt.",
+                "images/l1811/lian.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Ghép ảnh với tên con vật",
+            "description": "Bài ghép ảnh với từ ở slide 7. Ngoài 鸟 và 马 của bài này còn có bốn con vật đã học.",
+            "items": [
+              [
+                "Ảnh này là con gì? ____",
+                [
+                  "鸟",
+                  "小鸟"
+                ],
+                "鸟 niǎo — chim.",
+                "images/l1811/niao.png"
+              ],
+              [
+                "Ảnh này là con gì? ____",
+                [
+                  "羊"
+                ],
+                "羊 yáng — cừu, dê.",
+                "images/l1811/yang.png"
+              ],
+              [
+                "Ảnh này là con gì? ____",
+                [
+                  "熊猫"
+                ],
+                "熊猫 xióngmāo — gấu trúc.",
+                "images/l1811/xiong-mao.png"
+              ],
+              [
+                "Ảnh này là con gì? ____",
+                [
+                  "狗",
+                  "小狗"
+                ],
+                "狗 gǒu — chó.",
+                "images/l1811/gou.png"
+              ],
+              [
+                "Ảnh này là con gì? ____",
+                [
+                  "马"
+                ],
+                "马 mǎ — ngựa.",
+                "images/l1811/ma.png"
+              ],
+              [
+                "Ảnh này là con gì? ____",
+                [
+                  "猫",
+                  "小猫"
+                ],
+                "猫 māo — mèo.",
+                "images/l1811/mao.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Gọi tên màu sắc",
+            "description": "Bài nhìn ảnh nói màu ở slide 8. Ba ô màu đen, xanh lá và xanh lam trên slide là hình vẽ, ở đây dựng lại đúng mã màu của slide.",
+            "items": [
+              [
+                "Màu này tiếng Trung gọi là gì? ____",
+                [
+                  "粉色",
+                  "粉红色"
+                ],
+                "粉色 fěnsè — màu hồng.",
+                "images/l1811/fen-se.png"
+              ],
+              [
+                "Màu này tiếng Trung gọi là gì? ____",
+                [
+                  "红色",
+                  "红"
+                ],
+                "红色 hóngsè — màu đỏ.",
+                "images/l1811/hong-se.png"
+              ],
+              [
+                "Màu này tiếng Trung gọi là gì? ____",
+                [
+                  "白色",
+                  "白"
+                ],
+                "白色 báisè — màu trắng.",
+                "images/l1811/bai-se.png"
+              ],
+              [
+                "Màu này tiếng Trung gọi là gì? ____",
+                [
+                  "黑色",
+                  "黑"
+                ],
+                "黑色 hēisè — màu đen.",
+                "images/l1811/hei-se.png"
+              ],
+              [
+                "Màu này tiếng Trung gọi là gì? ____",
+                [
+                  "绿色",
+                  "绿"
+                ],
+                "绿色 lǜsè — màu xanh lá.",
+                "images/l1811/lv-se.png"
+              ],
+              [
+                "Màu này tiếng Trung gọi là gì? ____",
+                [
+                  "蓝色",
+                  "蓝"
+                ],
+                "蓝色 lánsè — màu xanh lam; 蓝 là từ mới của bài (他今天穿蓝西服).",
+                "images/l1811/lan-se.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền lượng từ thích hợp",
+            "description": "Bài điền lượng từ ở slide 9 (ví dụ mẫu trên slide: 一只小猫).",
+            "items": [
+              [
+                "一____医生",
+                [
+                  "位",
+                  "个"
+                ],
+                "位 là lượng từ lịch sự cho người, dùng cho bác sĩ, thầy cô, khách."
+              ],
+              [
+                "一____老人",
+                [
+                  "位",
+                  "个"
+                ],
+                "位 thể hiện sự tôn trọng khi nói về người già."
+              ],
+              [
+                "一____照片",
+                [
+                  "张"
+                ],
+                "张 dùng cho vật phẳng: 照片、纸、桌子、床、票."
+              ],
+              [
+                "一____裤子",
+                [
+                  "条"
+                ],
+                "条 dùng cho vật dài mềm: 裤子、裙子、河、路、鱼."
+              ],
+              [
+                "一____衬衫",
+                [
+                  "件"
+                ],
+                "件 dùng cho áo và sự việc: 衬衫、衣服、事."
+              ],
+              [
+                "一____船",
+                [
+                  "条",
+                  "艘"
+                ],
+                "条 dùng cho thuyền (一条船); 艘 là cách nói trang trọng hơn."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh đặt câu với 经过 và 过",
+            "description": "Bài nhìn tranh đặt câu ở slide 10. 经过 là đi ngang qua một nơi, 过 là trải qua (过生日、过节).",
+            "items": [
+              [
+                "（经过）____",
+                [
+                  "他遛狗的时候经过了这家医院",
+                  "他每天遛狗都经过这家医院",
+                  "他经过医院的时候在遛狗"
+                ],
+                "经过 + địa điểm: đi ngang qua nơi đó.",
+                [
+                  "images/l1811/jing-guo-lu.png",
+                  "images/l1811/yi-yuan.png"
+                ]
+              ],
+              [
+                "（过）____",
+                [
+                  "她在过生日",
+                  "小女孩儿正在过生日",
+                  "她刚过完一岁生日"
+                ],
+                "过 là trải qua: 过生日、过年、过完一岁生日.",
+                "images/l1811/guo-sheng-ri.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Viết lại câu bằng “V/adj + 起来”",
+            "description": "Bài viết lại câu ở slide 18. Chỉ cần điền phần đã đổi sang dạng 起来.",
+            "items": [
+              [
+                "我们正在聊天儿，她突然____。",
+                [
+                  "生起气来"
+                ],
+                "生气 là từ ly hợp nên tân ngữ 气 chen vào giữa: 生起气来."
+              ],
+              [
+                "别的学生都在认真听课，她突然____。",
+                [
+                  "唱起歌来"
+                ],
+                "唱歌 là từ ly hợp: 唱起歌来."
+              ],
+              [
+                "看到试卷，她____。看到成绩，她又____。",
+                [
+                  [
+                    "哭起来了",
+                    "哭起来"
+                  ],
+                  [
+                    "笑起来了",
+                    "笑起来"
+                  ]
+                ],
+                "哭 và 笑 là động từ thường nên ghép thẳng với 起来."
+              ],
+              [
+                "刚到6月北京的天气就____了。",
+                [
+                  "热起来"
+                ],
+                "热 là tính từ chỉ mức độ tăng nên đi với 起来."
+              ],
+              [
+                "老师刚说完，大家就____了。",
+                [
+                  "讨论起来"
+                ],
+                "讨论 là động từ hai chữ, ghép thẳng: 讨论起来."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành câu với 出来／下来／起来",
+            "description": "Bài hoàn thành câu ở slide 19.",
+            "items": [
+              [
+                "雨下了三个小时，现在终于小____。",
+                [
+                  "下来了",
+                  "下来"
+                ],
+                "Mưa từ to chuyển sang nhỏ: mức độ giảm nên dùng 下来."
+              ],
+              [
+                "你能看____谁是哥哥，谁是弟弟吗？",
+                [
+                  "出来"
+                ],
+                "Nhận ra, phân biệt ra nên dùng 出来."
+              ],
+              [
+                "穿了这条裙子，你看____只有18岁。",
+                [
+                  "起来"
+                ],
+                "Nhìn rồi đánh giá: 看起来 ＝ 看上去."
+              ],
+              [
+                "你能想____那是什么时候的事吗？",
+                [
+                  "起来"
+                ],
+                "Nhớ lại chuyện đã biết nên dùng 想起来."
+              ],
+              [
+                "你画得真快，一会儿就画____了。",
+                [
+                  "出来"
+                ],
+                "Vẽ ra bức tranh trước đó chưa có nên dùng 出来."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn cụm từ thích hợp điền vào chỗ trống",
+            "description": "Bài slide 20. Chọn trong 看出来／看起来／安静下来／想起来／想出来.",
+            "items": [
+              [
+                "电影开始了，大家都____了。",
+                [
+                  "安静下来"
+                ],
+                "Ồn ào chuyển sang yên lặng: 安静下来."
+              ],
+              [
+                "这是谁写的字，你能____吗？",
+                [
+                  "看出来"
+                ],
+                "Nhận ra chữ của ai nên dùng 看出来."
+              ],
+              [
+                "过了一个小时，我还是没____这个汉字怎么写。",
+                [
+                  "想起来"
+                ],
+                "Chữ đã học rồi mà không nhớ ra nên dùng 想起来."
+              ],
+              [
+                "她一天没说话，____不太高兴。",
+                [
+                  "看起来"
+                ],
+                "Nhìn rồi đoán nên dùng 看起来."
+              ],
+              [
+                "你去问小刚吧，他一定能____一个好办法。",
+                [
+                  "想出来"
+                ],
+                "Nghĩ ra cách MỚI nên dùng 想出来."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh đặt câu với 出来／起来／下来",
+            "description": "Bài nhìn tranh nói câu ở slide 21-25. Chọn đúng 起来 hay 下来 theo chiều tăng giảm.",
+            "items": [
+              [
+                "（瘦）____",
+                [
+                  "她瘦下来了",
+                  "她最近瘦下来了"
+                ],
+                "瘦 thuộc nhóm giảm nên đi với 下来.",
+                "images/l1811/shou.png"
+              ],
+              [
+                "（贵）____",
+                [
+                  "茶叶贵起来了",
+                  "茶贵起来了"
+                ],
+                "Giá từ 108 lên 288: mức độ tăng nên dùng 起来.",
+                "images/l1811/cha-ye.png"
+              ],
+              [
+                "（安静）____",
+                [
+                  "教室安静下来了",
+                  "大家都安静下来了"
+                ],
+                "安静 thuộc nhóm giảm nên đi với 下来.",
+                "images/l1811/an-jing.png"
+              ],
+              [
+                "（唱歌）____",
+                [
+                  "他唱起歌来了",
+                  "他在车里唱起歌来了"
+                ],
+                "唱歌 là từ ly hợp: 唱起歌来.",
+                [
+                  "images/l1811/che-li-chang-ge.png",
+                  "images/l1811/yin-yue.png"
+                ]
+              ],
+              [
+                "（笑）____",
+                [
+                  "孩子笑起来了",
+                  "宝宝笑起来了"
+                ],
+                "笑 bắt đầu và tiếp diễn nên dùng 起来.",
+                [
+                  "images/l1811/bao-bao-xiang.png",
+                  "images/l1811/bao-bao-xiao.png"
+                ]
+              ],
+              [
+                "（下雨）____",
+                [
+                  "下起雨来了",
+                  "外边下起雨来了"
+                ],
+                "下雨 là từ ly hợp: 下起雨来.",
+                [
+                  "images/l1811/fang-zi.png",
+                  "images/l1811/xia-yu.png"
+                ]
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành hội thoại với 下来／出来",
+            "description": "Bài hoàn thành hội thoại ở slide 26. Đọc cả hai lượt nói rồi viết lượt còn thiếu.",
+            "items": [
+              [
+                "A：刚才那个新朋友的电话号码你记在本子上了吗？\nB：____",
+                [
+                  "我已经记下来了",
+                  "记下来了"
+                ],
+                "Ghi lại để giữ cố định nên dùng 记下来."
+              ],
+              [
+                "A：老师上课给的作业你写在本子上了吗？\nB：____",
+                [
+                  "我都写下来了",
+                  "写下来了"
+                ],
+                "Chép lại vào vở nên dùng 写下来."
+              ],
+              [
+                "A：____\nB：是李老师的声音！",
+                [
+                  "你听出来了吗？这是谁的声音？",
+                  "你听出来这是谁的声音了吗？"
+                ],
+                "B nhận ra giọng của thầy Lý nên A phải hỏi bằng 听出来."
+              ],
+              [
+                "A：____\nB：当然能！有笔吗？我来写。",
+                [
+                  "这个字你能写出来吗？",
+                  "这个字你能写出来吗"
+                ],
+                "B nói “đương nhiên viết được, có bút không” nên A hỏi bằng 写出来."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành câu với 使／叫／让",
+            "description": "Bài hoàn thành câu ở slide 29. Giữ đúng cấu trúc S + 使／叫／让 + O + adj.",
+            "items": [
+              [
+                "他学习不努力，____。",
+                [
+                  "这让妈妈很着急",
+                  "这使妈妈很着急",
+                  "这让老师很着急"
+                ],
+                "Vế sau nêu cảm giác việc đó gây ra cho người khác."
+              ],
+              [
+                "这双皮鞋有点儿小，____。",
+                [
+                  "这让我很不舒服",
+                  "穿起来让我很不舒服",
+                  "这使我很不舒服"
+                ],
+                "Giày chật khiến người đi khó chịu."
+              ],
+              [
+                "她又聪明又热情，____。",
+                [
+                  "这让大家都很喜欢她",
+                  "这使大家都很喜欢她",
+                  "这让同学们都很喜欢她"
+                ],
+                "Ưu điểm của cô ấy khiến mọi người quý."
+              ],
+              [
+                "____很紧张。",
+                [
+                  "明天的考试让我",
+                  "这件事让我",
+                  "后天的考试让我"
+                ],
+                "Chỗ trống là S + 让 + O, phía sau đã có tính từ 紧张."
+              ],
+              [
+                "____很难忘。",
+                [
+                  "这次旅游让我",
+                  "那次旅游让我",
+                  "这件事让我"
+                ],
+                "Chỗ trống là S + 让 + O, phía sau đã có tính từ 难忘."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh hoàn thành hội thoại",
+            "description": "Bài nhìn tranh nói theo gợi ý ở slide 31-34. Mỗi bài có hai gợi ý, điền vào đúng chỗ trong hội thoại.",
+            "items": [
+              [
+                "A：你____不太舒服。\nB：昨天晚上没休息好。\nA：怎么了？\nB：复习考试真____！",
+                [
+                  [
+                    "看上去",
+                    "看起来"
+                  ],
+                  [
+                    "让我头疼"
+                  ]
+                ],
+                "Gợi ý slide 31: 看上去 / 让我头疼.",
+                "images/l1811/tou-teng.png"
+              ],
+              [
+                "A：天黑____了。\nB：你快点儿回家吧。\nA：你能送我回去吗？\nB：没问题。是不是黑天让你____？",
+                [
+                  [
+                    "下来"
+                  ],
+                  [
+                    "害怕"
+                  ]
+                ],
+                "Gợi ý slide 32: 下来 / 害怕. 黑 thuộc nhóm giảm nên đi với 下来.",
+                "images/l1811/tian-hei.png"
+              ],
+              [
+                "A：阿姨，我是大卫啊！您____了吗？\nB：几年没见了，我真看不出来了。\nA：您跟以前一样年轻！\nB：是吗？这话真让我____。",
+                [
+                  [
+                    "想起来"
+                  ],
+                  [
+                    "高兴"
+                  ]
+                ],
+                "Gợi ý slide 33: 想起来 / 高兴.",
+                "images/l1811/song-li-wu.png"
+              ],
+              [
+                "A：外边雨那么大，你怎么才回来？真让我____。\nB：别担心，雨已经小____了。\nA：忙了一天了，想吃点儿什么？\nB：今天下雨，有点儿冷，吃碗热面条吧。",
+                [
+                  [
+                    "担心"
+                  ],
+                  [
+                    "下来"
+                  ]
+                ],
+                "Gợi ý slide 34: 担心 / 下来.",
+                "images/l1811/men-kou-san.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền vào chỗ trống theo 课文1",
+            "description": "Bài điền từ theo nội dung 课文1 ở slide 40.",
+            "items": [
+              [
+                "女儿最近喜欢把头发放在____后面，这样可以使她的脸____漂亮一些。她小时候喜欢____，像男孩子一样；现在____不小，慢慢地开始像个____了。",
+                [
+                  [
+                    "耳朵"
+                  ],
+                  [
+                    "看上去",
+                    "看起来"
+                  ],
+                  [
+                    "短头发"
+                  ],
+                  [
+                    "变化"
+                  ],
+                  [
+                    "女孩子"
+                  ]
+                ],
+                "Đáp án trên slide: 耳朵 / 看上去（看起来）/ 短头发 / 变化 / 女孩子.",
+                "images/l1811/duan-fa.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền vào chỗ trống theo 课文2",
+            "description": "Bài điền từ theo nội dung 课文2 ở slide 45.",
+            "items": [
+              [
+                "小丽和同事在看他们参加____比赛的照片。同事没____骑得最快的人是谁。照片里的人是小刚。小刚上班的时候穿西服、衬衫，比赛的时候穿了____，这让他更____，____跟现在不太一样。",
+                [
+                  [
+                    "骑马"
+                  ],
+                  [
+                    "看出来"
+                  ],
+                  [
+                    "运动服"
+                  ],
+                  [
+                    "年轻"
+                  ],
+                  [
+                    "看上去",
+                    "看起来"
+                  ]
+                ],
+                "Đáp án trên slide: 骑马 / 看出来 / 运动服 / 年轻 / 看上去（看起来）."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền vào chỗ trống theo 课文3",
+            "description": "Bài điền từ theo nội dung 课文3 ở slide 50.",
+            "items": [
+              [
+                "小丽在家和朋友聊天儿，朋友的女儿是去年____出生的，刚____一岁生日。她喜欢听她爸爸学____叫，____的时候，____她爸爸学小鸟叫，她马上就____了。",
+                [
+                  [
+                    "秋天"
+                  ],
+                  [
+                    "过完"
+                  ],
+                  [
+                    "鸟",
+                    "小鸟"
+                  ],
+                  [
+                    "哭"
+                  ],
+                  [
+                    "只要"
+                  ],
+                  [
+                    "安静下来"
+                  ]
+                ],
+                "Đáp án trên slide: 秋天 / 过完 / 鸟 / 哭 / 只要 / 安静下来.",
+                "images/l1811/bao-hai-zi.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Trả lời câu hỏi theo 课文4",
+            "description": "Hai câu hỏi 请回答 ở slide 54.",
+            "items": [
+              [
+                "这次旅游，他经过哪条河？____",
+                [
+                  "黄河"
+                ],
+                "Bài nói “我先去看了黄河”."
+              ],
+              [
+                "经过黄河的时候，他做什么？____",
+                [
+                  "他坐在船上，一边看一边照相",
+                  "坐在船上一边看一边照相",
+                  "一边看一边照相"
+                ],
+                "Bài nói “我坐在船上，一边看一边照相”."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Ghép chữ thành từ mới",
+            "description": "Phần 汉字 ở slide 58: đọc hai từ rồi ghép thành từ mới.",
+            "items": [
+              [
+                "以前 ＋ 年 → ____",
+                [
+                  "前年"
+                ],
+                "前年 qiánnián — năm kia."
+              ],
+              [
+                "走路 ＋ 经过 → ____",
+                [
+                  "路过"
+                ],
+                "路过 lùguò — đi ngang qua."
+              ],
+              [
+                "运动 ＋ 衣服 → ____",
+                [
+                  "运动服"
+                ],
+                "运动服 yùndòngfú — đồ thể thao."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn từ điền vào chỗ trống (1)",
+            "description": "Bài slide 59. Chọn trong 经过／位／哭／耳朵／马.",
+            "items": [
+              [
+                "A：你怎么又____了？\nB：哥哥不跟我玩儿。",
+                [
+                  "哭"
+                ],
+                "Em bé mách anh không chơi cùng nên lại khóc."
+              ],
+              [
+                "A：你一会儿____超市吗？能不能帮我买点儿水果？\nB：好的，你要买什么水果？",
+                [
+                  "经过"
+                ],
+                "经过 + địa điểm: lát nữa có đi ngang siêu thị không."
+              ],
+              [
+                "A：我____里边有点儿疼。你能帮我看看吗？\nB：可以，我看看。",
+                [
+                  "耳朵"
+                ],
+                "Đau bên trong tai."
+              ],
+              [
+                "请问一共几____大人？",
+                [
+                  "位"
+                ],
+                "位 là lượng từ lịch sự cho người."
+              ],
+              [
+                "你会骑____吗？",
+                [
+                  "马"
+                ],
+                "骑马 — cưỡi ngựa."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn từ điền vào chỗ trống (2)",
+            "description": "Bài slide 60. Chọn trong 秋天／过／鸟／船／张.",
+            "items": [
+              [
+                "她真爱说话，像只小____一样。",
+                [
+                  "鸟"
+                ],
+                "Ví người nói nhiều như con chim nhỏ."
+              ],
+              [
+                "____是北京最好的季节。",
+                [
+                  "秋天"
+                ],
+                "Mùa thu là mùa đẹp nhất ở Bắc Kinh."
+              ],
+              [
+                "我真希望能坐____去旅行一次。",
+                [
+                  "船"
+                ],
+                "坐船 — đi bằng thuyền."
+              ],
+              [
+                "你还记得18岁生日时在哪儿____的吗？",
+                [
+                  "过"
+                ],
+                "过生日 — tổ chức sinh nhật."
+              ],
+              [
+                "帮我把这几____照片洗出来吧。",
+                [
+                  "张"
+                ],
+                "张 là lượng từ cho ảnh."
+              ]
+            ]
+          }
+        ],
+        "orders": [
+          {
+            "title": "练一练 · Sắp xếp câu có 使／叫／让",
+            "description": "Bài 连词成句 ở slide 30. Thẻ giữ nguyên từng từ rời như trên slide.",
+            "items": [
+              [
+                [
+                  "我",
+                  "让",
+                  "去",
+                  "高兴",
+                  "公园",
+                  "很"
+                ],
+                "去公园让我很高兴。"
+              ],
+              [
+                [
+                  "妈妈",
+                  "我",
+                  "让",
+                  "起床",
+                  "生气",
+                  "不",
+                  "很"
+                ],
+                "我不起床，让妈妈很生气。"
+              ],
+              [
+                [
+                  "很",
+                  "喝",
+                  "让",
+                  "冬天",
+                  "热水",
+                  "舒服",
+                  "我"
+                ],
+                "冬天喝热水让我很舒服。"
+              ],
+              [
+                [
+                  "吃",
+                  "我",
+                  "冰激凌",
+                  "开心",
+                  "让",
+                  "夏天",
+                  "很"
+                ],
+                "夏天吃冰激凌让我很开心。"
+              ]
+            ]
+          }
+        ]
+      }
     }
   ],
   "finalQuestions": [

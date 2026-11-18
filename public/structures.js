@@ -5530,5 +5530,139 @@ window.HSK_STRUCTURES = {
         }
       }
     ]
+  },
+  "l1811": {
+    "date": "18/11/2026",
+    "topic": "出来, 下来, 起来 và 使／叫／让",
+    "items": [
+      {
+        "id": "l1811-s1",
+        "formula": "1.1 V + 出来（+ O）／V + 出 + O + 来",
+        "sense": "… ra (làm ra cái mới: từ không thành có)",
+        "usage": "Bổ ngữ xu hướng 出来 gắn sau động từ chỉ việc tạo ra thứ trước đó chưa có: 想出来、写出来、做出来\ntân ngữ đặt được ở hai chỗ: 想出一个办法来 hoặc 想出来一个好办法\nphủ định có hai dạng: ①没 + V + 出来（没想出来）② V + 不 + 出来（想不出来）\nnghi vấn: V + 出来 + 了 + 吗／没有？（写出来了吗？）",
+        "examples": [
+          "我想出来一个好办法。",
+          "他想出一个办法来。",
+          "过了一个小时，我还是没想出来这个汉字怎么写。"
+        ],
+        "meanings": [
+          "Tôi nghĩ ra được một cách hay.",
+          "Anh ấy nghĩ ra được một cách.",
+          "Qua một tiếng rồi mà tôi vẫn không nghĩ ra chữ Hán này viết thế nào."
+        ]
+      },
+      {
+        "id": "l1811-s2",
+        "formula": "1.2 V + 出来",
+        "sense": "… ra (nhận ra, phân biệt ra)",
+        "usage": "Dùng với các động từ tri giác 看、听、吃、闻 để nói NHẬN RA điều gì đó: 看出来、听出来\nphủ định: ①没 + V + 出来（没看出来、没听出来）② V + 不 + 出来（看不出来、听不出来）\nnghi vấn: V + 出来 + 了 + 吗／没有？（看出来了吗？）\nkhác dạng 1.1 ở chỗ vật đã có sẵn, chỉ là trước đó mình chưa nhận ra.",
+        "examples": [
+          "你没看出来吗？他是小刚啊。",
+          "你能看出来谁是哥哥，谁是弟弟吗？",
+          "你听出来了吗？这是谁的声音？"
+        ],
+        "meanings": [
+          "Bạn không nhận ra à? Anh ấy là Tiểu Cương mà.",
+          "Bạn có nhận ra ai là anh, ai là em không?",
+          "Bạn nghe ra chưa? Đây là giọng của ai?"
+        ]
+      },
+      {
+        "id": "l1811-s3",
+        "formula": "2. adj／V + 下来",
+        "sense": "… lại, … xuống (động → tĩnh, mạnh → yếu, nhanh → chậm; hoặc cố định lại)",
+        "usage": "下来 nói một trạng thái chuyển sang yếu hơn, chậm hơn, yên hơn（安静下来、慢下来、小下来）hoặc nói hành động giữ lại cố định（写下来、记下来、画下来）\nphủ định: ①没 + adj／V + 下来（没安静下来）② adj／V + 不 + 下来（写不下来）\nnghi vấn: adj／V + 下来 + 了 + 吗／没有？",
+        "examples": [
+          "电影开始了，大家都安静下来了。",
+          "雨下了三个小时，现在终于小下来了。",
+          "刚才那个新朋友的电话号码我已经记下来了。"
+        ],
+        "meanings": [
+          "Phim bắt đầu rồi, mọi người đều yên lặng lại.",
+          "Mưa suốt ba tiếng, giờ cuối cùng cũng nhỏ dần.",
+          "Số điện thoại của người bạn mới lúc nãy tôi đã ghi lại rồi."
+        ]
+      },
+      {
+        "id": "l1811-s4",
+        "formula": "3.1 V + 起来",
+        "sense": "… ra (nhớ ra: việc nhớ đã có kết quả)",
+        "usage": "Chủ yếu đi với 想、记 để nói đã nhớ ra: 想起来、记起来\nphủ định: ①没 + V + 起来（没想起来）② V + 不 + 起来（想不起来）\nnghi vấn: V + 起来 + 了 + 吗／没有？（想起来了吗？）\nso với 想出来 (nghĩ ra cái mới) thì 想起来 là nhớ lại cái đã biết.",
+        "examples": [
+          "阿姨，我是大卫啊！您想起来了吗？",
+          "我也想起来了。",
+          "她的名字我一下子想不起来了。"
+        ],
+        "meanings": [
+          "Cô ơi, cháu là Đại Vệ đây! Cô nhớ ra chưa ạ?",
+          "Tôi cũng nhớ ra rồi.",
+          "Tên cô ấy tự nhiên tôi không nhớ ra được."
+        ]
+      },
+      {
+        "id": "l1811-s5",
+        "formula": "3.2 V／adj + 起来",
+        "sense": "bắt đầu … (hành động hoặc trạng thái bắt đầu và tiếp diễn)",
+        "usage": "Nói một hành động hoặc trạng thái BẮT ĐẦU rồi kéo dài: 热起来、笑起来、唱起来\nphủ định: ①没 + V／adj + 起来 ② V／adj + 不 + 起来\nnghi vấn: V／adj + 起来 + 了 + 吗／没有？\nvới từ ly hợp thì tân ngữ chen vào giữa 起 và 来: 下起雨来、跑起步来、游起泳来、生起气来.",
+        "examples": [
+          "我们正在聊天儿，她突然生起气来。",
+          "刚到六月北京的天气就热起来了。",
+          "别的学生都在认真听课，她突然唱起歌来。"
+        ],
+        "meanings": [
+          "Chúng tôi đang nói chuyện thì cô ấy bỗng nổi giận.",
+          "Vừa sang tháng sáu thời tiết Bắc Kinh đã nóng lên.",
+          "Các bạn khác đang chăm chú nghe giảng thì cô ấy bỗng hát lên."
+        ]
+      },
+      {
+        "id": "l1811-s6",
+        "formula": "3.3 看起来 ＝ 看上去 + nhận xét",
+        "sense": "trông có vẻ …, nhìn thì …",
+        "usage": "Dùng khi NHÌN rồi đưa ra đánh giá, ước đoán về ai／cái gì\n看起来 và 看上去 thay nhau được\nchủ ngữ là người hoặc vật được nhìn, phần sau là nhận xét（年轻、漂亮、不太高兴、像四十多岁）.",
+        "examples": [
+          "穿了这条裙子，你看起来只有十八岁。",
+          "她一天没说话，看起来不太高兴。",
+          "他今天穿蓝西服，看上去像四十多岁。"
+        ],
+        "meanings": [
+          "Mặc chiếc váy này trông bạn chỉ như mười tám tuổi.",
+          "Cô ấy cả ngày không nói gì, trông có vẻ không vui lắm.",
+          "Hôm nay anh ấy mặc vest xanh lam, trông như ngoài bốn mươi."
+        ]
+      },
+      {
+        "id": "l1811-s7",
+        "formula": "3.4 adj + 起来 ／ adj + 下来",
+        "sense": "tính từ tăng lên dùng 起来, giảm xuống dùng 下来",
+        "usage": "Tính từ chỉ mức độ TĂNG đi với 起来: 多、高、胖、好、长、热、快、贵、热情（không nói “下来”）\ntính từ chỉ mức độ GIẢM đi với 下来: 少、矮、瘦、黑、冷、慢、便宜、安静\nmột vài tính từ của nhóm giảm vẫn ghép được với 起来 khi muốn nói “bắt đầu trở nên”.",
+        "examples": [
+          "他胖起来了。",
+          "他瘦下来了。",
+          "天黑下来了。"
+        ],
+        "meanings": [
+          "Anh ấy béo lên rồi.",
+          "Anh ấy gầy đi rồi.",
+          "Trời tối dần rồi."
+        ]
+      },
+      {
+        "id": "l1811-s8",
+        "formula": "4. S + 使／叫／让 + O + adj／V",
+        "sense": "khiến cho …, làm cho …",
+        "usage": "S là người hoặc sự việc gây ra cảm giác, O là người chịu tác động, phía sau là tính từ hoặc động từ nói cảm giác／thay đổi đó\n使 thiên về văn viết, 叫 thiên về khẩu ngữ, 让 dùng được cả hai\nđây chính là câu kiêm ngữ: O vừa là tân ngữ của 使／叫／让 vừa là chủ ngữ của phần sau.",
+        "examples": [
+          "学习使我快乐。",
+          "穿黑色运动服让他看上去不年轻。",
+          "我想把照片发给朋友们，叫朋友们高兴高兴。"
+        ],
+        "meanings": [
+          "Việc học khiến tôi vui vẻ.",
+          "Mặc đồ thể thao màu đen làm anh ấy trông không trẻ.",
+          "Tôi muốn gửi ảnh cho các bạn, để các bạn cũng vui."
+        ]
+      }
+    ]
   }
 };

@@ -1837,5 +1837,39 @@ window.HSK_PRODUCTION = {
       "required": "关于",
       "sample": "关于中国文化，我了解得也不多。"
     }
+  ],
+  "l1811": [
+    {
+      "kind": "sentence-vocab",
+      "topic": "kể về ảnh chuyến đi",
+      "structure": "số + 张 + 照片",
+      "prompt": "Dùng 张 nói bạn đã chọn mấy tấm ảnh đem đi rửa ra rồi.",
+      "required": "张",
+      "sample": "上次比赛的照片，我选了几张洗出来了。"
+    },
+    {
+      "kind": "sentence-pattern",
+      "topic": "nhận xét người trong ảnh",
+      "structure": "看上去／看起来 + nhận xét",
+      "prompt": "Dùng 看上去 nói hôm nay anh ấy mặc vest xanh lam, trông như ngoài bốn mươi tuổi.",
+      "required": "看上去",
+      "sample": "他今天穿蓝西服，看上去像四十多岁。"
+    },
+    {
+      "kind": "question-from-answer",
+      "topic": "hỏi về ngày sinh của em bé",
+      "structure": "câu hỏi với 什么时候",
+      "prompt": "Câu trả lời là 她去年秋天出生的。 Hãy đặt một câu hỏi phù hợp.",
+      "required": "秋天",
+      "sample": "她是什么时候出生的？是去年秋天吗？"
+    },
+    {
+      "kind": "answer-from-question",
+      "topic": "trả lời về việc dỗ em bé nín khóc",
+      "structure": "adj + 下来",
+      "prompt": "Có người hỏi 她哭的时候怎么办？ Hãy trả lời bằng một câu có 下来.",
+      "required": "下来",
+      "sample": "只要她爸爸学小鸟叫，她马上就安静下来了。"
+    }
   ]
 };

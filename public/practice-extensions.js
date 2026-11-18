@@ -7253,5 +7253,126 @@ window.HSK_PRACTICE_EXTENSIONS = {
         "sample": "我最近看了一些关于动物的电影。"
       }
     ]
+  },
+  "l1811": {
+    "date": "18/11/2026",
+    "reading": {
+      "prose": "秋天的时候，我和朋友们一起去黄河旅游，每个地方都让我非常难忘。一路上我们经过了很多小城市，坐在船上一边看一边照相，我照了很多张照片。河边有很多鸟，叫起来很好听。有个小孩子哭了起来，他爸爸学小鸟叫，他马上就安静下来了。回来以后我把照片洗出来，拿给同事看，他们都没看出来照片里穿蓝衣服的那位是我。那天我没穿西服，头发也短了一些，脸看上去比以前瘦。朋友说这次旅游使我更年轻了，我听了很高兴。",
+      "dialogue": [
+        "小丽：这张照片上骑马的这位是谁，你看出来了吗？",
+        "同事：我没看出来，他看上去很年轻。",
+        "小丽：你没看出来吗？他就是小刚啊。",
+        "同事：怎么跟平时不太一样？",
+        "小丽：他上班穿西服、衬衫，比赛的时候穿运动服，所以看起来不一样。",
+        "同事：对了，他家里是不是有一只鸟？",
+        "小丽：是啊，他女儿去年秋天出生，哭的时候只要听见爸爸学鸟叫就安静下来。",
+        "同事：这件事真让我高兴，我也想起来了，他以前跟我说过。",
+        "小丽：等我把照片都洗出来，经过你办公室的时候给你送几张。",
+        "同事：太好了，谢谢你。"
+      ],
+      "questions": [
+        {
+          "id": "l1811-r1",
+          "prompt": "他们是什么时候去黄河旅游的？",
+          "options": [
+            "秋天",
+            "春天",
+            "夏天",
+            "冬天"
+          ],
+          "answer": 0,
+          "explanation": "Câu đầu đoạn văn nói \"秋天的时候，我和朋友们一起去黄河旅游\"。"
+        },
+        {
+          "id": "l1811-r2",
+          "prompt": "小孩子哭的时候，他爸爸做了什么？",
+          "options": [
+            "学小鸟叫",
+            "给他买礼物",
+            "带他坐船",
+            "给他照相"
+          ],
+          "answer": 0,
+          "explanation": "Đoạn văn nói \"他爸爸学小鸟叫，他马上就安静下来了\"。"
+        },
+        {
+          "id": "l1811-r3",
+          "prompt": "同事为什么没看出来照片里的人是小刚？",
+          "options": [
+            "他上班穿西服、衬衫，比赛的时候穿运动服",
+            "照片太小了",
+            "他戴了帽子",
+            "照片不清楚"
+          ],
+          "answer": 0,
+          "explanation": "Tiểu Lệ giải thích vì ngày thường anh ấy mặc vest, lúc thi đấu mặc đồ thể thao nên trông khác."
+        },
+        {
+          "id": "l1811-r4",
+          "prompt": "小刚的女儿是什么时候出生的？",
+          "options": [
+            "去年秋天",
+            "今年秋天",
+            "去年冬天",
+            "今年春天"
+          ],
+          "answer": 0,
+          "explanation": "Trong hội thoại, Tiểu Lệ nói \"他女儿去年秋天出生\"。"
+        },
+        {
+          "id": "l1811-r5",
+          "prompt": "\"这次旅游使我更年轻了\" 里的 \"使\" 是什么意思？",
+          "options": [
+            "khiến cho, làm cho",
+            "đi ngang qua",
+            "nhận ra",
+            "ghi lại"
+          ],
+          "answer": 0,
+          "explanation": "使／叫／让 đều có nghĩa \"khiến cho\"; 使 thiên về văn viết, 叫 thiên về khẩu ngữ."
+        }
+      ]
+    },
+    "wordTasks": [
+      {
+        "id": "l1811-w1",
+        "kind": "sentence-given-words",
+        "topic": "kể chuyện đem ảnh đi rửa sau chuyến đi",
+        "structure": "V + 出来",
+        "words": [
+          "张",
+          "出来"
+        ],
+        "required": "张、出来",
+        "prompt": "Dùng đủ hai từ để nói bạn đã chọn mấy tấm ảnh đem rửa ra rồi.",
+        "sample": "我选了几张照片洗出来了。"
+      },
+      {
+        "id": "l1811-w2",
+        "kind": "sentence-given-words",
+        "topic": "dỗ em bé đang khóc",
+        "structure": "adj + 下来",
+        "words": [
+          "哭",
+          "安静"
+        ],
+        "required": "哭、安静",
+        "prompt": "Dùng đủ hai từ để nói lúc bé khóc, nghe bố bắt chước tiếng chim là bé yên lặng lại ngay.",
+        "sample": "她哭的时候，听见爸爸学鸟叫就安静下来了。"
+      },
+      {
+        "id": "l1811-w3",
+        "kind": "sentence-given-words",
+        "topic": "nói cảm nhận về chuyến đi",
+        "structure": "S + 让 + O + adj",
+        "words": [
+          "让",
+          "难忘"
+        ],
+        "required": "让、难忘",
+        "prompt": "Dùng đủ hai từ để nói chuyến du lịch này khiến bạn rất khó quên.",
+        "sample": "这次旅游让我非常难忘。"
+      }
+    ]
   }
 };

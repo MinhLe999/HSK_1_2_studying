@@ -1437,3 +1437,70 @@ Các tệp còn lại (`sound1`-`sound4`, `sound6`-`sound9`) đều dưới 2,1 
 21 ảnh của bài ghép ảnh–từ (slide 7), bài nhìn tranh đặt câu với 不但……而且…… (slide 16-19), bài nhìn tranh đặt câu với 向 (slide 21-25) và bài hoàn thành hội thoại (slide 31-34) đã tải từ `data/imgNN.png|jpg` của bộ slide, thu nhỏ còn tối đa 360px và lưu vào `public/images/l1611/`.
 
 Ba lượng từ mới của bài (只、种、段) **chưa** được thêm vào bảng ở tab Lượng từ (`public/measure-words.js`); hiện chúng chỉ nằm trong phần từ vựng và bài tập của ngày 16/11.
+
+## 18/11/2026 — slide lớp học ChineseRd (Bài 24 · HSK3 第19课)
+
+Nguồn: `school.chineserd.com` → danh sách buổi học → "Bài 24 HSK3(19) 你没看出来吗？" → PPT lên lớp.
+Tài liệu gốc: `115898_20260723_172604_vcstlfin`, 61 slide, tên tệp `HSK3(19) 你没看出来吗？.pptx`. Không có bản scan trong `materials/`.
+
+### Âm thanh
+
+| Bài | Tệp | Thời lượng | Ghi chú |
+| --- | --- | --- | --- |
+| 课文1 · 在家 | `sound6.mp3` | 26,4 s | Slide 37-39, hội thoại 爸爸／妈妈 5 lượt, kèm 2 câu trắc nghiệm (slide 37) và 4 câu đúng/sai (slide 38). |
+| 课文2 · 在看照片 | `sound10.mp3` | 31,4 s | Slide 42-44, hội thoại 小丽／同事 6 lượt, kèm 2 câu trắc nghiệm (slide 42) và 4 câu đúng/sai (slide 43). |
+| 课文3 · 在小丽家 | `sound11.mp3` | 32,9 s | Slide 47-49, hội thoại 朋友／小丽 6 lượt, kèm 2 câu trắc nghiệm (slide 47) và 3 câu đúng/sai (slide 48). |
+| 课文4 · 这次旅游 | `sound12.mp3` | 35,3 s | Slide 52-54, đoạn văn, kèm bài sắp xếp (slide 52) và 3 câu đúng/sai (slide 53). |
+
+Các tệp còn lại (`sound1`-`sound5`, `sound7`-`sound9`) đều dưới 2,1 s — tiếng đúng/sai và tiếng chuyển slide.
+
+### Thứ tự đúng của bài sắp xếp
+
+| Bài | Thứ tự trên slide |
+| --- | --- |
+| 课文1, 课文2, 课文3 | không có bài sắp xếp trên slide; app dùng thứ tự lượt nói trong bài |
+| 课文4 (slide 52) | `3 1 5 4 2` |
+
+### Từ mới (slide 4-5)
+
+耳朵 ěrduo · 脸 liǎn · 短 duǎn · 马 mǎ · 张 zhāng · 位 wèi · 蓝 lán · 秋天 qiūtiān · 过 guò · 鸟 niǎo · 哭 kū · 黄河 Huáng Hé · 船 chuán · 经过 jīngguò
+
+### Điểm ngữ pháp (slide 14-17, 27)
+
+| Mục | Nội dung |
+| --- | --- |
+| 1. (slide 14) | `出来`. Nghĩa một "từ không thành có": `V + 出来`（想出来、写出来）, `V + 出 + O + 来`（想出一个办法来）, `V + 出来 + O`（想出来一个好办法）. Nghĩa hai "nhận ra": `V + 出来`（看出来、听出来）. Phủ định ①没 + V + 出来 ②V + 不 + 出来; nghi vấn V + 出来 + 了 + 吗／没有？ |
+| 2. (slide 15) | `下来`: động → tĩnh, mạnh → yếu, nhanh → chậm（安静下来、慢下来）hoặc giữ lại cố định（写下来、画下来）. Phủ định và nghi vấn cùng kiểu với 出来. |
+| 3. (slide 16) | `起来`: nhớ ra（想起来、记起来）; bắt đầu và tiếp diễn（热起来、笑起来）; 看起来 ＝ 看上去. Từ ly hợp chen tân ngữ vào giữa: 下起雨来、跑起步来、游起泳来、生起气来. |
+| (slide 17) | Bảng tính từ: tăng dùng 起来（多、高、胖、好、长、热、快、贵、热情, không nói "下来"）, giảm dùng 下来（少、矮、瘦、黑、冷、慢、便宜、安静）. Ví dụ: 他胖起来了／天亮起来了 vs 他瘦下来了／天黑下来了. |
+| 4. (slide 27) | `S + 使／叫／让 + O + adj`. 学习使我快乐 · 穿黑色运动服让他看上去不年轻 · 我想把照片发给朋友们，叫朋友们高兴高兴. Tips: 使 thiên về văn viết, 叫 thiên về khẩu ngữ. |
+
+### Đáp án các bài luyện trên slide
+
+- Slide 6 (ghép ảnh–từ): 哭 · 耳朵 · 黄河 · 短 · 秋天 · 脸.
+- Slide 7 (ghép ảnh–từ): 鸟 · 羊 · 熊猫 · 狗 · 马 · 猫.
+- Slide 8 (gọi tên màu): 粉色 · 红色 · 白色 · 黑色 · 绿色 · 蓝色.
+- Slide 9 (lượng từ): 一位医生 · 一位老人 · 一张照片 · 一条裤子 · 一件衬衫 · 一条船 (slide không in đáp án, ví dụ mẫu là 一只小猫).
+- Slide 10 (nhìn tranh đặt câu): một câu với 经过, một câu với 过 — slide không in đáp án.
+- Slide 18 (viết lại bằng V/adj + 起来): 她突然生起气来 · 她突然唱起歌来 · 她哭起来了／她又笑起来了 · 天气就热起来了 · 大家就讨论起来了.
+- Slide 19: 下来 · 出来 · 起来 · 起来 · 出来.
+- Slide 20: 安静下来 · 看出来 · 想起来 · 看起来 · 想出来.
+- Slide 21-25 (nhìn tranh): gợi ý lần lượt là 瘦 · 贵 · 安静 · 唱歌 · 笑 · 下雨 — slide không in đáp án.
+- Slide 26 (hoàn thành hội thoại): 我已经记下来了 · 我都写下来了 · 你听出来了吗？这是谁的声音？ · 这个字你能写出来吗？
+- Slide 29 (hoàn thành câu với 使／叫／让): slide không in đáp án.
+- Slide 30 (连词成句): 去公园让我很高兴 · 我不起床，让妈妈很生气 · 冬天喝热水让我很舒服 · 夏天吃冰激凌让我很开心.
+- Slide 31-34 (nhìn tranh hoàn thành hội thoại): 看上去／让我头疼 · 下来／害怕 · 想起来／高兴 · 担心／下来.
+- Slide 37 (trắc nghiệm 课文1): 看上去漂亮 · 短头发. Slide 42 (课文2): 骑马 · 小刚. Slide 47 (课文3): 去年秋天 · 爸爸学鸟叫.
+- Slide 40 (课文1): 耳朵 · 看上去／看起来 · 短头发 · 变化 · 女孩子.
+- Slide 45 (课文2): 骑马 · 看出来 · 运动服 · 年轻 · 看上去／看起来.
+- Slide 50 (课文3): 秋天 · 过完 · 鸟 · 哭 · 只要 · 安静下来.
+- Slide 54 (请回答 课文4): 黄河 · 坐在船上，一边看一边照相.
+- Slide 58 (ghép chữ): 以前＋年→前年 · 走路＋经过→路过 · 运动＋衣服→运动服.
+- Slide 59 (chọn từ): 哭 · 经过 · 耳朵 · 位 · 马. Slide 60: 鸟 · 秋天 · 船 · 过 · 张.
+- Slide 1-3, 11-13, 36, 57, 61 là slide tiêu đề hoặc trò chơi ôn từ mới; slide 28, 35, 56 là bài nói theo cặp và slide 41, 46, 51, 55 là bài đọc thuộc lòng theo gợi ý — không in đáp án nên không tạo bài riêng trong app. Nội dung gợi ý của chúng: slide 28 nói cảm giác 高兴／生气／难忘／害怕／担心/着急 bằng `S + 使／叫／让 + O + adj`; slide 35 một người nói câu có 起来, người kia nói câu ngược lại bằng 下来 (早上六点天亮 · 听到妈妈生病 · 上了飞机 · 下课了); slide 56 kể một việc gần đây và ảnh hưởng của nó bằng `S + 使／叫／让 + O + adj/V`.
+
+### Ảnh đã tải về
+
+33 ảnh của bài ghép ảnh–từ (slide 6-7), bài gọi tên màu (slide 8), bài nhìn tranh đặt câu với 经过／过 (slide 10), bài nhìn tranh với 出来／起来／下来 (slide 21-25), bài nhìn tranh hoàn thành hội thoại (slide 31-34) và tranh minh họa 课文1、课文3 (slide 39, 49) đã tải từ `data/imgNN.png|jpg` của bộ slide, thu nhỏ còn tối đa 360px và lưu vào `public/images/l1811/`. Ba ô màu đen, xanh lá, xanh lam của slide 8 là hình vẽ SVG trong slide nên được dựng lại thành ảnh đặc theo đúng mã màu `#000000`, `#6fba2b`, `#01a6dd`.
+
+Hai lượng từ mới của bài (张、位) đã có sẵn trong bảng ở tab Lượng từ (`public/measure-words.js`) nên không phải bổ sung.
