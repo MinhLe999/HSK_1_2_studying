@@ -29,6 +29,12 @@
       <nav id="lessonNav" class="lesson-nav" aria-label="Danh sách ngày học"></nav>
     </aside>
 
+    <button id="sidebarToggle" class="sidebar-handle" type="button" data-action="toggleSidebar"
+      aria-expanded="true" aria-controls="lessonNav" title="Thu gọn danh sách ngày học">
+      <span class="sidebar-handle-icon" aria-hidden="true">‹</span>
+      <span class="sr-only">Thu gọn danh sách ngày học</span>
+    </button>
+
     <main class="main">
       <header class="topbar">
         <div class="page-heading">
@@ -39,11 +45,6 @@
       </header>
 
       <nav class="view-tabs" aria-label="Các phần ôn tập">
-        <button id="sidebarToggle" class="sidebar-toggle" type="button" data-action="toggleSidebar"
-          aria-expanded="true" aria-controls="lessonNav" title="Thu gọn danh sách ngày học">
-          <span class="sidebar-toggle-icon" aria-hidden="true">☰</span>
-          <span class="sr-only">Thu gọn danh sách ngày học</span>
-        </button>
         <button data-view="lesson">Bài học</button>
         <button data-view="roadmap">Lộ trình</button>
         <button data-view="structures">Cấu trúc câu</button>

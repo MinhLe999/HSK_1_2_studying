@@ -89,27 +89,39 @@ p {
   white-space: nowrap;
 }
 
-.view-tabs .sidebar-toggle {
+/* Tay nắm kiểu dấu trang, dính vào mép phải của thanh bên. */
+.sidebar-handle {
+  position: fixed;
+  top: 50%;
+  left: var(--sidebar-width);
+  z-index: 30;
   display: grid;
-  width: 38px;
-  min-height: 38px;
-  flex: 0 0 38px;
-  margin-right: 4px;
+  width: 18px;
+  height: 76px;
   place-items: center;
   padding: 0;
+  transform: translateY(-50%);
   border: 1px solid var(--line);
-  border-radius: 6px;
-  color: var(--muted);
-  font-size: 15px;
+  border-left: 0;
+  border-radius: 0 8px 8px 0;
+  color: var(--green-dark);
+  font-size: 17px;
+  font-weight: 800;
   line-height: 1;
   background: var(--surface);
+  box-shadow: 2px 0 10px rgba(25, 38, 29, 0.1);
   cursor: pointer;
+  transition: left 140ms ease, background 140ms ease, color 140ms ease;
 }
 
-.view-tabs .sidebar-toggle:hover {
-  border-color: var(--line-strong);
-  color: var(--ink);
-  background: var(--surface-soft);
+.sidebar-handle:hover {
+  border-color: var(--green);
+  color: #fff;
+  background: var(--green);
+}
+
+.sidebar-collapsed .sidebar-handle {
+  left: 0;
 }
 
 .sidebar {
@@ -2458,6 +2470,10 @@ p {
     overflow: visible;
     border-right: 0;
     border-bottom: 1px solid var(--line);
+  }
+
+  .sidebar-handle {
+    left: 0;
   }
 
   .brand {
