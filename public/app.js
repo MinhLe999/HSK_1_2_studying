@@ -34,7 +34,6 @@
     const label = collapsed ? "Mở danh sách ngày học" : "Thu gọn danh sách ngày học";
     sidebarToggleEl.setAttribute("aria-expanded", collapsed ? "false" : "true");
     sidebarToggleEl.title = label;
-    sidebarToggleEl.querySelector(".sidebar-toggle-icon").textContent = collapsed ? "\u00bb" : "\u00ab";
     sidebarToggleEl.querySelector(".sr-only").textContent = label;
   }
 

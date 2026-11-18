@@ -17,7 +17,6 @@
   --blue-soft: #e5eef3;
   --shadow: 0 8px 24px rgba(25, 38, 29, 0.08);
   --sidebar-width: 292px;
-  --sidebar-rail: 54px;
   /* Chữ Latinh/tiếng Việt lấy từ font hệ thống trước, chữ Hán mới rơi xuống font CJK.
      Nếu để font CJK đứng đầu thì dấu tiếng Việt bị dựng sai (một → mợt, lặp → lạp). */
   --han-font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
@@ -71,9 +70,13 @@ p {
   min-height: 100vh;
 }
 
-/* Thu gọn thanh bên: chỉ chừa một dải hẹp đủ chỗ cho nút mở lại. */
+/* Thu gọn thanh bên: ẩn hẳn cột trái, nút mở lại nằm trong thanh tab đã ghim. */
 .app-shell.sidebar-collapsed {
-  grid-template-columns: var(--sidebar-rail) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.sidebar-collapsed .sidebar {
+  display: none;
 }
 
 .sr-only {
@@ -86,12 +89,12 @@ p {
   white-space: nowrap;
 }
 
-.sidebar-toggle {
+.view-tabs .sidebar-toggle {
   display: grid;
-  width: 30px;
-  height: 30px;
-  flex: 0 0 30px;
-  margin-left: auto;
+  width: 38px;
+  min-height: 38px;
+  flex: 0 0 38px;
+  margin-right: 4px;
   place-items: center;
   padding: 0;
   border: 1px solid var(--line);
@@ -103,26 +106,10 @@ p {
   cursor: pointer;
 }
 
-.sidebar-toggle:hover {
+.view-tabs .sidebar-toggle:hover {
   border-color: var(--line-strong);
   color: var(--ink);
   background: var(--surface-soft);
-}
-
-.sidebar-collapsed .brand {
-  justify-content: center;
-  padding: 18px 10px;
-}
-
-.sidebar-collapsed .brand-mark,
-.sidebar-collapsed .brand-text,
-.sidebar-collapsed .progress-panel,
-.sidebar-collapsed .lesson-nav {
-  display: none;
-}
-
-.sidebar-collapsed .sidebar-toggle {
-  margin-left: 0;
 }
 
 .sidebar {
@@ -2471,27 +2458,6 @@ p {
     overflow: visible;
     border-right: 0;
     border-bottom: 1px solid var(--line);
-  }
-
-  .app-shell.sidebar-collapsed {
-    grid-template-columns: none;
-  }
-
-  .sidebar-collapsed .brand {
-    justify-content: flex-start;
-    padding: 12px 16px;
-  }
-
-  .sidebar-collapsed .brand-mark {
-    display: grid;
-  }
-
-  .sidebar-collapsed .brand-text {
-    display: block;
-  }
-
-  .sidebar-collapsed .sidebar-toggle {
-    margin-left: auto;
   }
 
   .brand {
