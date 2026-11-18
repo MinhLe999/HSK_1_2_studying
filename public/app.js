@@ -22,6 +22,46 @@
   const dialogTitleEl = document.querySelector("#dialogTitle");
   const dialogFieldsEl = document.querySelector("#dialogFields");
   const toastEl = document.querySelector("#toast");
+  const shellEl = document.querySelector(".app-shell");
+  const sidebarEl = document.querySelector(".sidebar");
+  const sidebarToggleEl = document.querySelector("#sidebarToggle");
+  const SIDEBAR_STORAGE_KEY = "hsk-sidebar-collapsed";
+  let sidebarScrollTop = 0;
+
+  function applySidebarState(collapsed) {
+    shellEl.classList.toggle("sidebar-collapsed", collapsed);
+    if (!sidebarToggleEl) return;
+    const label = collapsed ? "Mở danh sách ngày học" : "Thu gọn danh sách ngày học";
+    sidebarToggleEl.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    sidebarToggleEl.title = label;
+    sidebarToggleEl.querySelector(".sidebar-toggle-icon").textContent = collapsed ? "\u00bb" : "\u00ab";
+    sidebarToggleEl.querySelector(".sr-only").textContent = label;
+  }
+
+  function toggleSidebar() {
+    const collapsed = !shellEl.classList.contains("sidebar-collapsed");
+    // Thu gọn làm cột nội dung rộng ra nên trang dàn lại; phải đặt lại scrollY
+    // ngay sau khi trình duyệt tính xong layout để không bị nhảy về đầu trang.
+    const pageTop = window.scrollY;
+    if (collapsed) sidebarScrollTop = sidebarEl ? sidebarEl.scrollTop : 0;
+    applySidebarState(collapsed);
+    try {
+      localStorage.setItem(SIDEBAR_STORAGE_KEY, collapsed ? "1" : "0");
+    } catch {
+      // Trình duyệt chặn localStorage thì chỉ mất ghi nhớ trạng thái, không ảnh hưởng gì khác.
+    }
+    window.scrollTo(0, pageTop);
+    requestAnimationFrame(() => {
+      window.scrollTo(0, pageTop);
+      if (!collapsed && sidebarEl) sidebarEl.scrollTop = sidebarScrollTop;
+    });
+  }
+
+  try {
+    applySidebarState(localStorage.getItem(SIDEBAR_STORAGE_KEY) === "1");
+  } catch {
+    applySidebarState(false);
+  }
 
   let savedData = null;
   let saveTimer = null;
@@ -2580,6 +2620,11 @@
   }
 
   document.addEventListener("click", event => {
+    if (event.target.closest('[data-action="toggleSidebar"]')) {
+      toggleSidebar();
+      return;
+    }
+
     const viewButton = event.target.closest("[data-view]");
     if (viewButton && savedData) {
       setView(viewButton.dataset.view);
