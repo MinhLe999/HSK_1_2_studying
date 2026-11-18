@@ -193,6 +193,98 @@ test("dữ liệu bài cuối cũ và số trang nguồn vẫn nguyên", () => {
   assert.equal(content.source.pages, 131);
 });
 
+test("phần cần nắm trước chỉ dẫn về ngày cũ có thật", () => {
+  const lessonById = new Map(content.lessons.map(lesson => [lesson.id, lesson]));
+  const order = content.lessons.map(lesson => lesson.id);
+
+  for (const lesson of content.lessons) {
+    const plan = lesson.prerequisites;
+    if (!plan) continue;
+    assert.ok(plan.note, `${lesson.date} thiếu lời dẫn phần cần nắm trước`);
+    assert.ok(plan.items.length, `${lesson.date} có phần cần nắm trước rỗng`);
+    assert.equal(
+      new Set(plan.items.map(entry => entry.lessonId)).size,
+      plan.items.length,
+      `${lesson.date} lặp ngày trong phần cần nắm trước`
+    );
+
+    let previous = -1;
+    for (const entry of plan.items) {
+      const source = lessonById.get(entry.lessonId);
+      assert.ok(source, `${lesson.date} trỏ tới ngày không có thật: ${entry.lessonId}`);
+      const index = order.indexOf(entry.lessonId);
+      assert.ok(
+        index < order.indexOf(lesson.id),
+        `${lesson.date} trỏ tới ngày không nằm trước nó: ${entry.lessonId}`
+      );
+      assert.ok(index > previous, `${lesson.date} liệt kê ngày không theo thứ tự`);
+      previous = index;
+      assert.ok(
+        entry.structures?.length || entry.vocab?.length,
+        `${lesson.date} liệt kê ${entry.lessonId} mà không nêu từ vựng hay cấu trúc`
+      );
+      for (const word of entry.vocab || []) {
+        assert.ok(
+          source.vocab.some(item => item[0].includes(word)),
+          `${lesson.date} gán từ ${word} cho ${source.date} nhưng ngày đó không dạy từ này`
+        );
+      }
+      for (const line of entry.structures || []) {
+        assert.ok(line.trim(), `${lesson.date} có dòng cấu trúc rỗng ở ${entry.lessonId}`);
+      }
+    }
+  }
+});
+
+test("mọi từ vựng cũ trong bài tập 18/11 đều được liệt kê ở phần cần nắm trước", () => {
+  const lesson = content.lessons.find(item => item.id === "l1811");
+  const plan = lesson.prerequisites;
+  const listed = new Set((plan.items || []).flatMap(entry => entry.vocab || []));
+
+  const text = [];
+  for (const group of lesson.practice.cloze) {
+    for (const item of group.items) {
+      text.push(item[0]);
+      const answers = item[1];
+      for (const value of Array.isArray(answers[0]) ? answers.flat() : answers) text.push(value);
+    }
+  }
+  for (const group of lesson.practice.orders) {
+    for (const [, sentence] of group.items) text.push(sentence);
+  }
+  for (const section of lesson.listening) {
+    text.push(...section.dialogueLines, ...section.trueFalse.map(row => row[0]));
+  }
+  const reading = practiceExtensions[lesson.id].reading;
+  text.push(reading.prose, ...reading.dialogue);
+  for (const question of reading.questions) text.push(question.prompt, ...question.options);
+  for (const task of practiceExtensions[lesson.id].wordTasks) text.push(task.sample, ...task.words);
+  const joined = text.join("\n");
+
+  const firstDay = new Map();
+  for (const item of content.lessons) {
+    for (const entry of item.vocab) {
+      for (const part of entry[0].split(/[\/／（）()·]+|\.\.\.|…/)) {
+        const key = part.trim().replace(/[^\u3400-\u9fff]/g, "");
+        if (key && !firstDay.has(key)) firstDay.set(key, item.id);
+      }
+    }
+  }
+  const longest = Math.max(...[...firstDay.keys()].map(key => key.length));
+  const missing = new Set();
+  for (let index = 0; index < joined.length;) {
+    let match = null;
+    for (let length = Math.min(longest, joined.length - index); length > 0; length--) {
+      const slice = joined.slice(index, index + length);
+      if (firstDay.has(slice)) { match = slice; break; }
+    }
+    if (!match) { index += 1; continue; }
+    if (firstDay.get(match) !== lesson.id && !listed.has(match)) missing.add(match);
+    index += match.length;
+  }
+  assert.deepEqual([...missing], [], `18/11 còn từ cũ chưa liệt kê: ${[...missing].join("、")}`);
+});
+
 test("mỗi ngày có đủ bốn dạng tự viết", () => {
   const expectedKinds = [
     "sentence-vocab",

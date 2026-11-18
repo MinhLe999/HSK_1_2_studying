@@ -1225,6 +1225,50 @@
     `;
   }
 
+  function renderPrerequisites(item) {
+    // Danh sách ngày cũ chứa từ vựng và cấu trúc mà bài tập hôm nay dùng lại.
+    const plan = item.prerequisites;
+    if (!plan || !plan.items?.length) return "";
+    const rows = plan.items.map(entry => {
+      const source = lessons.find(one => one.id === entry.lessonId);
+      if (!source) return "";
+      const order = lessons.indexOf(source) + 1;
+      return `
+        <tr>
+          <th scope="row">
+            <button class="prereq-jump" type="button" data-action="goToLesson"
+              data-lesson-id="${escapeHtml(source.id)}" data-target-view="lesson">
+              Bài ${order} · ${escapeHtml(source.date)}
+            </button>
+          </th>
+          <td>${entry.structures?.length
+            ? `<ul>${entry.structures.map(line => `<li>${escapeHtml(line)}</li>`).join("")}</ul>`
+            : "<span class=\"prereq-empty\">—</span>"}</td>
+          <td lang="zh-Hans">${entry.vocab?.length
+            ? entry.vocab.map(word => escapeHtml(word)).join("、")
+            : "<span class=\"prereq-empty\">—</span>"}</td>
+        </tr>
+      `;
+    }).join("");
+    const structureCount = plan.items.reduce((total, entry) => total + (entry.structures?.length || 0), 0);
+    const vocabCount = plan.items.reduce((total, entry) => total + (entry.vocab?.length || 0), 0);
+    return `
+      <section class="prereq-box">
+        <h3>Cần nắm trước khi làm bài</h3>
+        <p>${escapeHtml(plan.note)}</p>
+        <p class="prereq-count">${plan.items.length} ngày · ${structureCount} cấu trúc · ${vocabCount} từ vựng dùng lại.</p>
+        <div class="prereq-scroll">
+          <table class="prereq-table">
+            <thead>
+              <tr><th scope="col">Ngày học</th><th scope="col">Cấu trúc dùng lại</th><th scope="col">Từ vựng dùng lại</th></tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+      </section>
+    `;
+  }
+
   function renderPractice() {
     const item = lesson();
     const sections = buildPracticeSections(ui.lessonIndex);
@@ -1256,6 +1300,8 @@
           </div>
         ` : ""}
       </section>
+
+      ${renderPrerequisites(item)}
 
       ${sections.map(section => `
         <section class="exercise-section">

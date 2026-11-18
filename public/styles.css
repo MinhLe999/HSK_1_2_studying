@@ -907,6 +907,94 @@ p {
   line-height: 1.5;
 }
 
+/* Bảng ngày học cần nắm trước, hiện ở đầu tab Bài tập. */
+.prereq-box {
+  margin-top: 18px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.prereq-box h3 {
+  font-size: 18px;
+}
+
+.prereq-box > p {
+  margin-top: 6px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.prereq-count {
+  font-size: 14px;
+}
+
+.prereq-scroll {
+  margin-top: 12px;
+  max-height: 340px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.prereq-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.prereq-table th,
+.prereq-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prereq-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg);
+}
+
+.prereq-table tbody th {
+  width: 170px;
+  font-weight: 500;
+}
+
+.prereq-table ul {
+  margin: 0;
+  padding-left: 16px;
+  line-height: 1.5;
+}
+
+.prereq-table td[lang="zh-Hans"] {
+  line-height: 1.7;
+}
+
+.prereq-empty {
+  color: var(--muted);
+}
+
+.prereq-jump {
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.prereq-jump:hover {
+  border-color: var(--green-dark);
+  color: var(--green-dark);
+}
+
 .score-box {
   min-width: 104px;
   padding: 12px;
@@ -2403,6 +2491,14 @@ p {
 
   .number-rule-list {
     grid-template-columns: 1fr;
+  }
+
+  .prereq-table tbody th {
+    width: auto;
+  }
+
+  .prereq-scroll {
+    max-height: 300px;
   }
 
   .score-box {
