@@ -20948,6 +20948,1648 @@ window.HSK_CONTENT = {
           }
         ]
       }
+    },
+    {
+      "id": "l2011",
+      "date": "20/11/2026",
+      "shortDate": "20/11",
+      "title": "Câu chữ 被, 只有……才…… và các cặp quan hệ từ",
+      "focus": "几乎 ／ 差不多 · câu chữ 被 (khẳng định, phủ định, nghi vấn) · 只有……才…… và sáu cặp quan hệ từ",
+      "pages": "slide 1-60",
+      "page": 1,
+      "prerequisites": {
+        "note": "Những ngày cũ mà bài tập 20/11 bắt dùng lại. Cột từ vựng chỉ liệt kê từ nằm trong ĐÁP ÁN hoặc từ gợi ý — đã bỏ các từ cơ bản dùng ở mọi bài (的、我、了、很……).",
+        "items": [
+          {
+            "lessonId": "l2207",
+            "vocab": [
+              "因为"
+            ]
+          },
+          {
+            "lessonId": "l0508",
+            "structures": [
+              "S + 就 + V — vế kết quả của 只要……就…… hôm nay vẫn bắt buộc có 就"
+            ],
+            "vocab": [
+              "就",
+              "不错"
+            ]
+          },
+          {
+            "lessonId": "l0708",
+            "structures": [
+              "因为……，所以…… (nguyên nhân – kết quả)"
+            ],
+            "vocab": [
+              "自行车",
+              "所以"
+            ]
+          },
+          {
+            "lessonId": "l1408",
+            "structures": [
+              "Câu kiêm ngữ S + 让／叫 + O + động từ 2 — nền của 让／叫 làm dấu bị động hôm nay",
+              "S + 再 + động từ（手机坏了就再买一个吧）"
+            ],
+            "vocab": [
+              "让"
+            ]
+          },
+          {
+            "lessonId": "l2108",
+            "structures": [
+              "别 + động từ（别难过了）"
+            ],
+            "vocab": [
+              "同事"
+            ]
+          },
+          {
+            "lessonId": "l2608",
+            "structures": [
+              "S + động từ + 得 + tính từ（他和哥哥长得差不多、只有学得好）",
+              "S +（động từ +）tân ngữ + động từ + 得 + tính từ（张老师把题讲得很清楚）"
+            ]
+          },
+          {
+            "lessonId": "l0409",
+            "structures": [
+              "一直（+ 往 + phương hướng）+ động từ（你一直往东走就到）",
+              "Động từ + 着（+ tân ngữ）（那个拿着碗吃饭的人）"
+            ]
+          },
+          {
+            "lessonId": "l0709",
+            "structures": [
+              "虽然……，但是…… (nhượng bộ)"
+            ],
+            "vocab": [
+              "虽然",
+              "但是"
+            ]
+          },
+          {
+            "lessonId": "l2309",
+            "vocab": [
+              "作业",
+              "着急"
+            ]
+          },
+          {
+            "lessonId": "l2509",
+            "vocab": [
+              "瘦",
+              "怎么办",
+              "难"
+            ]
+          },
+          {
+            "lessonId": "l2809",
+            "vocab": [
+              "花"
+            ]
+          },
+          {
+            "lessonId": "l3009",
+            "vocab": [
+              "努力"
+            ]
+          },
+          {
+            "lessonId": "l0510",
+            "vocab": [
+              "用"
+            ]
+          },
+          {
+            "lessonId": "l0910",
+            "structures": [
+              "可能补语 phủ định V + 不 + bổ ngữ（哪个是哥哥分不出来）",
+              "S + 刚 + V（我的词典刚被大卫借走了）"
+            ],
+            "vocab": [
+              "刚"
+            ]
+          },
+          {
+            "lessonId": "l1210",
+            "vocab": [
+              "差"
+            ]
+          },
+          {
+            "lessonId": "l1410",
+            "vocab": [
+              "几乎"
+            ]
+          },
+          {
+            "lessonId": "l1910",
+            "structures": [
+              "A + 跟／和 + B +（不）一样（为了和他的爱好一样）",
+              "越来越 + tính từ（最近你怎么吃得越来越少？）"
+            ],
+            "vocab": [
+              "影响",
+              "放心"
+            ]
+          },
+          {
+            "lessonId": "l2110",
+            "vocab": [
+              "旧",
+              "骑"
+            ]
+          },
+          {
+            "lessonId": "l2310",
+            "structures": [
+              "S + 把 + O + V + 了／thành phần khác — câu nguồn của mọi bài đổi 把 → 被 hôm nay",
+              "S + 从／跟／向 + ai + 借（我可以向你借一下汉语词典吗？）"
+            ],
+            "vocab": [
+              "词典",
+              "借"
+            ]
+          },
+          {
+            "lessonId": "l2810",
+            "structures": [
+              "S + mốc thời gian + 才 + V — nghĩa gốc của 才 trong 只有……才……",
+              "S + 把 + O + V + 给 + người（我买了新的给他）"
+            ],
+            "vocab": [
+              "西",
+              "自己"
+            ]
+          },
+          {
+            "lessonId": "l0211",
+            "structures": [
+              "Danh từ + 坏了／động từ + 坏了（手机坏了、你把我的手机玩坏了）"
+            ],
+            "vocab": [
+              "坏",
+              "起来"
+            ]
+          },
+          {
+            "lessonId": "l0611",
+            "structures": [
+              "除了 A（以外），S + 还 + B（除了足球，我最近还天天上网玩游戏）",
+              "Tính từ + 极了（成绩差极了）"
+            ],
+            "vocab": [
+              "除了",
+              "极了",
+              "练习"
+            ]
+          },
+          {
+            "lessonId": "l0911",
+            "structures": [
+              "如果……，就…… và bảng so ba cặp từ nối 因为……所以……／虽然……但是……／如果……就……"
+            ],
+            "vocab": [
+              "如果"
+            ]
+          },
+          {
+            "lessonId": "l1311",
+            "vocab": [
+              "爱好"
+            ]
+          },
+          {
+            "lessonId": "l1611",
+            "structures": [
+              "（S +）只要 + điều kiện，（S +）就 + kết quả — cặp đem ra đối chiếu với 只有……才…… hôm nay",
+              "S + 不但 + A，而且（还／也）+ B",
+              "的／地／得"
+            ],
+            "vocab": [
+              "不但",
+              "而且",
+              "种"
+            ]
+          },
+          {
+            "lessonId": "l1811",
+            "structures": [
+              "V + 起来／V + 出来（关心起体育来了、看起来漂亮一点儿、分出来）",
+              "S + 使／叫／让 + O + tính từ／động từ（才让我看起来漂亮一点儿）"
+            ]
+          }
+        ]
+      },
+      "listening": [
+        {
+          "title": "课文1 · 在休息室 — máy ảnh của 小丽",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20261008_181741_ptaallvt/data/sound5.mp3",
+          "note": "Slide 35-39 (22,3 giây). Hai câu trắc nghiệm ở slide 35 nằm trong nhóm “Nghe 课文 rồi chọn đáp án”, bốn câu đúng/sai ở slide 36. Slide không có bài sắp xếp; thứ tự dưới đây là thứ tự lượt nói trong bài.",
+          "dialogueLines": [
+            "小丽：我的照相机被谁拿走了？怎么找不到了？",
+            "同事：你再找找。是不是没带来？",
+            "小丽：我找了，没找到啊。",
+            "同事：别难过，再买一个吧，公司东门外不就有一个大商场吗？",
+            "小丽：但是我这个月信用卡里的钱已经花得差不多了。"
+          ],
+          "trueFalse": [
+            [
+              "女的找不到东西了。",
+              true,
+              "小丽 nói “我的照相机被谁拿走了？怎么找不到了？”."
+            ],
+            [
+              "女的很难过。",
+              true,
+              "Đồng nghiệp phải an ủi “别难过”."
+            ],
+            [
+              "男的不知道公司附近有个大商场。",
+              false,
+              "Anh ấy nói “公司东门外不就有一个大商场吗？”."
+            ],
+            [
+              "女的现在没钱。",
+              true,
+              "小丽 nói “这个月信用卡里的钱已经花得差不多了”."
+            ]
+          ]
+        },
+        {
+          "title": "课文2 · 在教室 — bị bạn trai làm cho mê bóng đá",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20261008_181741_ptaallvt/data/sound10.mp3",
+          "note": "Slide 40-44 (26,1 giây). Hai câu trắc nghiệm ở slide 40, bốn câu đúng/sai ở slide 41.",
+          "dialogueLines": [
+            "小明：你怎么突然关心起体育来了？",
+            "朋友：我的男朋友喜欢看足球比赛，我被他影响的。",
+            "小明：看来只有爱，才能让人有变化。",
+            "朋友：是啊，为了和他的爱好一样，我天天看球赛。",
+            "小明：除了足球，他还影响你什么了？",
+            "朋友：我最近天天上网玩游戏，我的成绩差极了。"
+          ],
+          "trueFalse": [
+            [
+              "女的突然喜欢起足球来了。",
+              true,
+              "小明 hỏi “你怎么突然关心起体育来了？”."
+            ],
+            [
+              "男的被女的影响了，经常看足球比赛。",
+              false,
+              "Ngược lại: 女的 bị bạn trai của cô ấy ảnh hưởng."
+            ],
+            [
+              "女的的男朋友还喜欢上网玩游戏。",
+              true,
+              "Hỏi “除了足球，他还影响你什么了？” thì cô ấy đáp “我最近天天上网玩游戏”."
+            ],
+            [
+              "女的的成绩变差了。",
+              true,
+              "Cô ấy nói “我的成绩差极了”."
+            ]
+          ]
+        },
+        {
+          "title": "课文3 · 在饭馆儿 — hai anh em giống nhau",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20261008_181741_ptaallvt/data/sound11.mp3",
+          "note": "Slide 45-49 (27,0 giây). Hai câu trắc nghiệm ở slide 45, bốn câu đúng/sai ở slide 46.",
+          "dialogueLines": [
+            "朋友：那个拿着碗吃饭的人是你哥哥吗？他和你长得真像。",
+            "大卫：我们经常被别人认错。",
+            "朋友：只有你们的爸爸妈妈才能分出来哪个是哥哥，哪个是弟弟吧。",
+            "大卫：除了父母以外，还有我们自己也能啊。",
+            "朋友：你们两个除了长得像，还有什么相同的地方？",
+            "大卫：我们住在同一个楼、同一个房间…"
+          ],
+          "trueFalse": [
+            [
+              "男的有个哥哥，他们长得不像。",
+              false,
+              "Người bạn nói “他和你长得真像”."
+            ],
+            [
+              "别人经常认错哥哥和弟弟。",
+              true,
+              "大卫 nói “我们经常被别人认错”."
+            ],
+            [
+              "只有他们的爸爸妈妈才能分出来哪个是哥哥，哪个是弟弟。",
+              false,
+              "大卫 bổ sung “除了父母以外，还有我们自己也能啊”."
+            ],
+            [
+              "男的和哥哥住在同一个地方。",
+              true,
+              "大卫 nói “我们住在同一个楼、同一个房间”."
+            ]
+          ]
+        },
+        {
+          "title": "课文4 · 解决问题 — vấn đề khó đến mấy cũng giải quyết được",
+          "url": "https://h5-static.talk-cloud.net/document/115898_20261008_181741_ptaallvt/data/sound12.mp3",
+          "note": "Slide 50-53 (45,7 giây). Slide 50 là bài sắp xếp, đáp án in trên slide là 2-6-1-4-5-3; ba câu đúng/sai ở slide 51.",
+          "dialogueLines": [
+            "年轻人遇到难题，常常很着急，不知道怎么办。",
+            "其实不同的问题有不同的解决办法。",
+            "有些问题看上去很难，但是做起来非常简单，所以得试着做做。",
+            "有些问题看上去虽然简单，但是解决起来难极了。",
+            "所以只有真正做事情的时候，才能了解有多难。",
+            "不过，我们一定要相信：多么难的问题都会被解决的。"
+          ],
+          "trueFalse": [
+            [
+              "不同的问题可以用一样的办法解决。",
+              false,
+              "Bài đọc nói “不同的问题有不同的解决办法”."
+            ],
+            [
+              "只有真正去做的时候，才能了解问题有多难。",
+              true,
+              "Bài đọc: “只有真正做事情的时候，才能了解有多难”."
+            ],
+            [
+              "我们要相信：没有解决不了的问题。",
+              true,
+              "Câu kết: “多么难的问题都会被解决的”."
+            ]
+          ]
+        }
+      ],
+      "notes": [
+        "Bài 25 trên lớp, tương ứng HSK 标准教程 3 第20课 《我被他影响了》. Nguồn là bộ slide 60 trang của lớp ChineseRd.",
+        "几乎 nhấn “sát nhưng chưa tới”, 差不多 là “xấp xỉ, có thể hơn một chút”; chỉ 差不多 mới dùng được cho phỏng đoán và việc chưa xảy ra（明天差不多能来200人）.",
+        "So sánh mức độ: 几乎 phải có 一样（几乎一样高）, còn 差不多 đứng thẳng trước tính từ（差不多高）.",
+        "Câu chữ 被: vật/người CHỊU tác động đứng đầu câu, sau động từ phải còn thành phần khác（了、走、完、坏……）.",
+        "Tân ngữ sau 被 lược được（照相机被拿走了）, tân ngữ sau 让／叫 thì KHÔNG được lược.",
+        "Phủ định 没（有）, động từ năng nguyện 会／可能 và từ chỉ thời gian 刚 đều đứng TRƯỚC 被.",
+        "Đổi câu 把 sang câu 被: tân ngữ của 把 lên đầu làm chủ ngữ, chủ ngữ cũ xuống sau 被／叫／让.",
+        "只有……才……有 ba trật tự theo số chủ ngữ: S + 只有……，才……; 只有……，S + 才……; 只有 + S1……，S2 + 才…… (slide 20).",
+        "只有……才…… là điều kiện DUY NHẤT, còn 只要……就…… chỉ là một điều kiện đủ (slide 27).",
+        "Slide 24 ôn lại sáu cặp quan hệ từ: 因为…所以, 虽然…但是, 如果…就, 只要…就, 不但…而且 và 只有…才.",
+        "Ghép chữ ở slide 56: 碗 + 筷子 → 碗筷, 房间 + 信用卡 → 房卡, 东 + 北方 → 东北."
+      ],
+      "vocab": [
+        [
+          "照相机",
+          "zhàoxiàngjī",
+          "máy ảnh"
+        ],
+        [
+          "被",
+          "bèi",
+          "bị, được (giới từ đánh dấu câu bị động) (Hán-Việt: Bị)"
+        ],
+        [
+          "难过",
+          "nánguò",
+          "buồn, khó chịu trong lòng"
+        ],
+        [
+          "东",
+          "dōng",
+          "phía đông (Hán-Việt: Đông)"
+        ],
+        [
+          "信用卡",
+          "xìnyòngkǎ",
+          "thẻ tín dụng (Hán-Việt: Tín Dụng Tạp)"
+        ],
+        [
+          "关心",
+          "guānxīn",
+          "quan tâm, để tâm tới (Hán-Việt: Quan Tâm)"
+        ],
+        [
+          "成绩",
+          "chéngjì",
+          "thành tích, điểm số (Hán-Việt: Thành Tích)"
+        ],
+        [
+          "碗",
+          "wǎn",
+          "cái bát"
+        ],
+        [
+          "分",
+          "fēn",
+          "phân biệt, tách ra (Hán-Việt: Phân)"
+        ],
+        [
+          "解决",
+          "jiějué",
+          "giải quyết (Hán-Việt: Giải Quyết)"
+        ],
+        [
+          "试",
+          "shì",
+          "thử (Hán-Việt: Thí)"
+        ],
+        [
+          "真正",
+          "zhēnzhèng",
+          "thật sự, đích thực (Hán-Việt: Chân Chính)"
+        ],
+        [
+          "多么",
+          "duōme",
+          "biết bao, đến mức nào"
+        ],
+        [
+          "只有……才……",
+          "zhǐyǒu……cái……",
+          "chỉ có… mới… (điều kiện duy nhất)"
+        ],
+        [
+          "差不多",
+          "chà bu duō",
+          "gần như, xấp xỉ; na ná nhau"
+        ]
+      ],
+      "patterns": [
+        [
+          "1.1 几乎 + V／adj",
+          "gần như, suýt (tiến sát nhưng CHƯA tới)\n几乎 là phó từ, đặt ngay trước động từ hoặc tính từ.\nĐiểm nhấn là “sát mức đó nhưng chưa đạt tới”, nên không dùng cho việc chưa xảy ra; hay đi với 都."
+        ],
+        [
+          "1.2 差不多 + V／adj",
+          "gần, xấp xỉ (sát mức đó hoặc hơn một chút)\n差不多 không khẳng định thiếu hay đủ nên có thể hơn một chút.\nKhác 几乎: 差不多 dùng được cho phỏng đoán và việc chưa xảy ra（明天差不多能来200人）."
+        ],
+        [
+          "1.3 A + 几乎一样 + adj ／ A + 差不多 + adj",
+          "gần như ngang nhau (so sánh mức độ)\n几乎 phải có 一样 ở giữa（几乎一样高）, còn 差不多 đứng thẳng trước tính từ（差不多高）."
+        ],
+        [
+          "2.1 S + 被／让／叫 + O + V + thành phần khác",
+          "bị / được … (câu bị động, dạng khẳng định)\nS là người hoặc vật CHỊU tác động, O là người gây ra tác động.\nSau động từ phải còn thành phần khác（了、走、完、坏……）; O sau 被 lược được, O sau 让／叫 thì không."
+        ],
+        [
+          "2.2 S + 没有／会／可能／刚…… + 被／让／叫 + O + V……",
+          "chưa bị …, sẽ bị …, vừa bị …\nPhó từ phủ định, động từ năng nguyện và từ chỉ thời gian đều đứng TRƯỚC 被.\nPhủ định dùng 没（有）và bỏ 了 ở cuối."
+        ],
+        [
+          "2.3 S + 被／让／叫 + O + V +……+ 吗？",
+          "… bị … phải không? (câu hỏi bị động)\nGiữ nguyên trật tự câu bị động rồi thêm 吗 ở cuối; hỏi bằng 是不是 thì 是不是 đặt trước 被."
+        ],
+        [
+          "3.1 S + 只有……，才 + ……",
+          "chỉ có … thì mới … (một chủ ngữ, 只有 đứng sau chủ ngữ)\nVế 只有 nêu điều kiện DUY NHẤT, vế 才 nêu kết quả; không được thiếu chữ 才."
+        ],
+        [
+          "3.2 只有……，S + 才 + ……",
+          "chỉ có … thì … mới … (một chủ ngữ, 只有 đứng đầu câu)\nĐưa 只有 lên đầu để nhấn mạnh điều kiện, chủ ngữ lùi xuống vế sau, ngay trước 才."
+        ],
+        [
+          "3.3 只有 + S1……，S2 + 才 + ……",
+          "chỉ khi (người này) … thì (người kia) mới …\nHai vế hai chủ ngữ khác nhau: S1 đứng sau 只有, S2 đứng trước 才; trật tự này cố định."
+        ],
+        [
+          "4.1 因为 + nguyên nhân，所以 + kết quả",
+          "vì … nên … (quan hệ nhân quả)\nCặp quan hệ từ chỉ nguyên nhân – kết quả; bỏ bớt một vế vẫn được nhưng khi học nên dùng đủ cặp."
+        ],
+        [
+          "4.2 虽然 + sự thật，但是 + ý ngược lại",
+          "tuy … nhưng … (quan hệ nhượng bộ)\n虽然 đứng được trước hoặc sau chủ ngữ, 但是 luôn mở đầu vế sau."
+        ],
+        [
+          "4.3 如果……（的话），（S +）就……",
+          "nếu … thì … (quan hệ giả thiết)\nCuối vế đầu có thể thêm 的话; chủ ngữ của vế sau đứng trước 就."
+        ],
+        [
+          "4.4 只要……，就……",
+          "chỉ cần … là … (điều kiện đủ)\nVế 只要 nêu MỘT điều kiện đủ, không khẳng định đó là cách duy nhất."
+        ],
+        [
+          "4.5 S + 不但……，而且…… ／ 不但 + S1……，而且 + S2……",
+          "không những … mà còn … (quan hệ tăng tiến)\nCùng chủ ngữ thì chủ ngữ đứng trước 不但; khác chủ ngữ thì 不但 đứng trước S1."
+        ],
+        [
+          "5. 只有……才…… VS 只要……就……",
+          "điều kiện DUY NHẤT ≠ điều kiện ĐỦ\n只有……才……: ngoài cách đó ra không còn cách nào（不戴眼镜就看不见）.\n只要……就……: chỉ là một trong nhiều cách đạt kết quả."
+        ]
+      ],
+      "examples": [
+        [
+          "我的照相机被谁拿走了？怎么找不到了？",
+          "Máy ảnh của tôi bị ai lấy mất rồi? Sao tìm không thấy nữa?"
+        ],
+        [
+          "别难过，再买一个吧。",
+          "Đừng buồn, mua cái khác đi."
+        ],
+        [
+          "公司东门外不就有一个大商场吗？",
+          "Ngoài cửa đông công ty chẳng phải có một trung tâm mua sắm lớn sao?"
+        ],
+        [
+          "我这个月信用卡里的钱已经花得差不多了。",
+          "Tiền trong thẻ tín dụng tháng này của tôi đã tiêu gần hết rồi."
+        ],
+        [
+          "你怎么突然关心起体育来了？",
+          "Sao bạn bỗng nhiên quan tâm tới thể thao vậy?"
+        ],
+        [
+          "我最近天天上网玩游戏，我的成绩差极了。",
+          "Dạo này ngày nào tôi cũng lên mạng chơi game, thành tích của tôi tệ cực kỳ."
+        ],
+        [
+          "那个拿着碗吃饭的人是你哥哥吗？",
+          "Người cầm bát ăn cơm kia là anh trai bạn à?"
+        ],
+        [
+          "只有你们的爸爸妈妈才能分出来哪个是哥哥，哪个是弟弟吧。",
+          "Chắc chỉ bố mẹ các bạn mới phân biệt được ai là anh, ai là em nhỉ?"
+        ],
+        [
+          "其实不同的问题有不同的解决办法。",
+          "Thật ra vấn đề khác nhau thì có cách giải quyết khác nhau."
+        ],
+        [
+          "有些问题看上去很难，但是做起来非常简单，所以得试着做做。",
+          "Có những vấn đề trông rất khó nhưng bắt tay vào làm lại rất đơn giản, nên phải thử làm xem."
+        ],
+        [
+          "所以只有真正做事情的时候，才能了解有多难。",
+          "Vì vậy chỉ khi thật sự bắt tay làm mới hiểu được khó đến mức nào."
+        ],
+        [
+          "不过，我们一定要相信：多么难的问题都会被解决的。",
+          "Nhưng chúng ta nhất định phải tin: vấn đề khó đến mấy rồi cũng sẽ được giải quyết."
+        ],
+        [
+          "他几乎等了五个小时。",
+          "Anh ấy đợi gần năm tiếng (chưa đủ năm tiếng)."
+        ],
+        [
+          "明天差不多能来200人。",
+          "Ngày mai chắc khoảng 200 người sẽ đến."
+        ],
+        [
+          "我和姐姐几乎一样高。",
+          "Tôi và chị gái cao gần như nhau."
+        ],
+        [
+          "我和姐姐差不多高。",
+          "Tôi và chị gái cao xấp xỉ nhau."
+        ],
+        [
+          "我的自行车被小刚骑走了。",
+          "Xe đạp của tôi bị Tiểu Cương đạp đi mất rồi."
+        ],
+        [
+          "我的词典刚被大卫借走了。",
+          "Từ điển của tôi vừa bị Đại Vệ mượn đi rồi."
+        ],
+        [
+          "车叫爸爸开走了吗？",
+          "Xe bị bố lái đi rồi à?"
+        ],
+        [
+          "你只有写完作业，才能看电视。",
+          "Con chỉ khi làm xong bài tập mới được xem tivi."
+        ],
+        [
+          "只有常常锻炼，身体才好。",
+          "Chỉ khi tập thể dục thường xuyên sức khỏe mới tốt."
+        ],
+        [
+          "只有妈妈做饭，他才爱吃。",
+          "Chỉ khi mẹ nấu cơm anh ấy mới thích ăn."
+        ],
+        [
+          "因为他天天跑步，所以身体很好。",
+          "Vì anh ấy ngày nào cũng chạy bộ nên sức khỏe rất tốt."
+        ],
+        [
+          "虽然外面很冷，但是房间里很热。",
+          "Tuy bên ngoài rất lạnh nhưng trong phòng rất nóng."
+        ],
+        [
+          "如果你不舒服，就去医院检查一下吧。",
+          "Nếu bạn không khỏe thì đi bệnh viện kiểm tra một chút đi."
+        ],
+        [
+          "只要我有时间，就一定跟你去旅游。",
+          "Chỉ cần tôi có thời gian là nhất định đi du lịch với bạn."
+        ],
+        [
+          "贵公司不但很有名，而且工作环境好。",
+          "Quý công ty không những nổi tiếng mà môi trường làm việc còn tốt."
+        ],
+        [
+          "我只有戴眼镜才看得见。",
+          "Tôi chỉ khi đeo kính mới nhìn thấy được."
+        ],
+        [
+          "这个问题已经被李老师解决了。",
+          "Vấn đề này đã được thầy Lý giải quyết rồi."
+        ],
+        [
+          "我和大卫的汉语水平差不多。",
+          "Trình độ tiếng Trung của tôi và Đại Vệ xấp xỉ nhau."
+        ],
+        [
+          "你一直往东走就到。",
+          "Bạn cứ đi thẳng về phía đông là tới."
+        ],
+        [
+          "她很关心学生。",
+          "Cô ấy rất quan tâm học sinh."
+        ],
+        [
+          "我试一下，看看有什么问题。",
+          "Tôi thử một chút, xem có vấn đề gì."
+        ],
+        [
+          "今天的天气多么好啊！",
+          "Thời tiết hôm nay đẹp biết bao!"
+        ]
+      ],
+      "drills": [
+        [
+          "课文1 (slide 39): 小丽 mở lời hỏi máy ảnh của mình đâu mất.",
+          "我的照相机被谁拿走了？怎么找不到了？"
+        ],
+        [
+          "课文1: đồng nghiệp bảo tìm lại xem, hỏi có phải không mang theo không.",
+          "你再找找。是不是没带来？"
+        ],
+        [
+          "课文1: 小丽 nói đã tìm rồi mà không thấy.",
+          "我找了，没找到啊。"
+        ],
+        [
+          "课文1: đồng nghiệp khuyên đừng buồn, mua cái mới, nhắc ngoài cửa đông công ty có trung tâm mua sắm lớn.",
+          "别难过，再买一个吧，公司东门外不就有一个大商场吗？"
+        ],
+        [
+          "课文1: 小丽 nói tháng này tiền trong thẻ tín dụng đã tiêu gần hết.",
+          "但是我这个月信用卡里的钱已经花得差不多了。"
+        ],
+        [
+          "课文2 (slide 44): 小明 hỏi sao bạn bỗng quan tâm tới thể thao.",
+          "你怎么突然关心起体育来了？"
+        ],
+        [
+          "课文2: cô bạn đáp bạn trai thích xem bóng đá, mình bị anh ấy ảnh hưởng.",
+          "我的男朋友喜欢看足球比赛，我被他影响的。"
+        ],
+        [
+          "课文2: 小明 nhận xét xem ra chỉ có tình yêu mới khiến người ta thay đổi.",
+          "看来只有爱，才能让人有变化。"
+        ],
+        [
+          "课文3 (slide 49): người bạn hỏi người cầm bát ăn cơm kia có phải anh trai không, trông giống quá.",
+          "那个拿着碗吃饭的人是你哥哥吗？他和你长得真像。"
+        ],
+        [
+          "课文3: 大卫 nói hai anh em thường bị người khác nhận nhầm.",
+          "我们经常被别人认错。"
+        ],
+        [
+          "课文3: 大卫 nói ngoài bố mẹ ra thì chính hai anh em cũng phân biệt được.",
+          "除了父母以外，还有我们自己也能啊。"
+        ],
+        [
+          "课文4 (slide 53): mở đầu — người trẻ gặp bài khó thường rất sốt ruột, không biết làm sao.",
+          "年轻人遇到难题，常常很着急，不知道怎么办。"
+        ],
+        [
+          "课文4: câu kết — phải tin rằng vấn đề khó đến mấy cũng sẽ được giải quyết.",
+          "不过，我们一定要相信：多么难的问题都会被解决的。"
+        ],
+        [
+          "Slide 17 (连线 rồi 造句): nối 问题 với 解决 rồi đặt câu chữ 被 theo câu mẫu in trên slide.",
+          "这个问题已经被解决了。"
+        ],
+        [
+          "Slide 54 (hoạt động nhóm): bạn hỏi mượn xe đạp, hãy từ chối bằng câu chữ 被 theo mẫu in trên slide.",
+          "我的自行车被弟弟骑走了。"
+        ],
+        [
+          "Slide 33 (hoạt động theo cặp): bàn xem ai trong lớp nên dự cuộc thi chạy, nói bằng 只有……才…… theo mẫu in trên slide.",
+          "只有马可参加，我们班才能得第一。"
+        ]
+      ],
+      "quiz": [
+        [
+          "几乎 và 差不多 khác nhau ở điểm nào?",
+          [
+            "几乎 nhấn “sát nhưng chưa tới”, 差不多 là “xấp xỉ, có thể hơn một chút”",
+            "Hai từ hoàn toàn giống nhau",
+            "几乎 chỉ dùng cho tương lai, 差不多 chỉ dùng cho quá khứ",
+            "差不多 luôn mang nghĩa phủ định"
+          ],
+          0,
+          "Slide 12: 几乎 = 接近但不到, 差不多 = 接近或超过一点儿."
+        ],
+        [
+          "Câu nào đúng khi nói “ngày mai khoảng 200 người sẽ đến”?",
+          [
+            "明天差不多能来200人。",
+            "明天几乎能来200人。",
+            "明天几乎一样来200人。",
+            "明天差不多一样来200人。"
+          ],
+          0,
+          "Slide 12 mục 2: chỉ 差不多 dùng được cho phỏng đoán và việc chưa xảy ra."
+        ],
+        [
+          "Trong câu chữ 被, phó từ phủ định 没有 đặt ở đâu?",
+          [
+            "Trước 被",
+            "Sau 被",
+            "Giữa 被 và tân ngữ",
+            "Cuối câu"
+          ],
+          0,
+          "Slide 14 mục 2: 我的照相机没有被他拿走."
+        ],
+        [
+          "Sau từ nào thì tân ngữ KHÔNG được lược bỏ?",
+          [
+            "让／叫",
+            "被",
+            "把",
+            "给"
+          ],
+          0,
+          "Slide 14: O sau 被 có thể lược（照相机被拿走了）, O sau 让／叫 thì không."
+        ],
+        [
+          "只有……才…… khác 只要……就…… ở chỗ nào?",
+          [
+            "只有…才… là điều kiện duy nhất, 只要…就… là một điều kiện đủ",
+            "Hai cặp hoàn toàn thay nhau được",
+            "只要…就… mới là điều kiện duy nhất",
+            "只有…才… chỉ dùng trong câu hỏi"
+          ],
+          0,
+          "Slide 27: 不戴眼镜就看不见 nên 戴眼镜 là điều kiện duy nhất."
+        ],
+        [
+          "Đổi “李老师已经把这个问题解决了。” sang câu chữ 被 là câu nào?",
+          [
+            "这个问题已经被李老师解决了。",
+            "李老师已经被这个问题解决了。",
+            "这个问题已经把李老师解决了。",
+            "李老师这个问题已经被解决了。"
+          ],
+          0,
+          "Slide 15 câu 1: tân ngữ của 把 lên đầu làm chủ ngữ, chủ ngữ cũ xuống sau 被."
+        ],
+        [
+          "Cặp quan hệ từ nào chỉ quan hệ tăng tiến?",
+          [
+            "不但……而且……",
+            "虽然……但是……",
+            "因为……所以……",
+            "如果……就……"
+          ],
+          0,
+          "Slide 24 mục 5: progressive relation."
+        ]
+      ],
+      "practice": {
+        "cloze": [
+          {
+            "title": "练一练 · Ghép ảnh với từ mới",
+            "description": "Bài ghép ảnh với từ ở slide 7. Nhìn ảnh rồi viết từ bằng chữ Hán.",
+            "items": [
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "信用卡"
+                ],
+                "信用卡 xìnyòngkǎ — thẻ tín dụng (ảnh A, đáp án câu 4 trên slide).",
+                "images/l2011/xin-yong-ka.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "碗"
+                ],
+                "碗 wǎn — cái bát (ảnh B, đáp án câu 6).",
+                "images/l2011/wan.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "成绩"
+                ],
+                "成绩 chéngjì — thành tích, điểm số (ảnh C, đáp án câu 2).",
+                "images/l2011/cheng-ji.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "照相机"
+                ],
+                "照相机 zhàoxiàngjī — máy ảnh (ảnh D, đáp án câu 3).",
+                "images/l2011/zhao-xiang-ji.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "难过"
+                ],
+                "难过 nánguò — buồn, khó chịu (ảnh E, đáp án câu 1).",
+                "images/l2011/nan-guo.png"
+              ],
+              [
+                "Ảnh này là từ nào? ____",
+                [
+                  "关心"
+                ],
+                "关心 guānxīn — quan tâm, chăm sóc (ảnh F, đáp án câu 5).",
+                "images/l2011/guan-xin.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Viết tên bốn hướng trên la bàn",
+            "description": "Bài điền hướng ở slide 8: trên la bàn của slide, bốn chỗ trống nằm ở trên, phải, trái và dưới.",
+            "items": [
+              [
+                "Chỗ trống ở ĐỈNH la bàn (N) điền chữ nào? ____",
+                [
+                  "北"
+                ],
+                "北 běi — phía bắc.",
+                "images/l2011/luo-ban.png"
+              ],
+              [
+                "Chỗ trống bên PHẢI la bàn (E) điền chữ nào? ____",
+                [
+                  "东"
+                ],
+                "东 dōng — phía đông, từ mới của bài.",
+                "images/l2011/luo-ban.png"
+              ],
+              [
+                "Chỗ trống bên TRÁI la bàn (W) điền chữ nào? ____",
+                [
+                  "西"
+                ],
+                "西 xī — phía tây.",
+                "images/l2011/luo-ban.png"
+              ],
+              [
+                "Chỗ trống ở ĐÁY la bàn (S) điền chữ nào? ____",
+                [
+                  "南"
+                ],
+                "南 nán — phía nam.",
+                "images/l2011/luo-ban.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn 几乎 hay 差不多",
+            "description": "Bài chọn từ ở slide 13. Hai câu trên slide chấp nhận cả hai từ.",
+            "items": [
+              [
+                "他和哥哥长得____，但是性格很不一样。",
+                [
+                  "差不多"
+                ],
+                "差不多 + adj: hai người trông na ná nhau. 几乎 phải có 一样 ở giữa."
+              ],
+              [
+                "我和大卫的汉语水平____。",
+                [
+                  "差不多"
+                ],
+                "Nói hai trình độ xấp xỉ nhau thì dùng 差不多 làm vị ngữ."
+              ],
+              [
+                "张老师把题讲得很清楚，我____都明白了。",
+                [
+                  "差不多",
+                  "几乎"
+                ],
+                "Slide ghi đáp án là 差不多／几乎 — cả hai đều được."
+              ],
+              [
+                "汉语作业我明天____能完成。",
+                [
+                  "差不多"
+                ],
+                "Việc chưa xảy ra (明天) chỉ dùng được 差不多."
+              ],
+              [
+                "王方和妈妈____漂亮。",
+                [
+                  "差不多"
+                ],
+                "差不多 + adj khi so sánh mức độ; muốn dùng 几乎 thì phải nói 几乎一样漂亮."
+              ],
+              [
+                "我____喝了五杯咖啡了。",
+                [
+                  "几乎",
+                  "差不多"
+                ],
+                "Slide ghi đáp án là 几乎／差不多 — cả hai đều được."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Viết lại câu chữ 把 thành câu chữ 被",
+            "description": "Bài 改写 ở slide 15-16. Chữ trong ngoặc là từ bắt buộc dùng; viết cả câu.",
+            "items": [
+              [
+                "李老师已经把这个问题解决了。（被）\n____",
+                [
+                  "这个问题已经被李老师解决了。"
+                ],
+                "Tân ngữ của 把 lên đầu làm chủ ngữ, chủ ngữ cũ xuống sau 被."
+              ],
+              [
+                "爸爸把车开走了吗？（叫）\n____",
+                [
+                  "车叫爸爸开走了吗？"
+                ],
+                "Câu hỏi giữ nguyên 吗 ở cuối; 叫 không được lược tân ngữ 爸爸."
+              ],
+              [
+                "我把这一百块花完了。（让）\n____",
+                [
+                  "这一百块让我花完了。"
+                ],
+                "这一百块 làm chủ ngữ, 我 là người thực hiện đứng sau 让."
+              ],
+              [
+                "你是不是把我的手机玩坏了？（被）\n____",
+                [
+                  "我的手机是不是被你玩坏了？"
+                ],
+                "是不是 đặt TRƯỚC 被, không chen vào sau."
+              ],
+              [
+                "儿子把电脑用坏了，我买了新的给他。（叫）\n____",
+                [
+                  "电脑叫儿子用坏了，我买了新的给他。"
+                ],
+                "Chỉ đổi vế đầu, vế sau giữ nguyên như trên slide."
+              ],
+              [
+                "妈妈把我的旧衣服送人了。（让）\n____",
+                [
+                  "我的旧衣服让妈妈送人了。"
+                ],
+                "我的旧衣服 lên đầu, 妈妈 đứng sau 让."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành hội thoại bằng câu chữ 被",
+            "description": "Bài ở slide 18-19. Trong ngoặc là động từ bắt buộc và người thực hiện theo đáp án in trên slide.",
+            "items": [
+              [
+                "A：你的自行车呢？\nB：____。（骑走；小刚）",
+                [
+                  "我的自行车被小刚骑走了"
+                ],
+                "Đáp án slide: 我的自行车被小刚骑走了。"
+              ],
+              [
+                "A：你怎么没带照相机？\nB：____。（用坏；儿子）",
+                [
+                  "我的照相机让儿子用坏了"
+                ],
+                "Đáp án slide: 我的照相机让儿子用坏了。 Sau 让 bắt buộc có tân ngữ 儿子."
+              ],
+              [
+                "A：我刚买的咖啡呢？\nB：____。（喝完；我）",
+                [
+                  "你买的咖啡叫我喝完了"
+                ],
+                "Đáp án slide: 你买的咖啡叫我喝完了。"
+              ],
+              [
+                "A：怎么没菜了？\nB：____。（吃完；大家）",
+                [
+                  "你来得太晚了，菜都让大家吃完了",
+                  "菜都让大家吃完了"
+                ],
+                "Đáp án slide: 你来得太晚了，菜都让大家吃完了。 Viết gọn phần sau cũng được chấm đúng."
+              ],
+              [
+                "A：你怎么喜欢听音乐会了？\nB：____。（影响；小丽）",
+                [
+                  "小丽喜欢听，我被她影响了",
+                  "我被小丽影响了"
+                ],
+                "Đáp án slide: 小丽喜欢听，我被她影响了。"
+              ],
+              [
+                "A：我可以向你借一下汉语词典吗？\nB：____。（借走；大卫）",
+                [
+                  "我的词典刚被大卫借走了",
+                  "我的词典被大卫借走了"
+                ],
+                "Đáp án slide: 我的词典刚被大卫借走了。 刚 đứng trước 被."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Hoàn thành hội thoại với 只有……才……",
+            "description": "Bài 完成对话 ở slide 21-22, đủ bảy câu.",
+            "items": [
+              [
+                "A：你怎么学得这么认真？\nB：只有学得好，____。",
+                [
+                  "才能考得好"
+                ],
+                "Vế sau phải có 才: 只有学得好，才能考得好。"
+              ],
+              [
+                "A：最近你怎么吃得越来越少？\nB：我胖了，以前的衣服都不能穿了。____，穿衣服才漂亮。",
+                [
+                  "只有瘦的人"
+                ],
+                "Vế trước thiếu 只有: 只有瘦的人，穿衣服才漂亮。"
+              ],
+              [
+                "A：你怎么又出去锻炼啊？\nB：只有常常锻炼，____。",
+                [
+                  "身体才好"
+                ],
+                "Hai chủ ngữ khác nhau nên 身体 đứng trước 才."
+              ],
+              [
+                "A：只有去试了，____。\nB：好，我听你的，我去试试。",
+                [
+                  "才知道自己能不能做"
+                ],
+                "Đáp án slide: 只有去试了，才知道自己能不能做。"
+              ],
+              [
+                "A：妈妈，我想玩儿一会儿游戏，可以吗？\nB：____，才能玩儿游戏。",
+                [
+                  "只有做完作业"
+                ],
+                "Đáp án slide: 只有做完作业，才能玩儿游戏。"
+              ],
+              [
+                "A：我太难过了，____，才能让我开心一点儿。\nB：走！我请你去饭馆儿吃饭。",
+                [
+                  "只有吃",
+                  "只有吃饭"
+                ],
+                "Slide in đáp án là 只有吃 (câu trả lời của B là mời đi ăn); viết 只有吃饭 cũng được chấp nhận."
+              ],
+              [
+                "A：小丽，小刚说他不去公园，只有你去，____。\nB：好，我吃完饭就去。",
+                [
+                  "他才去"
+                ],
+                "Hai chủ ngữ: 只有你去，他才去."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn cặp quan hệ từ",
+            "description": "Bài 选词填空 ở slide 25-26 với sáu cặp A-F: 因为……所以……, 虽然……但是……, 如果……就……, 只要……就……, 只有……才……, 不但……而且…….",
+            "items": [
+              [
+                "____他每天都去公园跑步，____他的身体很健康。",
+                [
+                  [
+                    "因为"
+                  ],
+                  [
+                    "所以"
+                  ]
+                ],
+                "A. Quan hệ nhân quả."
+              ],
+              [
+                "____你一直找不到学习的好方法，你____很难提高自己的成绩。",
+                [
+                  [
+                    "如果"
+                  ],
+                  [
+                    "就"
+                  ]
+                ],
+                "C. Quan hệ giả thiết."
+              ],
+              [
+                "____中文作业有点儿多，____同学们都完成了。",
+                [
+                  [
+                    "虽然"
+                  ],
+                  [
+                    "但是"
+                  ]
+                ],
+                "B. Quan hệ nhượng bộ."
+              ],
+              [
+                "____真正做事情的时候，____能了解有多难。",
+                [
+                  [
+                    "只有"
+                  ],
+                  [
+                    "才"
+                  ]
+                ],
+                "E. Điều kiện duy nhất."
+              ],
+              [
+                "____我有时间，____一定跟你去北京旅游。",
+                [
+                  [
+                    "只要"
+                  ],
+                  [
+                    "就"
+                  ]
+                ],
+                "D. Điều kiện đủ."
+              ],
+              [
+                "他____把房间打扫了，____还打扫得特别干净。",
+                [
+                  [
+                    "不但"
+                  ],
+                  [
+                    "而且"
+                  ]
+                ],
+                "F. Quan hệ tăng tiến."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn 只有……才…… hay 只要……就……",
+            "description": "Bài ở slide 28. Phân biệt điều kiện duy nhất với điều kiện đủ.",
+            "items": [
+              [
+                "____明天不下雨，我们____出去玩儿。",
+                [
+                  [
+                    "只要"
+                  ],
+                  [
+                    "就"
+                  ]
+                ],
+                "Trời không mưa chỉ là một điều kiện đủ để đi chơi."
+              ],
+              [
+                "从A城去B城没有火车和飞机，____坐汽车____能到。",
+                [
+                  [
+                    "只有"
+                  ],
+                  [
+                    "才"
+                  ]
+                ],
+                "Không còn phương tiện nào khác nên là điều kiện duy nhất."
+              ],
+              [
+                "____你去，儿子____去，我们其他人都不行。",
+                [
+                  [
+                    "只有"
+                  ],
+                  [
+                    "才"
+                  ]
+                ],
+                "Chỉ mình bạn đi thì con trai mới đi — điều kiện duy nhất, hai chủ ngữ."
+              ],
+              [
+                "____你喜欢，我____送给你。",
+                [
+                  [
+                    "只要"
+                  ],
+                  [
+                    "就"
+                  ]
+                ],
+                "Chỉ cần bạn thích là tặng — điều kiện đủ."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nhìn tranh hoàn thành hội thoại",
+            "description": "Bài 看图说话 ở slide 29-32, dùng từ mới và điểm ngữ pháp vừa học.",
+            "items": [
+              [
+                "A：把你的手机借给我，我玩儿会儿游戏。\nB：我的手机____。（被）\nA：考试以前不能玩儿了吧？\nB：是啊。她说只有考得好，____。",
+                [
+                  [
+                    "被妈妈拿走了"
+                  ],
+                  [
+                    "才给我手机"
+                  ]
+                ],
+                "Đáp án slide 29: 被妈妈拿走了／才给我手机.",
+                "images/l2011/dien-thoai-bi-me-lay.png"
+              ],
+              [
+                "A：妈妈，我那件白色的衣服呢？\nB：____。你今天要穿吗？（被）\nA：是啊，我要去参加晚会，____那件衣服才让我____。\nB：你穿那件红色的也很好看。",
+                [
+                  [
+                    "被我洗了"
+                  ],
+                  [
+                    "只有"
+                  ],
+                  [
+                    "看起来漂亮一点儿"
+                  ]
+                ],
+                "Đáp án slide 30: 被我洗了／只有／看起来漂亮一点儿.",
+                "images/l2011/phoi-quan-ao.png"
+              ],
+              [
+                "A：你的信用卡呢？\nB：____孩子拿走了。\nA：孩子拿走你的信用卡，你不担心啊？\nB：信用卡只有大卫拿着，我才____。",
+                [
+                  [
+                    "被"
+                  ],
+                  [
+                    "不放心"
+                  ]
+                ],
+                "Đáp án slide 31: 被／不放心.",
+                "images/l2011/cam-the-tin-dung.png"
+              ],
+              [
+                "A：快到春节了，你不想出去旅游吗？\nB：想啊，但是只有买到飞机票，____。\nA：现在飞机票很贵吧？\nB：对。便宜的飞机票都被大家____。",
+                [
+                  [
+                    "才能去旅游"
+                  ],
+                  [
+                    "买完了"
+                  ]
+                ],
+                "Đáp án slide 32: 才能去旅游／买完了.",
+                "images/l2011/dat-ve-online.png"
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền vào chỗ trống theo 课文1",
+            "description": "Bài 根据课文内容填空 ở slide 38.",
+            "items": [
+              [
+                "小丽的____被人拿走了，找不到了，她很____。同事让她去公司____外的大商场再买一个，但是小丽这个月____里已经没什么钱了。",
+                [
+                  [
+                    "照相机"
+                  ],
+                  [
+                    "难过"
+                  ],
+                  [
+                    "东门"
+                  ],
+                  [
+                    "信用卡"
+                  ]
+                ],
+                "Theo 课文1: 照相机／难过／东门／信用卡."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền vào chỗ trống theo 课文2",
+            "description": "Bài 根据课文内容填空 ở slide 43.",
+            "items": [
+              [
+                "我的男朋友喜欢看足球比赛，我被他____了。为了和他的____一样，我____看球赛，____起体育来了。____足球，我最近还天天上网玩游戏，____差极了。",
+                [
+                  [
+                    "影响"
+                  ],
+                  [
+                    "爱好"
+                  ],
+                  [
+                    "天天"
+                  ],
+                  [
+                    "关心"
+                  ],
+                  [
+                    "除了"
+                  ],
+                  [
+                    "成绩"
+                  ]
+                ],
+                "Theo 课文2: 影响／爱好／天天／关心／除了／成绩."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Điền vào chỗ trống theo 课文3",
+            "description": "Bài 根据课文内容填空 ở slide 48.",
+            "items": [
+              [
+                "那个____吃饭的人是大卫的哥哥，他们____很像，经常被别人____。____他们自己和爸爸妈妈____能____哪个是哥哥，哪个是弟弟。",
+                [
+                  [
+                    "拿着碗"
+                  ],
+                  [
+                    "长得"
+                  ],
+                  [
+                    "认错"
+                  ],
+                  [
+                    "只有"
+                  ],
+                  [
+                    "才"
+                  ],
+                  [
+                    "分出来"
+                  ]
+                ],
+                "Theo 课文3: 拿着碗／长得／认错／只有／才／分出来."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Trả lời câu hỏi theo 课文4",
+            "description": "Hai câu 请回答 ở slide 52, trả lời bằng chính câu trong bài đọc.",
+            "items": [
+              [
+                "年轻人遇到难题经常会怎么样？____",
+                [
+                  "常常很着急，不知道怎么办",
+                  "很着急，不知道怎么办"
+                ],
+                "Câu mở đầu 课文4."
+              ],
+              [
+                "我们在解决问题时要相信什么？____",
+                [
+                  "多么难的问题都会被解决的",
+                  "多么难的问题都会被解决"
+                ],
+                "Câu kết 课文4."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Ghép chữ thành từ mới",
+            "description": "Bài ghép chữ ở slide 56.",
+            "items": [
+              [
+                "碗 —— 筷子 → ____",
+                [
+                  "碗筷"
+                ],
+                "碗筷 wǎnkuài — bát đũa."
+              ],
+              [
+                "房间 —— 信用卡 → ____",
+                [
+                  "房卡"
+                ],
+                "房卡 fángkǎ — thẻ mở cửa phòng."
+              ],
+              [
+                "东 —— 北方 → ____",
+                [
+                  "东北"
+                ],
+                "东北 dōngběi — đông bắc."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn từ điền vào chỗ trống (1)",
+            "description": "Bài 选择合适的词语 ở slide 57-58, câu 1-8.",
+            "items": [
+              [
+                "A：你送给我几个漂亮的____吧。\nB：可以，你想要哪个？",
+                [
+                  "碗"
+                ],
+                "碗 là danh từ đếm được bằng 个."
+              ],
+              [
+                "____看球赛，才能让他变得高兴。",
+                [
+                  "只有"
+                ],
+                "Có 才 ở vế sau nên vế trước là 只有."
+              ],
+              [
+                "A：我的电脑好像坏了。\nB：我____一下，看看有什么问题。",
+                [
+                  "试"
+                ],
+                "试一下 — thử một chút."
+              ],
+              [
+                "A：请问，去超市怎么走？\nB：你一直往____走就到。",
+                [
+                  "东"
+                ],
+                "往 + hướng + 走."
+              ],
+              [
+                "你每个月花多少钱？你有几张____？",
+                [
+                  "信用卡"
+                ],
+                "Lượng từ 张 đi với thẻ."
+              ],
+              [
+                "A：这个地方真漂亮，你带____了吗？\nB：带了，我给你照相吧。",
+                [
+                  "照相机"
+                ],
+                "Câu sau nói 照相 nên chỗ trống là 照相机."
+              ],
+              [
+                "A：别____了，手机坏了就再买一个吧。\nB：可是我没有钱了。",
+                [
+                  "难过"
+                ],
+                "别难过 — đừng buồn."
+              ],
+              [
+                "A：我什么时候能知道这次考试的____？\nB：一个月以后。",
+                [
+                  "成绩"
+                ],
+                "考试的成绩 — điểm thi."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Chọn từ điền vào chỗ trống (2)",
+            "description": "Bài 选择合适的词语 ở slide 59, câu 9-12.",
+            "items": [
+              [
+                "A：今天的天气____好啊！\nB：是啊，别看书了，我们出去走走吧。",
+                [
+                  "多么"
+                ],
+                "多么 + adj + 啊 — cảm thán."
+              ],
+              [
+                "A：谁是姐姐，谁是妹妹，你能____出来吗？\nB：个子高一点儿的是姐姐。",
+                [
+                  "分"
+                ],
+                "分出来 — phân biệt ra."
+              ],
+              [
+                "A：李老师就像妈妈一样。\nB：是的，她很____学生。",
+                [
+                  "关心"
+                ],
+                "关心 + người."
+              ],
+              [
+                "A：请你帮我____一下这个问题。\nB：好的，等我一下。",
+                [
+                  "解决"
+                ],
+                "解决问题 — giải quyết vấn đề."
+              ]
+            ]
+          },
+          {
+            "title": "练一练 · Nghe 课文 rồi chọn đáp án",
+            "description": "Sáu câu trắc nghiệm ở slide 35, 40 và 45. Bản ghi âm nằm ở phần bài nghe cuối trang.",
+            "items": [
+              [
+                "课文1：女的的照相机被谁拿走了？",
+                [
+                  "同事",
+                  "不知道",
+                  "小刚"
+                ],
+                1,
+                "Trong 课文1 không ai nói ai đã lấy, 小丽 chỉ nói tìm không thấy."
+              ],
+              [
+                "课文1：男的让女的怎么做？",
+                [
+                  "办张信用卡",
+                  "再买一个",
+                  "去借一个"
+                ],
+                1,
+                "Đồng nghiệp nói “别难过，再买一个吧”."
+              ],
+              [
+                "课文2：谁喜欢看足球比赛？",
+                [
+                  "男的",
+                  "女的的男朋友",
+                  "不知道"
+                ],
+                1,
+                "Cô bạn nói “我的男朋友喜欢看足球比赛”."
+              ],
+              [
+                "课文2：女的最近的学习成绩怎么样？",
+                [
+                  "差极了",
+                  "好极了",
+                  "还不错"
+                ],
+                0,
+                "Cô ấy nói “我的成绩差极了”."
+              ],
+              [
+                "课文3：正在吃饭的人是谁？",
+                [
+                  "男的的哥哥",
+                  "男的的弟弟",
+                  "男的的朋友"
+                ],
+                0,
+                "Người bạn hỏi “那个拿着碗吃饭的人是你哥哥吗？”."
+              ],
+              [
+                "课文3：谁不能分清楚男的和他哥哥？",
+                [
+                  "他们自己",
+                  "朋友",
+                  "他们父母"
+                ],
+                1,
+                "大卫 nói chỉ bố mẹ và chính hai anh em phân biệt được, người ngoài thì hay nhận nhầm."
+              ]
+            ]
+          }
+        ],
+        "orders": [
+          {
+            "title": "练一练 · 连词成句 với 只有……才……",
+            "description": "Bài 连词成句 ở slide 23. Thẻ giữ nguyên từng từ rời như trên slide.",
+            "items": [
+              [
+                [
+                  "工作",
+                  "只有",
+                  "才",
+                  "努力",
+                  "能",
+                  "好",
+                  "做"
+                ],
+                "只有努力才能做好工作。"
+              ],
+              [
+                [
+                  "每天",
+                  "只有",
+                  "你",
+                  "练习",
+                  "才能",
+                  "汉语",
+                  "学好"
+                ],
+                "只有你每天练习，才能学好汉语。"
+              ],
+              [
+                [
+                  "吃",
+                  "只有",
+                  "药",
+                  "了",
+                  "这种",
+                  "你",
+                  "病",
+                  "才能",
+                  "好",
+                  "的"
+                ],
+                "只有吃了这种药，你的病才能好。"
+              ]
+            ]
+          }
+        ]
+      }
     }
   ],
   "finalQuestions": [

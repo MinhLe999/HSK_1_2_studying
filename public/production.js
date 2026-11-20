@@ -1871,5 +1871,39 @@ window.HSK_PRODUCTION = {
       "required": "下来",
       "sample": "只要她爸爸学小鸟叫，她马上就安静下来了。"
     }
-  ]
+  ],
+    "l2011": [
+      {
+        "kind": "sentence-vocab",
+        "topic": "mất máy ảnh ở công ty",
+        "structure": "S + 被 + O + V + 了",
+        "prompt": "Dùng 照相机 và câu chữ 被 nói máy ảnh của bạn bị đồng nghiệp lấy đi mất rồi.",
+        "required": "照相机",
+        "sample": "我的照相机被同事拿走了。"
+      },
+      {
+        "kind": "sentence-pattern",
+        "topic": "điều kiện để hiểu một việc khó",
+        "structure": "只有……才……",
+        "prompt": "Dùng 只有……才…… nói chỉ khi thật sự bắt tay làm mới hiểu được khó đến mức nào.",
+        "required": "只有",
+        "sample": "只有真正做事情的时候，才能了解有多难。"
+      },
+      {
+        "kind": "question-from-answer",
+        "topic": "hỏi về điểm thi",
+        "structure": "câu hỏi với 怎么样",
+        "prompt": "Câu trả lời là 我这次考试的成绩差极了。 Hãy đặt một câu hỏi phù hợp.",
+        "required": "成绩",
+        "sample": "你这次考试的成绩怎么样？"
+      },
+      {
+        "kind": "answer-from-question",
+        "topic": "trả lời về tiền trong thẻ tín dụng",
+        "structure": "差不多 + V",
+        "prompt": "Có người hỏi 这个月你还有钱吗？ Hãy trả lời bằng một câu có 差不多.",
+        "required": "差不多",
+        "sample": "这个月信用卡里的钱已经花得差不多了。"
+      }
+    ]
 };

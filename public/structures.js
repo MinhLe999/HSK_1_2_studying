@@ -5664,5 +5664,251 @@ window.HSK_STRUCTURES = {
         ]
       }
     ]
+  },
+  "l2011": {
+    "date": "20/11/2026",
+    "topic": "Câu chữ 被, 只有……才…… và các cặp quan hệ từ",
+    "items": [
+      {
+        "id": "l2011-s1",
+        "formula": "1.1 几乎 + V／adj",
+        "sense": "gần như, suýt (tiến sát nhưng CHƯA tới)",
+        "usage": "几乎 là phó từ, đặt ngay trước động từ hoặc tính từ\nđiểm nhấn là \"sát mức đó nhưng chưa đạt tới\", nên không dùng cho việc chưa xảy ra\nhay đi với 都 để nhấn \"gần như toàn bộ\".",
+        "examples": [
+          "他几乎等了五个小时。",
+          "张老师把题讲得很清楚，我几乎都明白了。",
+          "我几乎喝了五杯咖啡了。"
+        ],
+        "meanings": [
+          "Anh ấy đợi gần năm tiếng (chưa đủ năm tiếng).",
+          "Thầy Trương giảng bài rất rõ, tôi gần như hiểu hết.",
+          "Tôi uống gần năm cốc cà phê rồi."
+        ]
+      },
+      {
+        "id": "l2011-s2",
+        "formula": "1.2 差不多 + V／adj",
+        "sense": "gần, xấp xỉ (sát mức đó hoặc hơn một chút)",
+        "usage": "差不多 không khẳng định là thiếu hay đủ, chỉ nói xấp xỉ, nên có thể hơn một chút\nkhác 几乎 ở chỗ 差不多 dùng được cho phỏng đoán và việc chưa xảy ra（明天、下个月……）\ncũng làm tính từ với nghĩa \"na ná nhau\".",
+        "examples": [
+          "他差不多等了五个小时。",
+          "明天差不多能来200人。",
+          "汉语作业我明天差不多能完成。"
+        ],
+        "meanings": [
+          "Anh ấy đợi khoảng năm tiếng (xấp xỉ, có thể hơn).",
+          "Ngày mai chắc khoảng 200 người sẽ đến.",
+          "Bài tập tiếng Trung chắc mai tôi làm xong."
+        ]
+      },
+      {
+        "id": "l2011-s3",
+        "formula": "1.3 A + 几乎一样 + adj ／ A + 差不多 + adj",
+        "sense": "gần như ngang nhau (so sánh mức độ)",
+        "usage": "Khi so sánh hai bên: 几乎 phải có 一样 ở giữa（几乎一样高）, còn 差不多 đứng thẳng trước tính từ（差不多高）\ndạng 差不多 nghe tự nhiên hơn trong khẩu ngữ.",
+        "examples": [
+          "我和姐姐几乎一样高。",
+          "我和姐姐差不多高。",
+          "他和哥哥长得差不多，但是性格很不一样。"
+        ],
+        "meanings": [
+          "Tôi và chị gái cao gần như nhau.",
+          "Tôi và chị gái cao xấp xỉ nhau.",
+          "Anh ấy và anh trai trông na ná nhau, nhưng tính cách rất khác."
+        ]
+      },
+      {
+        "id": "l2011-s4",
+        "formula": "2.1 S + 被／让／叫 + O + V + thành phần khác",
+        "sense": "bị / được … (câu bị động, dạng khẳng định)",
+        "usage": "S là người hoặc vật CHỊU tác động, O là người gây ra tác động\nsau động từ phải còn thành phần khác（了、走、完、坏……）, không để động từ đứng trơ\nO sau 被 có thể lược bỏ（照相机被拿走了）, nhưng O sau 让／叫 thì không được lược.",
+        "examples": [
+          "我的照相机被（他）拿走了。",
+          "这个问题已经被李老师解决了。",
+          "我的自行车被小刚骑走了。"
+        ],
+        "meanings": [
+          "Máy ảnh của tôi bị (anh ấy) lấy đi mất rồi.",
+          "Vấn đề này đã được thầy Lý giải quyết.",
+          "Xe đạp của tôi bị Tiểu Cương đạp đi mất rồi."
+        ]
+      },
+      {
+        "id": "l2011-s5",
+        "formula": "2.2 S + 没有／会／可能／刚…… + 被／让／叫 + O + V……",
+        "sense": "chưa bị …, sẽ bị …, vừa bị …",
+        "usage": "Phó từ phủ định, động từ năng nguyện và từ chỉ thời gian đều đứng TRƯỚC 被, không được chen vào sau nó\nphủ định dùng 没（有）, bỏ 了 ở cuối.",
+        "examples": [
+          "我的照相机没有被他拿走。",
+          "多么难的问题都会被解决的。",
+          "我的词典刚被大卫借走了。"
+        ],
+        "meanings": [
+          "Máy ảnh của tôi không bị anh ấy lấy đi.",
+          "Khó đến mấy thì vấn đề cũng sẽ được giải quyết.",
+          "Từ điển của tôi vừa bị Đại Vệ mượn đi rồi."
+        ]
+      },
+      {
+        "id": "l2011-s6",
+        "formula": "2.3 S + 被／让／叫 + O + V +……+ 吗？",
+        "sense": "… bị … phải không? (câu hỏi bị động)",
+        "usage": "Giữ nguyên trật tự câu bị động rồi thêm 吗 ở cuối\ncũng hỏi được bằng 是不是, và 是不是 đặt trước 被.",
+        "examples": [
+          "我的照相机被他拿走了吗？",
+          "车叫爸爸开走了吗？",
+          "我的手机是不是被你玩坏了？"
+        ],
+        "meanings": [
+          "Máy ảnh của tôi bị anh ấy lấy đi rồi à?",
+          "Xe bị bố lái đi rồi à?",
+          "Điện thoại của tôi có phải bị cậu nghịch hỏng không?"
+        ]
+      },
+      {
+        "id": "l2011-s7",
+        "formula": "3.1 S + 只有……，才 + ……",
+        "sense": "chỉ có … thì mới … (một chủ ngữ, 只有 đứng sau chủ ngữ)",
+        "usage": "Vế 只有 nêu điều kiện DUY NHẤT, vế 才 nêu kết quả\nkhi cả câu chỉ có một chủ ngữ thì chủ ngữ đặt trước 只有\nkhông thiếu được chữ 才.",
+        "examples": [
+          "你只有写完作业，才能看电视。",
+          "我只有戴眼镜才看得见。",
+          "我只有早点儿出门，才能坐上那趟车。"
+        ],
+        "meanings": [
+          "Con chỉ khi làm xong bài tập mới được xem tivi.",
+          "Tôi chỉ khi đeo kính mới nhìn thấy.",
+          "Tôi chỉ khi ra khỏi nhà sớm hơn mới bắt kịp chuyến xe đó."
+        ]
+      },
+      {
+        "id": "l2011-s8",
+        "formula": "3.2 只有……，S + 才 + ……",
+        "sense": "chỉ có … thì … mới … (một chủ ngữ, 只有 đứng đầu câu)",
+        "usage": "Vẫn là một chủ ngữ nhưng đưa 只有 lên đầu câu để nhấn mạnh điều kiện, chủ ngữ lùi xuống vế sau, ngay trước 才.",
+        "examples": [
+          "只有写完作业，你才能看电视。",
+          "只有常常锻炼，身体才好。",
+          "只有每天练习，你才能学好汉语。"
+        ],
+        "meanings": [
+          "Chỉ khi làm xong bài tập con mới được xem tivi.",
+          "Chỉ khi tập thể dục thường xuyên sức khỏe mới tốt.",
+          "Chỉ khi luyện tập mỗi ngày bạn mới học giỏi tiếng Trung."
+        ]
+      },
+      {
+        "id": "l2011-s9",
+        "formula": "3.3 只有 + S1……，S2 + 才 + ……",
+        "sense": "chỉ khi (người này) … thì (người kia) mới …",
+        "usage": "Khi hai vế có hai chủ ngữ khác nhau thì S1 đứng sau 只有, S2 đứng trước 才\ntrật tự này cố định, không đảo được.",
+        "examples": [
+          "只有妈妈做饭，他才爱吃。",
+          "只有你去，儿子才去。",
+          "信用卡只有大卫拿着，我才不放心。"
+        ],
+        "meanings": [
+          "Chỉ khi mẹ nấu cơm anh ấy mới thích ăn.",
+          "Chỉ khi chị đi thì con trai mới đi.",
+          "Thẻ tín dụng chỉ khi Đại Vệ cầm tôi mới không yên tâm."
+        ]
+      },
+      {
+        "id": "l2011-s10",
+        "formula": "4.1 因为 + nguyên nhân，所以 + kết quả",
+        "sense": "vì … nên … (quan hệ nhân quả)",
+        "usage": "Cặp quan hệ từ chỉ nguyên nhân – kết quả\ncó thể bỏ bớt một trong hai từ, nhưng khi học thì dùng đủ cặp cho rõ.",
+        "examples": [
+          "因为他天天跑步，所以身体很好。",
+          "因为他每天都去公园跑步，所以他的身体很健康。",
+          "因为信用卡里没钱了，所以她没再买照相机。"
+        ],
+        "meanings": [
+          "Vì anh ấy ngày nào cũng chạy bộ nên sức khỏe rất tốt.",
+          "Vì anh ấy ngày nào cũng ra công viên chạy bộ nên sức khỏe rất khỏe mạnh.",
+          "Vì trong thẻ tín dụng hết tiền nên cô ấy không mua máy ảnh nữa."
+        ]
+      },
+      {
+        "id": "l2011-s11",
+        "formula": "4.2 虽然 + sự thật，但是 + ý ngược lại",
+        "sense": "tuy … nhưng … (quan hệ nhượng bộ)",
+        "usage": "Vế 虽然 nêu một sự thật, vế 但是 nêu điều ngược với dự đoán\n虽然 đứng được trước hoặc sau chủ ngữ, 但是 luôn mở đầu vế sau.",
+        "examples": [
+          "虽然外面很冷，但是房间里很热。",
+          "虽然中文作业有点儿多，但是同学们都完成了。",
+          "虽然这个问题看上去很难，但是解决起来很简单。"
+        ],
+        "meanings": [
+          "Tuy bên ngoài rất lạnh nhưng trong phòng rất nóng.",
+          "Tuy bài tập tiếng Trung hơi nhiều nhưng các bạn đều làm xong.",
+          "Tuy vấn đề này trông rất khó nhưng giải quyết lại rất đơn giản."
+        ]
+      },
+      {
+        "id": "l2011-s12",
+        "formula": "4.3 如果……（的话），（S +）就……",
+        "sense": "nếu … thì … (quan hệ giả thiết)",
+        "usage": "Vế 如果 nêu giả thiết, vế 就 nêu kết quả của giả thiết đó\ncuối vế đầu có thể thêm 的话\nchủ ngữ của vế sau đứng trước 就.",
+        "examples": [
+          "如果你不舒服，就去医院检查一下吧。",
+          "如果你一直找不到学习的好方法，你就很难提高自己的成绩。",
+          "如果你喜欢这个碗，我就送给你。"
+        ],
+        "meanings": [
+          "Nếu bạn không khỏe thì đi bệnh viện kiểm tra một chút đi.",
+          "Nếu bạn cứ không tìm được cách học tốt thì rất khó nâng cao thành tích.",
+          "Nếu bạn thích cái bát này thì tôi tặng bạn."
+        ]
+      },
+      {
+        "id": "l2011-s13",
+        "formula": "4.4 只要……，就……",
+        "sense": "chỉ cần … là … (điều kiện đủ)",
+        "usage": "Vế 只要 nêu một điều kiện ĐỦ (có thể còn cách khác), vế 就 nêu kết quả\nkhác 只有……才…… ở chỗ không khẳng định đó là con đường duy nhất.",
+        "examples": [
+          "只要我有时间，就一定跟你去旅游。",
+          "只要明天不下雨，我们就出去玩儿。",
+          "只要你喜欢，我就送给你。"
+        ],
+        "meanings": [
+          "Chỉ cần tôi có thời gian là nhất định đi du lịch với bạn.",
+          "Chỉ cần mai không mưa là chúng ta đi chơi.",
+          "Chỉ cần bạn thích là tôi tặng bạn."
+        ]
+      },
+      {
+        "id": "l2011-s14",
+        "formula": "4.5 S + 不但……，而且…… ／ 不但 + S1……，而且 + S2……",
+        "sense": "không những … mà còn … (quan hệ tăng tiến)",
+        "usage": "Vế sau nặng hơn vế trước\nnếu hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但, nếu hai chủ ngữ khác nhau thì 不但 đứng trước S1\nvế 而且 hay thêm 还、也.",
+        "examples": [
+          "贵公司不但很有名，而且工作环境好。",
+          "他不但把房间打扫了，而且还打扫得特别干净。",
+          "这个照相机不但很漂亮，而且不太贵。"
+        ],
+        "meanings": [
+          "Quý công ty không những nổi tiếng mà môi trường làm việc còn tốt.",
+          "Anh ấy không những dọn phòng mà còn dọn rất sạch.",
+          "Cái máy ảnh này không những đẹp mà còn không đắt lắm."
+        ]
+      },
+      {
+        "id": "l2011-s15",
+        "formula": "5. 只有……才…… VS 只要……就……",
+        "sense": "điều kiện DUY NHẤT (只有…才) ≠ điều kiện ĐỦ (只要…就)",
+        "usage": "只有……才……: ngoài điều kiện đó ra thì không còn cách nào khác（不戴眼镜就看不见）\n只要……就……: chỉ là một trong nhiều cách đạt kết quả（有钱、有时间、你想去 đều đi du lịch được）\nchọn sai cặp là đổi hẳn nghĩa câu.",
+        "examples": [
+          "我只有戴眼镜才看得见。",
+          "只要有时间，我们就去旅游。",
+          "只要你想去，我们就去旅游。"
+        ],
+        "meanings": [
+          "Tôi chỉ khi đeo kính mới nhìn thấy được.",
+          "Chỉ cần có thời gian là chúng tôi đi du lịch.",
+          "Chỉ cần bạn muốn đi là chúng tôi đi du lịch."
+        ]
+      }
+    ]
   }
 };

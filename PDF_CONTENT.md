@@ -1504,3 +1504,75 @@ Các tệp còn lại (`sound1`-`sound5`, `sound7`-`sound9`) đều dưới 2,1 
 33 ảnh của bài ghép ảnh–từ (slide 6-7), bài gọi tên màu (slide 8), bài nhìn tranh đặt câu với 经过／过 (slide 10), bài nhìn tranh với 出来／起来／下来 (slide 21-25), bài nhìn tranh hoàn thành hội thoại (slide 31-34) và tranh minh họa 课文1、课文3 (slide 39, 49) đã tải từ `data/imgNN.png|jpg` của bộ slide, thu nhỏ còn tối đa 360px và lưu vào `public/images/l1811/`. Ba ô màu đen, xanh lá, xanh lam của slide 8 là hình vẽ SVG trong slide nên được dựng lại thành ảnh đặc theo đúng mã màu `#000000`, `#6fba2b`, `#01a6dd`.
 
 Hai lượng từ mới của bài (张、位) đã có sẵn trong bảng ở tab Lượng từ (`public/measure-words.js`) nên không phải bổ sung.
+
+## 20/11/2026 — slide lớp học ChineseRd (Bài 25 · HSK3 第20课)
+
+Nguồn: `school.chineserd.com` → danh sách buổi học → "Bài 25 HSK3(20) 我被他影响了" → PPT lên lớp.
+Tài liệu gốc: `115898_20261008_181741_ptaallvt`, 60 slide, tên tệp `HSK3(20) 我被他影响了.pptx`. Không có bản scan trong `materials/`.
+
+### Âm thanh
+
+| Bài | Tệp | Thời lượng | Ghi chú |
+| --- | --- | --- | --- |
+| 课文1 · 在休息室 | `sound5.mp3` | 22,3 s | Slide 35-39, hội thoại 小丽／同事 5 lượt, kèm 2 câu trắc nghiệm (slide 35) và 4 câu đúng/sai (slide 36). |
+| 课文2 · 在教室 | `sound10.mp3` | 26,1 s | Slide 40-44, hội thoại 小明／朋友 6 lượt, kèm 2 câu trắc nghiệm (slide 40) và 4 câu đúng/sai (slide 41). |
+| 课文3 · 在饭馆儿 | `sound11.mp3` | 27,0 s | Slide 45-49, hội thoại 朋友／大卫 6 lượt, kèm 2 câu trắc nghiệm (slide 45) và 4 câu đúng/sai (slide 46). |
+| 课文4 · 解决问题 | `sound12.mp3` | 45,7 s | Slide 50-53, đoạn văn 6 câu, kèm bài sắp xếp (slide 50) và 3 câu đúng/sai (slide 51). |
+
+Các tệp còn lại (`sound1`-`sound4`, `sound6`-`sound9`) đều dưới 2,1 s — tiếng đúng/sai và tiếng chuyển slide.
+
+### Thứ tự đúng của bài sắp xếp
+
+| Bài | Thứ tự trên slide |
+| --- | --- |
+| 课文1, 课文2, 课文3 | không có bài sắp xếp trên slide; app dùng thứ tự lượt nói trong bài |
+| 课文4 (slide 50) | `2 6 1 4 5 3` |
+
+### Từ mới (slide 4-6)
+
+照相机 zhàoxiàngjī · 被 bèi · 难过 nánguò · 东 dōng · 信用卡 xìnyòngkǎ · 关心 guānxīn · 成绩 chéngjì · 碗 wǎn · 分 fēn · 解决 jiějué · 试 shì · 真正 zhēnzhèng · 多么 duōme · 只有……才…… zhǐyǒu……cái…… · 差不多 chà bu duō
+
+### Điểm ngữ pháp (slide 12, 14, 20, 24, 27)
+
+| Mục | Nội dung |
+| --- | --- |
+| 1. (slide 12) | `差不多 VS 几乎`. 几乎 là "sát nhưng CHƯA tới"（他几乎等了五个小时）, 差不多 là "sát hoặc hơn một chút"（他差不多等了五个小时）. Chỉ 差不多 dùng được cho phỏng đoán và việc chưa xảy ra（明天差不多能来200人）. So sánh mức độ: `几乎 + 一样 + adj`（我和姐姐几乎一样高）vs `差不多 + adj`（我和姐姐差不多高）. |
+| 2. (slide 14) | Câu chữ `被`. ① `S + 被／让／叫 + O + V +……`（我的照相机被（他）拿走了）: O là người gây ra hành động, sau 被 lược được nhưng sau 让／叫 thì không; sau động từ bắt buộc còn thành phần khác. ② Phủ định, động từ năng nguyện và từ chỉ thời gian đứng TRƯỚC 被: `S + 没有／会／可能…… + 被……`（我的照相机没有被他拿走）. ③ Nghi vấn: `S + 被…… + 吗？`（我的照相机被他拿走了吗？）. |
+| 3. (slide 20) | `只有……才……`. Một chủ ngữ: `S + 只有……，才……`（你只有写完作业，才能看电视）hoặc `只有……，S + 才……`（只有写完作业，你才能看电视）. Hai chủ ngữ: `只有 + S1……，S2 + 才……`（只有妈妈做饭，他才爱吃）. |
+| 4. (slide 24) | Bảng sáu cặp quan hệ từ: 因为……所以…… (nhân quả) · 虽然……但是…… (nhượng bộ) · 如果……（的话），（S +）就…… (giả thiết) · 只要……，就…… (điều kiện đủ) · S + 不但……，而且……／不但 + S1……，而且 + S2…… (tăng tiến) · 只有……，才…… (điều kiện duy nhất). |
+| 5. (slide 27) | `只有……才…… VS 只要……就……`. 只有 nêu điều kiện DUY NHẤT（我只有戴眼镜才看得见 → 不戴眼镜就看不见）, 只要 nêu một trong nhiều điều kiện đủ（只要有钱／有时间／你想去，我们就去旅游）. |
+
+### Đáp án các bài luyện trên slide
+
+- Slide 7 (ghép ảnh–từ, sáu ảnh A-F): ảnh thẻ ngân hàng → 信用卡 · ảnh bát cơm có đũa → 碗 · ảnh cô bé giơ bài kiểm tra 100 điểm → 成绩 · ảnh máy ảnh → 照相机 · ảnh người ôm đầu → 难过 · ảnh y tá đỡ cụ bà uống nước → 关心. Slide in đáp án bằng chữ cái rời, phải đối chiếu `top`/`left` của từng chữ với ô trống mới ghép đúng.
+- Slide 8 (viết bốn hướng lên la bàn): 北 (đỉnh) · 东 (phải) · 西 (trái) · 南 (đáy).
+- Slide 9 (trò chơi ôn từ mới: 多么、成绩、关心、解决、真正、照相机、难过、试) và slide 10 (《太棒了！》) không in đáp án.
+- Slide 13 (chọn 几乎 hay 差不多): 差不多 · 差不多 · 差不多／几乎 · 差不多 · 差不多 · 几乎／差不多.
+- Slide 15-16 (đổi câu 把 thành câu 被): 这个问题已经被李老师解决了。· 车叫爸爸开走了吗？· 这一百块让我花完了。· 我的手机是不是被你玩坏了？· 电脑叫儿子用坏了，我买了新的给他。· 我的旧衣服让妈妈送人了。
+- Slide 17 (连线 động từ – tân ngữ rồi đặt câu 被): slide chỉ cho ví dụ mẫu 这个问题已经被解决了，không in đáp án.
+- Slide 18-19 (hoàn thành hội thoại bằng câu 被): 我的自行车被小刚骑走了 · 我的照相机让儿子用坏了 · 你买的咖啡叫我喝完了 · 你来得太晚了，菜都让大家吃完了 · 小丽喜欢听，我被她影响了 · 我的词典刚被大卫借走了.
+- Slide 21-22 (hoàn thành hội thoại với 只有……才……): 才能考得好 · 只有瘦的人 · 身体才好 · 才知道自己能不能做 · 只有做完作业 · 只有吃 · 他才去.
+- Slide 23 (连词成句): 只有努力才能做好工作。· 只有每天练习，才能学好汉语。· 只有吃了这种药，你的病才能好。
+- Slide 25-26 (chọn cặp quan hệ từ): 因为…所以 · 如果…就 · 虽然…但是 · 只有…才 · 只要…就 · 不但…而且.
+- Slide 28 (chọn 只有……才…… hay 只要……就……): 只要…就 · 只有…才 · 只有…才 · 只要…就.
+- Slide 29-32 (nhìn tranh hoàn thành hội thoại): 被妈妈拿走了／才给我手机 · 被我洗了／只有／看起来漂亮一点儿 · 被／不放心 · 才能去旅游／买完了.
+- Slide 33 (hoạt động theo cặp: bàn xem ai trong lớp nên dự sáu cuộc thi 跑步／游泳／汉字／唱歌／跳舞／爬山) chỉ có một câu mẫu 只有马可参加，我们班才能得第一，không in đáp án — app đưa câu mẫu này vào mục 练一练 tự kiểm.
+- Slide 38 (điền theo 课文1): 照相机 · 难过 · 东门 · 信用卡.
+- Slide 43 (điền theo 课文2): 影响 · 爱好 · 天天 · 关心 · 除了 · 成绩.
+- Slide 48 (điền theo 课文3): 拿着碗 · 长得 · 认错 · 只有 · 才 · 分出来.
+- Slide 52 (请回答 课文4): 年轻人遇到难题，常常很着急，不知道怎么办 · 多么难的问题都会被解决的.
+- Slide 56 (ghép chữ): 碗＋筷子→碗筷 · 房间＋信用卡→房卡 · 东＋北方→东北.
+- Slide 57-58 (chọn từ): 碗 · 只有 · 试 · 东 · 信用卡 · 照相机 · 难过 · 成绩. Slide 59: 多么 · 分 · 关心 · 解决.
+- Slide 1-3, 11, 34, 55, 60 là slide tiêu đề; slide 39, 44, 49, 53 là bài đọc thuộc lòng theo gợi ý và slide 54 là bài nói theo nhóm (mượn đồ, người kia đáp bằng câu 被, gợi ý 词典、书、笔、照相机、伞) — không in đáp án nên không tạo bài riêng trong app, phần tự kiểm nằm ở mục 练一练 tự đánh giá.
+
+### Lỗi của bản slide gốc
+
+- Slide 23 câu 2 phát cho người học bảy chữ 每天／只有／你／练习／才能／汉语／学好 nhưng đáp án in trên slide lại là 只有每天练习，才能学好汉语 — bỏ sót chữ 你. App dùng 只有你每天练习，才能学好汉语。để không thừa chữ.
+- Slide 22 câu 6 in đáp án cụt là 只有吃; app chấp nhận cả 只有吃 lẫn 只有吃饭.
+- Slide 31 in đáp án 不放心 cho câu 信用卡只有大卫拿着，我才＿＿ — giữ nguyên theo slide dù nghĩa hơi ngược với câu hỏi 你不担心啊 ở trên.
+- Slide 42 (课文2) in 我被他影响的，đúng ra là 我被他影响了; app giữ nguyên chữ trên slide vì đây là lời thoại khớp với bản ghi âm.
+- Slide 51 câu 1 in 不同的问题可以用一样得办法解决，nhầm 得 thay cho 的; app sửa thành 一样的办法.
+
+### Ảnh đã tải về
+
+11 ảnh của bài ghép ảnh–từ (slide 7: `xin-yong-ka`, `wan`, `cheng-ji`, `zhao-xiang-ji`, `nan-guo`, `guan-xin`), la bàn bốn hướng (slide 8: `luo-ban`) và bốn tranh của bài nhìn tranh hoàn thành hội thoại (slide 29-32: `dien-thoai-bi-me-lay`, `phoi-quan-ao`, `cam-the-tin-dung`, `dat-ve-online`) đã tải từ `data/imgNN.png|jpg` của bộ slide, thu nhỏ còn tối đa 360px và lưu vào `public/images/l2011/`.

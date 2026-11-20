@@ -34,13 +34,13 @@ function formAppearsInExamples(label, examples) {
   });
 }
 
-test("có đủ 48 ngày và bốn ngày cuối mới nhất", () => {
-  assert.equal(content.lessons.length, 48);
+test("có đủ 49 ngày và bốn ngày cuối mới nhất", () => {
+  assert.equal(content.lessons.length, 49);
   assert.deepEqual(
     content.lessons.slice(-4).map(lesson => lesson.date),
-    ["09/11/2026", "13/11/2026", "16/11/2026", "18/11/2026"]
+    ["13/11/2026", "16/11/2026", "18/11/2026", "20/11/2026"]
   );
-  assert.equal(content.lessons.at(-1).pages, "slide 1-61");
+  assert.equal(content.lessons.at(-1).pages, "slide 1-60");
 });
 
 test("bài 29/05 có hướng dẫn và bài luyện số lớn", () => {
@@ -236,11 +236,11 @@ test("phần cần nắm trước chỉ dẫn về ngày cũ có thật", () => 
   }
 });
 
-test("từ vựng HSK 3 trong đáp án bài 18/11 đều có ở phần cần nắm trước", () => {
+for (const lessonId of ["l1811", "l2011"]) test(`từ vựng HSK 3 trong đáp án bài ${lessonId} đều có ở phần cần nắm trước`, () => {
   // Phần này cố tình KHÔNG liệt kê từ cơ bản (的、我、了、很…) vì liệt kê hết thì
-  // thành danh sách cả 47 ngày, vô dụng. Ràng buộc còn lại: mọi từ của giai đoạn
-  // HSK 3 mà đáp án bắt viết ra đều phải được nhắc.
-  const lesson = content.lessons.find(item => item.id === "l1811");
+  // thành danh sách gần như mọi ngày, vô dụng. Ràng buộc còn lại: mọi từ của giai
+  // đoạn HSK 3 mà đáp án bắt viết ra đều phải được nhắc.
+  const lesson = content.lessons.find(item => item.id === lessonId);
   const order = content.lessons.map(item => item.id);
   const hsk3From = order.indexOf("l2309");
   const listed = new Set((lesson.prerequisites.items || []).flatMap(entry => entry.vocab || []));
@@ -281,7 +281,7 @@ test("từ vựng HSK 3 trong đáp án bài 18/11 đều có ở phần cần n
     if (day !== lesson.id && dayIndex >= hsk3From && !listed.has(match)) missing.add(match);
     index += match.length;
   }
-  assert.deepEqual([...missing], [], `18/11 còn từ HSK 3 chưa liệt kê: ${[...missing].join("、")}`);
+  assert.deepEqual([...missing], [], `${lesson.date} còn từ HSK 3 chưa liệt kê: ${[...missing].join("、")}`);
 });
 
 test("phần cần nắm trước không phình thành danh sách mọi ngày", () => {

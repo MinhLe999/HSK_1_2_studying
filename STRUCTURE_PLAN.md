@@ -554,6 +554,25 @@ Quy chuẩn cho mọi ngày:
 | l1811-s7 | 3.4 adj + 起来 ／ adj + 下来 | tính từ tăng lên dùng 起来, giảm xuống dùng 下来 | Tính từ chỉ mức độ TĂNG đi với 起来: 多、高、胖、好、长、热、快、贵、热情（không nói “下来”）；tính từ chỉ mức độ GIẢM đi với 下来: 少、矮、瘦、黑、冷、慢、便宜、安静；một vài tính từ của nhóm giảm vẫn ghép được với 起来 khi muốn nói “bắt đầu trở nên”. | 他胖起来了。；他瘦下来了。；天黑下来了。 | Anh ấy béo lên rồi.；Anh ấy gầy đi rồi.；Trời tối dần rồi. |
 | l1811-s8 | 4. S + 使／叫／让 + O + adj／V | khiến cho …, làm cho … | S là người hoặc sự việc gây ra cảm giác, O là người chịu tác động, phía sau là tính từ hoặc động từ nói cảm giác／thay đổi đó；使 thiên về văn viết, 叫 thiên về khẩu ngữ, 让 dùng được cả hai；đây chính là câu kiêm ngữ: O vừa là tân ngữ của 使／叫／让 vừa là chủ ngữ của phần sau. | 学习使我快乐。；穿黑色运动服让他看上去不年轻。；我想把照片发给朋友们，叫朋友们高兴高兴。 | Việc học khiến tôi vui vẻ.；Mặc đồ thể thao màu đen làm anh ấy trông không trẻ.；Tôi muốn gửi ảnh cho các bạn, để các bạn cũng vui. |
 
+## l2011 · 20/11/2026 · Câu chữ 被, 只有……才…… và các cặp quan hệ từ
+| Mã | Công thức | Ý nghĩa | Cách dùng | Ví dụ | Nghĩa |
+| --- | --- | --- | --- | --- | --- |
+| l2011-s1 | 1.1 几乎 + V／adj | gần như, suýt (tiến sát nhưng CHƯA tới) | 几乎 là phó từ, đặt ngay trước động từ hoặc tính từ；điểm nhấn là "sát mức đó nhưng chưa đạt tới", nên không dùng cho việc chưa xảy ra；hay đi với 都 để nhấn "gần như toàn bộ". | 他几乎等了五个小时。；张老师把题讲得很清楚，我几乎都明白了。；我几乎喝了五杯咖啡了。 | Anh ấy đợi gần năm tiếng (chưa đủ năm tiếng).；Thầy Trương giảng bài rất rõ, tôi gần như hiểu hết.；Tôi uống gần năm cốc cà phê rồi. |
+| l2011-s2 | 1.2 差不多 + V／adj | gần, xấp xỉ (sát mức đó hoặc hơn một chút) | 差不多 không khẳng định là thiếu hay đủ, chỉ nói xấp xỉ, nên có thể hơn một chút；khác 几乎 ở chỗ 差不多 dùng được cho phỏng đoán và việc chưa xảy ra（明天、下个月……）；cũng làm tính từ với nghĩa "na ná nhau". | 他差不多等了五个小时。；明天差不多能来200人。；汉语作业我明天差不多能完成。 | Anh ấy đợi khoảng năm tiếng (xấp xỉ, có thể hơn).；Ngày mai chắc khoảng 200 người sẽ đến.；Bài tập tiếng Trung chắc mai tôi làm xong. |
+| l2011-s3 | 1.3 A + 几乎一样 + adj ／ A + 差不多 + adj | gần như ngang nhau (so sánh mức độ) | Khi so sánh hai bên: 几乎 phải có 一样 ở giữa（几乎一样高）, còn 差不多 đứng thẳng trước tính từ（差不多高）；dạng 差不多 nghe tự nhiên hơn trong khẩu ngữ. | 我和姐姐几乎一样高。；我和姐姐差不多高。；他和哥哥长得差不多，但是性格很不一样。 | Tôi và chị gái cao gần như nhau.；Tôi và chị gái cao xấp xỉ nhau.；Anh ấy và anh trai trông na ná nhau, nhưng tính cách rất khác. |
+| l2011-s4 | 2.1 S + 被／让／叫 + O + V + thành phần khác | bị / được … (câu bị động, dạng khẳng định) | S là người hoặc vật CHỊU tác động, O là người gây ra tác động；sau động từ phải còn thành phần khác（了、走、完、坏……）, không để động từ đứng trơ；O sau 被 có thể lược bỏ（照相机被拿走了）, nhưng O sau 让／叫 thì không được lược. | 我的照相机被（他）拿走了。；这个问题已经被李老师解决了。；我的自行车被小刚骑走了。 | Máy ảnh của tôi bị (anh ấy) lấy đi mất rồi.；Vấn đề này đã được thầy Lý giải quyết.；Xe đạp của tôi bị Tiểu Cương đạp đi mất rồi. |
+| l2011-s5 | 2.2 S + 没有／会／可能／刚…… + 被／让／叫 + O + V…… | chưa bị …, sẽ bị …, vừa bị … | Phó từ phủ định, động từ năng nguyện và từ chỉ thời gian đều đứng TRƯỚC 被, không được chen vào sau nó；phủ định dùng 没（有）, bỏ 了 ở cuối. | 我的照相机没有被他拿走。；多么难的问题都会被解决的。；我的词典刚被大卫借走了。 | Máy ảnh của tôi không bị anh ấy lấy đi.；Khó đến mấy thì vấn đề cũng sẽ được giải quyết.；Từ điển của tôi vừa bị Đại Vệ mượn đi rồi. |
+| l2011-s6 | 2.3 S + 被／让／叫 + O + V +……+ 吗？ | … bị … phải không? (câu hỏi bị động) | Giữ nguyên trật tự câu bị động rồi thêm 吗 ở cuối；cũng hỏi được bằng 是不是, và 是不是 đặt trước 被. | 我的照相机被他拿走了吗？；车叫爸爸开走了吗？；我的手机是不是被你玩坏了？ | Máy ảnh của tôi bị anh ấy lấy đi rồi à?；Xe bị bố lái đi rồi à?；Điện thoại của tôi có phải bị cậu nghịch hỏng không? |
+| l2011-s7 | 3.1 S + 只有……，才 + …… | chỉ có … thì mới … (một chủ ngữ, 只有 đứng sau chủ ngữ) | Vế 只有 nêu điều kiện DUY NHẤT, vế 才 nêu kết quả；khi cả câu chỉ có một chủ ngữ thì chủ ngữ đặt trước 只有；không thiếu được chữ 才. | 你只有写完作业，才能看电视。；我只有戴眼镜才看得见。；我只有早点儿出门，才能坐上那趟车。 | Con chỉ khi làm xong bài tập mới được xem tivi.；Tôi chỉ khi đeo kính mới nhìn thấy.；Tôi chỉ khi ra khỏi nhà sớm hơn mới bắt kịp chuyến xe đó. |
+| l2011-s8 | 3.2 只有……，S + 才 + …… | chỉ có … thì … mới … (một chủ ngữ, 只有 đứng đầu câu) | Vẫn là một chủ ngữ nhưng đưa 只有 lên đầu câu để nhấn mạnh điều kiện, chủ ngữ lùi xuống vế sau, ngay trước 才. | 只有写完作业，你才能看电视。；只有常常锻炼，身体才好。；只有每天练习，你才能学好汉语。 | Chỉ khi làm xong bài tập con mới được xem tivi.；Chỉ khi tập thể dục thường xuyên sức khỏe mới tốt.；Chỉ khi luyện tập mỗi ngày bạn mới học giỏi tiếng Trung. |
+| l2011-s9 | 3.3 只有 + S1……，S2 + 才 + …… | chỉ khi (người này) … thì (người kia) mới … | Khi hai vế có hai chủ ngữ khác nhau thì S1 đứng sau 只有, S2 đứng trước 才；trật tự này cố định, không đảo được. | 只有妈妈做饭，他才爱吃。；只有你去，儿子才去。；信用卡只有大卫拿着，我才不放心。 | Chỉ khi mẹ nấu cơm anh ấy mới thích ăn.；Chỉ khi chị đi thì con trai mới đi.；Thẻ tín dụng chỉ khi Đại Vệ cầm tôi mới không yên tâm. |
+| l2011-s10 | 4.1 因为 + nguyên nhân，所以 + kết quả | vì … nên … (quan hệ nhân quả) | Cặp quan hệ từ chỉ nguyên nhân – kết quả；có thể bỏ bớt một trong hai từ, nhưng khi học thì dùng đủ cặp cho rõ. | 因为他天天跑步，所以身体很好。；因为他每天都去公园跑步，所以他的身体很健康。；因为信用卡里没钱了，所以她没再买照相机。 | Vì anh ấy ngày nào cũng chạy bộ nên sức khỏe rất tốt.；Vì anh ấy ngày nào cũng ra công viên chạy bộ nên sức khỏe rất khỏe mạnh.；Vì trong thẻ tín dụng hết tiền nên cô ấy không mua máy ảnh nữa. |
+| l2011-s11 | 4.2 虽然 + sự thật，但是 + ý ngược lại | tuy … nhưng … (quan hệ nhượng bộ) | Vế 虽然 nêu một sự thật, vế 但是 nêu điều ngược với dự đoán；虽然 đứng được trước hoặc sau chủ ngữ, 但是 luôn mở đầu vế sau. | 虽然外面很冷，但是房间里很热。；虽然中文作业有点儿多，但是同学们都完成了。；虽然这个问题看上去很难，但是解决起来很简单。 | Tuy bên ngoài rất lạnh nhưng trong phòng rất nóng.；Tuy bài tập tiếng Trung hơi nhiều nhưng các bạn đều làm xong.；Tuy vấn đề này trông rất khó nhưng giải quyết lại rất đơn giản. |
+| l2011-s12 | 4.3 如果……（的话），（S +）就…… | nếu … thì … (quan hệ giả thiết) | Vế 如果 nêu giả thiết, vế 就 nêu kết quả của giả thiết đó；cuối vế đầu có thể thêm 的话；chủ ngữ của vế sau đứng trước 就. | 如果你不舒服，就去医院检查一下吧。；如果你一直找不到学习的好方法，你就很难提高自己的成绩。；如果你喜欢这个碗，我就送给你。 | Nếu bạn không khỏe thì đi bệnh viện kiểm tra một chút đi.；Nếu bạn cứ không tìm được cách học tốt thì rất khó nâng cao thành tích.；Nếu bạn thích cái bát này thì tôi tặng bạn. |
+| l2011-s13 | 4.4 只要……，就…… | chỉ cần … là … (điều kiện đủ) | Vế 只要 nêu một điều kiện ĐỦ (có thể còn cách khác), vế 就 nêu kết quả；khác 只有……才…… ở chỗ không khẳng định đó là con đường duy nhất. | 只要我有时间，就一定跟你去旅游。；只要明天不下雨，我们就出去玩儿。；只要你喜欢，我就送给你。 | Chỉ cần tôi có thời gian là nhất định đi du lịch với bạn.；Chỉ cần mai không mưa là chúng ta đi chơi.；Chỉ cần bạn thích là tôi tặng bạn. |
+| l2011-s14 | 4.5 S + 不但……，而且…… ／ 不但 + S1……，而且 + S2…… | không những … mà còn … (quan hệ tăng tiến) | Vế sau nặng hơn vế trước；nếu hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但, nếu hai chủ ngữ khác nhau thì 不但 đứng trước S1；vế 而且 hay thêm 还、也. | 贵公司不但很有名，而且工作环境好。；他不但把房间打扫了，而且还打扫得特别干净。；这个照相机不但很漂亮，而且不太贵。 | Quý công ty không những nổi tiếng mà môi trường làm việc còn tốt.；Anh ấy không những dọn phòng mà còn dọn rất sạch.；Cái máy ảnh này không những đẹp mà còn không đắt lắm. |
+| l2011-s15 | 5. 只有……才…… VS 只要……就…… | điều kiện DUY NHẤT (只有…才) ≠ điều kiện ĐỦ (只要…就) | 只有……才……: ngoài điều kiện đó ra thì không còn cách nào khác（不戴眼镜就看不见）；只要……就……: chỉ là một trong nhiều cách đạt kết quả（有钱、有时间、你想去 đều đi du lịch được）；chọn sai cặp là đổi hẳn nghĩa câu. | 我只有戴眼镜才看得见。；只要有时间，我们就去旅游。；只要你想去，我们就去旅游。 | Tôi chỉ khi đeo kính mới nhìn thấy được.；Chỉ cần có thời gian là chúng tôi đi du lịch.；Chỉ cần bạn muốn đi là chúng tôi đi du lịch. |
+
 ### l2705 · 27/05/2026
 
 #### Đoạn văn
@@ -2360,3 +2379,40 @@ Quy chuẩn cho mọi ngày:
 | l1811-w1 | kể chuyện đem ảnh đi rửa sau chuyến đi | V + 出来 | 张；出来 | Dùng đủ hai từ để nói bạn đã chọn mấy tấm ảnh đem rửa ra rồi. | 我选了几张照片洗出来了。 |
 | l1811-w2 | dỗ em bé đang khóc | adj + 下来 | 哭；安静 | Dùng đủ hai từ để nói lúc bé khóc, nghe bố bắt chước tiếng chim là bé yên lặng lại ngay. | 她哭的时候，听见爸爸学鸟叫就安静下来了。 |
 | l1811-w3 | nói cảm nhận về chuyến đi | S + 让 + O + adj | 让；难忘 | Dùng đủ hai từ để nói chuyến du lịch này khiến bạn rất khó quên. | 这次旅游让我非常难忘。 |
+
+### l2011 · 20/11/2026
+
+#### Đoạn văn
+
+> 上个星期我的照相机被同事拿走了，他想给孩子照相，可是忘了告诉我。我找了半天也没找到，心里很难过。后来同事把照相机还给我，问题就解决了。他还带我去公司东门外的那家商店，说只有多试几次，才能选到最好的那个。我这个月信用卡里的钱已经花得差不多了，所以只看不买。回家的时候，妈妈正在洗碗，她很关心我的学习，问我这次考试的成绩怎么样。我说不管题目多么难，只有真正努力的人，才知道自己能做到什么。
+
+#### Hội thoại
+
+> 小明：你怎么突然关心起足球来了？
+> 大卫：我被我哥哥影响了，他每天都看球赛。
+> 小明：你们两个长得差不多，爱好也差不多。
+> 大卫：是啊，别人常常分不出来谁是哥哥，谁是弟弟。
+> 小明：只有你们的爸爸妈妈才分得出来吧？
+> 大卫：除了父母以外，我们自己也分得出来。
+> 小明：上次我看见一个人拿着照相机在学校东门外照相，那是你还是你哥哥？
+> 大卫：那是我哥哥。他的照相机被我用坏过一次，我很难过，后来用信用卡给他买了一个新的。
+> 小明：这个问题你解决得真好。
+> 大卫：我妈妈也说，只有真正做一件事，才知道有多难。
+
+#### Câu hỏi đọc hiểu
+
+| Mã | Câu hỏi | Lựa chọn | Đáp án | Giải thích |
+| --- | --- | --- | --- | --- |
+| l2011-r1 | 照相机被谁拿走了？ | 同事；哥哥；妈妈；小刚 | 同事 | Câu đầu đoạn văn: "我的照相机被同事拿走了"。 |
+| l2011-r2 | 为什么这个月他只看不买？ | 信用卡里的钱花得差不多了；商店关门了；他不喜欢那个照相机；他要去旅游 | 信用卡里的钱花得差不多了 | Đoạn văn nói "我这个月信用卡里的钱已经花得差不多了，所以只看不买"。 |
+| l2011-r3 | 妈妈关心他的什么？ | 学习成绩；身体；工作；爱好 | 学习成绩 | Đoạn văn: "她很关心我的学习，问我这次考试的成绩怎么样"。 |
+| l2011-r4 | 在对话里，大卫为什么开始关心足球？ | 被哥哥影响了；老师要求的；为了考试；想当运动员 | 被哥哥影响了 | 大卫 nói "我被我哥哥影响了，他每天都看球赛"。 |
+| l2011-r5 | 除了父母以外，还有谁能分出来谁是哥哥谁是弟弟？ | 他们自己；同事；老师；邻居 | 他们自己 | 大卫 nói "除了父母以外，我们自己也分得出来"。 |
+
+#### Đặt câu với từ cho sẵn
+
+| Mã | Chủ đề | Công thức | Từ bắt buộc | Yêu cầu | Câu mẫu |
+| --- | --- | --- | --- | --- | --- |
+| l2011-w1 | kể chuyện mất đồ ở công ty | S + 被 + O + V + 了 | 照相机；被 | Dùng đủ hai từ để nói máy ảnh của bạn bị đồng nghiệp lấy đi mất rồi. | 我的照相机被同事拿走了。 |
+| l2011-w2 | nói về điều kiện để học giỏi | 只有……才…… | 只有；成绩 | Dùng đủ hai từ để nói chỉ khi học nghiêm túc thì thành tích mới tốt lên được. | 只有认真学习，成绩才能好起来。 |
+| l2011-w3 | so sánh hai anh em sinh đôi | A + 差不多 + adj | 差不多；分 | Dùng đủ hai từ để nói hai anh em trông na ná nhau nên người khác không phân biệt được. | 他们两个长得差不多，别人分不出来谁是哥哥。 |
