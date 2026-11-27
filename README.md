@@ -1,5 +1,7 @@
 # Webapp ôn HSK
 
+> **Lưu ý về phiên bản giáo trình.** Toàn bộ nội dung HSK 1, 2 và 3 trong app bám theo **hệ thống HSK cũ** — đúng với giáo trình lớp đang học và với các tệp trong `materials/`. Từ khoảng tháng 9/2026, nhiều nơi đã chuyển sang bộ giáo trình mới sắp xếp lại cấp độ, nên thứ tự bài, danh sách từ vựng và mốc cấp độ ở đó sẽ không trùng với app. Khi đối chiếu tài liệu bên ngoài, kiểm tra xem tài liệu đó theo hệ cũ hay hệ mới trước đã.
+
 ## Cách chạy
 
 Yêu cầu Node.js 18 trở lên. Tại thư mục dự án, chạy:
